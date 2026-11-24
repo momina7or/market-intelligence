@@ -1,317 +1,5 @@
 [
   {
-    "run_date": "2026-07-16",
-    "industries": {
-      "Technology": {
-        "signals": [
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "ChatGPT integration into search behavior demonstrates competitive threat; Google must accelerate AI-driven search monetization",
-            "key_themes": [
-              "AI search competition",
-              "organic traffic disruption",
-              "AI assistant adoption"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "MSFT",
-            "company": "Microsoft Corporation",
-            "sentiment": "bullish",
-            "conviction": 75,
-            "rationale": "ChatGPT's demonstrated ability to influence search and content discovery validates OpenAI partnership value and enterprise AI adoption",
-            "key_themes": [
-              "AI monetization",
-              "content creation tools",
-              "enterprise adoption"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          }
-        ],
-        "prices_snapshot": {
-          "GOOGL": 370.9200134277344,
-          "MSFT": 395.6300048828125
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Petroleum & Energy": {
-        "signals": [
-          {
-            "ticker": "XOM",
-            "company": "Exxon Mobil Corporation",
-            "sentiment": "bullish",
-            "conviction": 82,
-            "rationale": "Hormuz strait disruption tightens global oil/gas markets, benefiting major integrated producers with diversified supply.",
-            "key_themes": [
-              "supply disruption",
-              "geopolitical premium",
-              "integrated operations"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron Corporation",
-            "sentiment": "bullish",
-            "conviction": 80,
-            "rationale": "Middle East escalation and tanker traffic halt create supply deficit favoring major oil producers with global reach.",
-            "key_themes": [
-              "supply disruption",
-              "price support",
-              "integrated operations"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "BP",
-            "company": "BP plc",
-            "sentiment": "bullish",
-            "conviction": 79,
-            "rationale": "Hormuz crisis and Iranian blockade restrict supply, supporting crude/product prices for major integrated oil companies.",
-            "key_themes": [
-              "geopolitical risk premium",
-              "supply tightening",
-              "integrated refining"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "SHEL",
-            "company": "Shell plc",
-            "sentiment": "bullish",
-            "conviction": 81,
-            "rationale": "Strait of Hormuz disruption and India's diesel export tax hike indicate sustained fuel supply deficit supporting majors.",
-            "key_themes": [
-              "supply disruption",
-              "fuel scarcity",
-              "integrated operations"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "TTE",
-            "company": "TotalEnergies SE",
-            "sentiment": "bullish",
-            "conviction": 78,
-            "rationale": "Middle East geopolitical escalation and tanker blockade tighten oil/LNG markets, benefiting diversified energy majors.",
-            "key_themes": [
-              "supply constraint",
-              "geopolitical premium",
-              "energy transition"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "COP",
-            "company": "ConocoPhillips",
-            "sentiment": "bullish",
-            "conviction": 77,
-            "rationale": "Hormuz strait disruption and Iranian tanker blockade create near-term supply deficit supporting crude price outlook.",
-            "key_themes": [
-              "supply disruption",
-              "price support",
-              "geopolitical risk"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          }
-        ],
-        "prices_snapshot": {
-          "XOM": 144.50999450683594,
-          "CVX": 181.60000610351562,
-          "BP": 41.33000183105469,
-          "SHEL": 84.63999938964844,
-          "TTE": 80.33999633789062,
-          "COP": 111.45999908447266
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Healthcare": {
-        "signals": [
-          {
-            "ticker": "MRK",
-            "company": "Merck & Co.",
-            "sentiment": "bullish",
-            "conviction": 82,
-            "rationale": "Keytruda achieves first PD-1 single-agent approval in endometrial cancer, expanding blockbuster franchise beyond current indications.",
-            "key_themes": [
-              "Keytruda expansion",
-              "oncology pipeline advancement",
-              "competitive differentiation"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly",
-            "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Novo Nordisk gains European approval for Wegovy pill ahead of Lilly's Foundayo, losing first-mover advantage in oral GLP-1 market.",
-            "key_themes": [
-              "competitive disadvantage",
-              "market timing risk",
-              "obesity drug race"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
-          },
-          {
-            "ticker": "PFE",
-            "company": "Pfizer",
-            "sentiment": "bearish",
-            "conviction": 71,
-            "rationale": "Sanofi initiates new mRNA patent litigation against Pfizer's COVID-19 vaccine, creating legal uncertainty and potential revenue headwinds.",
-            "key_themes": [
-              "patent litigation risk",
-              "COVID vaccine pressure",
-              "legal uncertainty"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 5
-          }
-        ],
-        "prices_snapshot": {
-          "MRK": 123.61000061035156,
-          "LLY": 1156.6300048828125,
-          "PFE": 24.81999969482422
-        },
-        "sector_sentiment": "neutral",
-        "reliability": "high"
-      },
-      "Finance": {
-        "signals": [
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase & Co.",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Mixed signals: potential M&A advisory opportunities from tech sector consolidation offset by AI rout volatility.",
-            "key_themes": [
-              "M&A activity",
-              "market volatility",
-              "tech sector disruption"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Rationale claims 'M&A advisory opportunities from tech sector consolidation' but source articles discuss AI market volatility and sector-specific challenges without mentioning consolidation trends or M&A activity",
-            "supporting_article": null
-          },
-          {
-            "ticker": "GS",
-            "company": "Goldman Sachs Group Inc.",
-            "sentiment": "neutral",
-            "conviction": 40,
-            "rationale": "Investment banking fees could benefit from European tech consolidation amid US dependency concerns.",
-            "key_themes": [
-              "European tech restructuring",
-              "advisory fees",
-              "geopolitical shift"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "V",
-            "company": "Visa Inc.",
-            "sentiment": "bullish",
-            "conviction": 62,
-            "rationale": "Data center buildout in India drives increased transaction volumes; resilient to AI market volatility.",
-            "key_themes": [
-              "infrastructure investment",
-              "emerging market growth",
-              "transaction volume"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "MA",
-            "company": "Mastercard Inc.",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Global data center expansion and tech infrastructure projects increase payment transaction opportunity.",
-            "key_themes": [
-              "infrastructure investment",
-              "emerging markets",
-              "digital payments growth"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          }
-        ],
-        "prices_snapshot": {
-          "JPM": 346.9100036621094,
-          "GS": 1152.0699462890625,
-          "V": 355.1400146484375,
-          "MA": 535.2100219726562
-        },
-        "sector_sentiment": "neutral",
-        "reliability": "medium"
-      }
-    }
-  },
-  {
     "run_date": "2026-07-17",
     "industries": {
       "Technology": {
@@ -29043,6 +28731,295 @@
         },
         "sector_sentiment": "neutral",
         "reliability": "low"
+      }
+    }
+  },
+  {
+    "run_date": "2026-11-24",
+    "industries": {
+      "Technology": {
+        "signals": [
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's integration into search workflows demonstrates AI-driven traffic monetization opportunities for Google's ad platform.",
+            "key_themes": [
+              "AI search integration",
+              "organic traffic monetization",
+              "competitive pressure from ChatGPT"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 75,
+            "rationale": "ChatGPT's growing role in content discovery and recommendation systems strengthens Microsoft's AI moat and enterprise positioning.",
+            "key_themes": [
+              "AI-powered recommendations",
+              "content discovery platform",
+              "OpenAI integration value"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "META",
+            "company": "Meta Platforms Inc.",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "Tidal's ban on AI-generated music and industry skepticism toward AI content (Fincher controversy) signal growing regulatory and cultural resistance to AI outputs.",
+            "key_themes": [
+              "AI content regulation",
+              "creator sentiment risk",
+              "platform liability concerns"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": "Only partially grounded - Tidal ban is documented, but Fincher controversy does not clearly establish broader industry skepticism or regulatory resistance applicable to Meta's platform liability",
+            "supporting_article": 6
+          }
+        ],
+        "prices_snapshot": {
+          "GOOGL": 278.80499267578125,
+          "MSFT": 496.67498779296875,
+          "META": 592.3001098632812
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Petroleum & Energy": {
+        "signals": [
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Canadian oilfield services recovery with 4-5% drilling activity growth expected in 2027 supports upstream capex spending.",
+            "key_themes": [
+              "upstream investment",
+              "Canada operations",
+              "drilling activity recovery"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "SLB",
+            "company": "Schlumberger",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Canadian oilfield services sector strengthening with flat 2026 activity and 4-5% growth forecast for 2027 supports demand.",
+            "key_themes": [
+              "oilfield services demand",
+              "Canada drilling recovery",
+              "pressure pumping activity"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "XOM",
+            "company": "Exxon Mobil",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Europe gas prices up 163% YoY supports LNG outlook, but no direct exposure signal in articles; Iraq OPEC+ dispute neutral.",
+            "key_themes": [
+              "LNG price environment",
+              "OPEC+ dynamics"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale claims Europe gas prices support 'LNG outlook' but article [3] discusses TTF benchmark (European natural gas futures) with no mention of LNG or connection to Exxon Mobil. Iraq OPEC+ dispute in article [1] has no relevance to XOM's business exposure.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "TTE",
+            "company": "TotalEnergies",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Europe gas market tightening supports gas business, but limited direct mention; renewable energy infrastructure news not material.",
+            "key_themes": [
+              "European gas prices",
+              "energy transition"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale mentions 'renewable energy infrastructure news' as 'not material' but articles [4], [5], and [6] cover renewables/grid projects with no connection to TotalEnergies. Europe gas tightening support is mentioned but TTE has no direct mention in article [3].",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "COP": 135.3699951171875,
+          "SLB": 46.85200119018555,
+          "XOM": 158.86500549316406,
+          "TTE": 85.34500122070312
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Healthcare": {
+        "signals": [
+          {
+            "ticker": "ABBV",
+            "company": "AbbVie Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Rinvoq FDA approval in vitiligo expands addressable market and establishes first-mover advantage in oral therapy segment.",
+            "key_themes": [
+              "new indication approval",
+              "market expansion",
+              "competitive positioning"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "UNH",
+            "company": "UnitedHealth Group",
+            "sentiment": "bearish",
+            "conviction": 65,
+            "rationale": "Medicare hospice payment caps limiting reimbursements may pressure insurance margins and reduce profitability in this care segment.",
+            "key_themes": [
+              "regulatory headwinds",
+              "reimbursement pressure",
+              "government policy"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "PFE",
+            "company": "Pfizer Inc.",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Measles resurgence in adults and vaccine immunity gaps create demand for adult immunization and potential booster programs.",
+            "key_themes": [
+              "vaccine demand",
+              "public health trends",
+              "adult immunization"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Article [3] discusses measles risk but does not identify Pfizer as a vaccine provider or mention Pfizer's measles vaccine. The article does not establish direct link between measles resurgence and Pfizer demand.",
+            "supporting_article": 3
+          },
+          {
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "No direct material impact from articles; potential indirect benefit from measles vaccine demand but limited direct exposure.",
+            "key_themes": [
+              "vaccine market dynamics",
+              "healthcare policy"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [3] discusses measles but does not mention Johnson & Johnson or identify JNJ as having material exposure to adult measles vaccination market. The claim of 'potential indirect benefit' lacks grounding in the source material.",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "ABBV": 300.44000244140625,
+          "UNH": 345.80999755859375,
+          "PFE": 28.5,
+          "JNJ": 275.43499755859375
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Finance": {
+        "signals": [
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "AI sector volatility may increase advisory and trading opportunities, but macro uncertainty limits near-term upside.",
+            "key_themes": [
+              "AI market volatility",
+              "trading activity",
+              "tech sector uncertainty"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Articles confirm AI sector volatility and market uncertainty (Articles 4, 6), but do not discuss JPMorgan's advisory/trading opportunities from this volatility. The connection between AI rout and JPM's specific business benefits is not established in sources.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "GS",
+            "company": "Goldman Sachs",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Tech-heavy M&A and capital markets activity may benefit from AI sector corrections, but uncertainty persists.",
+            "key_themes": [
+              "M&A opportunities",
+              "tech sector volatility",
+              "capital markets"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Articles document AI sector corrections and tech volatility (Articles 4, 6) but do not mention M&A activity, capital markets opportunities, or how Goldman Sachs benefits from tech sector corrections. The rationale makes unsupported causal claims.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "V",
+            "company": "Visa",
+            "sentiment": "bearish",
+            "conviction": 55,
+            "rationale": "Broad stock market decline and risk-off sentiment may reduce transaction volumes and consumer spending near-term.",
+            "key_themes": [
+              "market selloff",
+              "consumer spending pressure",
+              "AI rout contagion"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard",
+            "sentiment": "bearish",
+            "conviction": 54,
+            "rationale": "Market rout and AI-driven uncertainty likely to suppress transaction growth and discretionary spending momentum.",
+            "key_themes": [
+              "market volatility",
+              "spending slowdown",
+              "tech sector weakness"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          }
+        ],
+        "prices_snapshot": {
+          "JPM": 317.04998779296875,
+          "GS": 806.2249755859375,
+          "V": 414.8500061035156,
+          "MA": 645.364990234375
+        },
+        "sector_sentiment": "bearish",
+        "reliability": "medium"
       }
     }
   }
