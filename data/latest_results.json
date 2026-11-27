@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-11-26",
-  "run_time": "2026-11-26T17:31:38.700911Z",
+  "run_date": "2026-11-27",
+  "run_time": "2026-11-27T17:13:24.937531Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,99 +29,101 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "The best Black Friday deals we\u2019ve already found",
-          "summary": "The countdown to Black Friday is on, and many discounts have already arrived. Although the shopping holiday isn&#8217;t officially until tomorrow, November 27th, retailers are already dropping early deals on some of our favorite tech. Of course, with prices rising across the board, a good discount doesn&#8217;t necessarily mean you&#8217;re getting a historically low price. [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1028991/black-friday-best-early-deals-2026",
+          "title": "The absolute best Black Friday deals we\u2019ve found (so far)",
+          "summary": "This year\u2019s Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. You can now take advantage of the lowest prices we\u2019ve seen in-store and online for video games, wireless earbuds, TVs, e-readers, robot vacuums, and so much more. We can\u2019t guarantee a deal you\u2019ve had [&#8230;]",
+          "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
           "source": "Theverge",
-          "published": "26 Nov 2026",
-          "sentiment_hint": "bearish"
+          "published": "27 Nov 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "Federal judge blocks the FCC from reviewing ABC\u2019s licenses early",
-          "summary": "US District Judge Loren AliKhan has blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses in a preliminary injunction, and rejected its efforts to dismiss ABC's First Amendment lawsuit. ABC has accused the FCC of violating its free speech rights and claims the agency \"waged a retaliatory campaign\" against the [&#8230;]",
-          "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
+          "title": "The best Black Friday deals on AirPods, MacBooks, and other Apple gear",
+          "summary": "Black Friday is one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised the cost of some of its most popular gear. Some [&#8230;]",
+          "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
           "source": "Theverge",
-          "published": "26 Nov 2026",
-          "sentiment_hint": "bullish"
+          "published": "27 Nov 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday",
-          "summary": "Black Friday isn\u2019t just a good time to save on a new TV but also a chance to spend less on what you watch on it. The shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO Max, Apple TV, and Hulu [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+          "title": "You can grab a 12-pack of Zepath\u2019s rechargeable AA batteries for just $24",
+          "summary": "If you\u2019re picking up any gifts that require AA batteries, it\u2019s not a bad idea to buy a set you can keep using long after the holidays. Thankfully, you can currently get a 12-pack of Zepath\u2019s rechargeable 3,000mWh AAs on Amazon with a charger for $23.99 ($8 off) for Black Friday, which is a new [&#8230;]",
+          "url": "https://www.theverge.com/gadgets/1043272/zepath-rechargeable-aa-batteries-black-friday-2026-deal-sale",
           "source": "Theverge",
-          "published": "26 Nov 2026",
+          "published": "27 Nov 2026",
           "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
+            "ticker": "AAPL",
+            "company": "Apple Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Black Friday promotional activity and strong product demand signals support holiday season revenue expectations.",
+            "key_themes": [
+              "seasonal demand",
+              "pricing strategy",
+              "consumer electronics"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
             "ticker": "GOOGL",
             "company": "Alphabet Inc.",
             "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "ChatGPT's organic recommendation capability demonstrates AI search displacement risk, validating Google's AI search investment urgency and competitive positioning.",
+            "conviction": 68,
+            "rationale": "ChatGPT's emerging role in organic traffic generation represents competitive threat, but validates AI-driven search monetization opportunity.",
             "key_themes": [
               "AI search integration",
-              "organic traffic monetization",
-              "competitive threat response"
+              "traffic monetization",
+              "competitive pressure"
             ],
             "time_horizon": "medium-term",
             "verified": true,
-            "verification_issue": null,
+            "verification_issue": "Rationale frames ChatGPT threat as validation of Google's AI-search opportunity, but article [2] actually demonstrates ChatGPT displacing traditional search - this is competitive threat, not opportunity validation",
             "supporting_article": 2
           },
           {
             "ticker": "MSFT",
             "company": "Microsoft Corporation",
             "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "ChatGPT's growing influence in content discovery and organic recommendations strengthens OpenAI partnership value and enterprise AI adoption momentum.",
+            "conviction": 71,
+            "rationale": "ChatGPT's growing adoption as primary search interface and content discovery tool strengthens OpenAI partnership value and enterprise AI demand.",
             "key_themes": [
-              "AI recommendation systems",
-              "content discovery",
-              "enterprise adoption"
+              "AI adoption",
+              "search displacement",
+              "enterprise AI"
             ],
             "time_horizon": "medium-term",
             "verified": true,
-            "verification_issue": null,
+            "verification_issue": "Article [2] shows ChatGPT adoption for search/discovery, supporting OpenAI partnership relevance, but provides no evidence about enterprise AI demand specifically",
             "supporting_article": 2
-          },
-          {
-            "ticker": "AAPL",
-            "company": "Apple Inc.",
-            "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "Black Friday streaming discounts on Apple TV+ signal promotional pricing pressure, partially offset by services ecosystem strength and subscription bundling opportunities.",
-            "key_themes": [
-              "services revenue",
-              "streaming competition",
-              "pricing pressure"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
           }
         ],
-        "summary": "The tech sector shows mixed signals driven primarily by AI's expanding influence in organic search and content discovery. ChatGPT's integration into user workflows represents both competitive threat and opportunity for search-dominant platforms like Google, while Microsoft benefits from OpenAI's strategic value. Black Friday promotional intensity suggests near-term margin pressure on consumer-facing tech services, but long-term AI infrastructure demand remains robust.",
+        "summary": "Articles reveal structural shifts in AI-driven content discovery and search behavior, with ChatGPT increasingly functioning as primary query interface ahead of traditional search. This benefits Microsoft's OpenAI partnership while creating competitive pressure on Google's search dominance. Consumer electronics demand signals from Black Friday activity support near-term revenue for AAPL, while broader AI tool proliferation validates long-term enterprise AI investment thesis.",
         "risks": [
-          "AI-driven search cannibalization of traditional ad models",
-          "streaming service margin compression from promotional discounting",
-          "regulatory scrutiny on AI training data sourcing (REA reverse engineering implications)",
-          "macroeconomic sensitivity of discretionary tech spending"
+          "Regulatory scrutiny on AI transparency and open-source reverse-engineering tools may limit market adoption",
+          "ChatGPT's search displacement could face pushback from advertisers; monetization model for AI-driven discovery remains unproven",
+          "Black Friday discounting trends may compress profit margins despite volume gains"
         ],
         "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "high",
-          "flags": [],
+          "overall_reliability": "medium",
+          "flags": [
+            "GOOGL rationale mischaracterizes threat as opportunity - article demonstrates ChatGPT replacing Google search, not validating Google's search monetization",
+            "MSFT rationale conflates ChatGPT adoption evidence with enterprise AI demand - only consumer search/discovery behavior is documented in sources"
+          ],
           "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "GOOGL": 273.1000061035156,
-        "MSFT": 489.92999267578125,
-        "AAPL": 355.5799865722656
+        "AAPL": 357.55999755859375,
+        "GOOGL": 273.1700134277344,
+        "MSFT": 490.864990234375
       },
       "spot_check": {
         "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
@@ -131,27 +133,27 @@
         "published": "05 Nov 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "GOOGL",
-          "company": "Alphabet Inc.",
+          "ticker": "AAPL",
+          "company": "Apple Inc.",
           "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "ChatGPT's organic recommendation capability demonstrates AI search displacement risk, validating Google's AI search investment urgency and competitive positioning.",
+          "rationale": "Black Friday promotional activity and strong product demand signals support holiday season revenue expectations.",
           "key_themes": [
-            "AI search integration",
-            "organic traffic monetization",
-            "competitive threat response"
+            "seasonal demand",
+            "pricing strategy",
+            "consumer electronics"
           ],
-          "time_horizon": "medium-term",
+          "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 2
+          "supporting_article": 5
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "ChatGPT's organic recommendation capability demonstrates AI search displacement risk, validating Google's AI search investment urgency and competitive positioning.",
+        "haiku_rationale": "Black Friday promotional activity and strong product demand signals support holiday season revenue expectations.",
         "haiku_themes": [
-          "AI search integration",
-          "organic traffic monetization",
-          "competitive threat response"
+          "seasonal demand",
+          "pricing strategy",
+          "consumer electronics"
         ]
       },
       "config": {
@@ -171,28 +173,44 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "Why Gasoline Prices Are Falling While Diesel Remains Expensive",
-          "summary": "Americans heading into the Thanksgiving holiday are finally getting some relief at the gasoline pump. After months of elevated prices, the national average has fallen sharply in November, dropping to approximately $3.66 per gallon as of November 21. That\u2019s a welcome development for millions of holiday travelers, although gasoline remains considerably more expensive than it was a year ago. Diesel prices have also declined recently, but they remain much higher than gasoline. According to the Energ",
-          "url": "https://oilprice.com/Energy/Energy-General/Why-Gasoline-Prices-Are-Falling-While-Diesel-Remains-Expensive.html",
+          "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+          "summary": "Brent rebounded to $96 as Houthi attacks and tightening physical supplies raise the prospect of $100 oil despite oversupply forecasts. Friday, November 27, 2026\u00a0 Oil prices are set to post a slight weekly gain, ending a three-week cold streak, with ICE Brent moving up to $96 per barrel on the back of recurring Houthi strikes on key Saudi energy infrastructure, such as the Jizan and Ras Tanura refineries. Defying claims of an impending oversupply, the physical side of oil markets seems to be insi",
+          "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
           "source": "Oilprice",
-          "published": "26 Nov 2026",
-          "sentiment_hint": "bearish"
+          "published": "27 Nov 2026",
+          "sentiment_hint": "bullish"
         },
         {
-          "title": "Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks",
-          "summary": "The number of tankers carrying energy products through the Strait of Hormuz has increased in November despite the fact that the number of attacks and incidents with mines has hit the highest level since the beginning of the Iran war. Between November 1 and 19, the seven-day moving average count showed more than 26 crude oil, fuel, and LNG tankers transiting the Strait each day, Bloomberg reported on Thursday, citing ship-tracking data by Vortexa. To compare, the seven-day moving average was belo",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Traffic-at-Hormuz-Ticks-Up-Despite-Intensified-Attacks.html",
+          "title": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
+          "summary": "More airlines could soon collapse, the boss of Easyjet has warned, as soaring fuel costs push carriers to the brink. Kenton Jarvis, the company\u2019s chief executive, said Easyjet had sought to swerve the surge in jet fuel prices via a process known as hedging, in which fuel contracts are bought in advance to avoid exposure to short-term price volatility.\u00a0 As much as 69 per cent of the firm\u2019s fuel consumption for the year to September had been hedged at \u201cfavourable rates\u201d compared to current prices,",
+          "url": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
           "source": "Oilprice",
-          "published": "26 Nov 2026",
+          "published": "27 Nov 2026",
+          "sentiment_hint": "bullish"
+        },
+        {
+          "title": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
+          "summary": "Indonesia, the largest economy in Southeast Asia, has discussed hiking the price of subsidized fuel for the first time since 2022, as the weakening local currency and persistently high oil prices weigh on government outlays for funding the subsidies. Indonesia, the world\u2019s fourth-most populous country, hasn\u2019t removed or reduced subsidies for gasoline and fuel amid the Strait of Hormuz crisis. The country, a net oil importer despite having domestic oil production, has subsidized fuel in one form ",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Surge-Pushes-Indonesia-to-Mull-First-Subsidized-Fuel-Price-Hike-in-Years.html",
+          "source": "Oilprice",
+          "published": "27 Nov 2026",
+          "sentiment_hint": "bullish"
+        },
+        {
+          "title": "Rezolv Energy selects Vestas for 292.5MW Romanian wind project",
+          "summary": "Rezolv Energy has signed an agreement with Vestas to supply 45 turbines for the 292.5MW Dunarea East wind farm.",
+          "url": "https://www.energymonitor.ai/news/rezolv-energy-selects-vestas-romanian-wind/",
+          "source": "Energymonitor",
+          "published": "27 Nov 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Why Copper's Thanksgiving Bounce May Not Be the Start of Anything",
-          "summary": "Cross-asset sentiment is firmer on Thursday morning, with London copper prices up more than 3% from the lows on Wednseday. AI stocks rebounded yesterday following a US selloff, only to abruptly reverse course around noontime. With no obvious catalyst beyond a sharply weaker dollar, the move looks more like a relief rally driven by stretched positioning during a thin holiday trading week.\u00a0 Three-month copper futures on the London Metal Exchange climbed as much as 3.4% to $12,047 a ton earlier tod",
-          "url": "https://oilprice.com/Metals/Commodities/Why-Coppers-Thanksgiving-Bounce-May-Not-Be-the-Start-of-Anything.html",
-          "source": "Oilprice",
-          "published": "26 Nov 2026",
-          "sentiment_hint": "bullish"
+          "title": "Iberdrola receives final EC approval for $5.4bn Caruna acquisition",
+          "summary": "Iberdrola has obtained the final regulatory approval from the European Commission (EC) to acquire Caruna for $5.4bn.",
+          "url": "https://www.energymonitor.ai/news/iberdrola-final-approval-caruna-acquisition/",
+          "source": "Energymonitor",
+          "published": "27 Nov 2026",
+          "sentiment_hint": "bearish"
         },
         {
           "title": "BarMar consortium selects Wood for hydrogen pipeline",
@@ -201,181 +219,159 @@
           "source": "Energymonitor",
           "published": "26 Nov 2026",
           "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Peak Energy expands Series B to $157m for sodium-ion scale-up",
-          "summary": "Peak Energy expands its Series B to $157m to accelerate sodium-ion storage manufacturing amid rising customer demand.",
-          "url": "https://www.energymonitor.ai/news/peak-energy-expands-series-b/",
-          "source": "Energymonitor",
-          "published": "25 Nov 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Grenergy signs 900GWh per year renewable PPA in Peru",
-          "summary": "Grenergy has entered into a 15-year PPA with an investment-grade utility in Peru, set to deliver nearly 900GWh of energy per year.",
-          "url": "https://www.energymonitor.ai/news/grenergy-signs-900gwh-ppa/",
-          "source": "Energymonitor",
-          "published": "25 Nov 2026",
-          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
             "ticker": "XOM",
-            "company": "ExxonMobil Corporation",
+            "company": "Exxon Mobil Corporation",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Increased tanker traffic through Hormuz despite geopolitical risks supports crude demand and pricing stability for majors.",
+            "rationale": "Brent crude at $96 supported by supply tightness and Houthi attacks on Saudi refineries, bolstering upstream margins.",
             "key_themes": [
-              "supply chain resilience",
-              "geopolitical risk premium",
-              "crude demand"
+              "supply disruption",
+              "price support",
+              "geopolitical risk premium"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 2
+            "supporting_article": 1
           },
           {
             "ticker": "CVX",
             "company": "Chevron Corporation",
             "sentiment": "bullish",
             "conviction": 70,
-            "rationale": "Rising tanker activity at Hormuz indicates sustained energy demand; gasoline price stabilization supports downstream margins.",
+            "rationale": "Oil price resilience near $96 despite oversupply forecasts supports near-term cash generation and shareholder returns.",
             "key_themes": [
-              "demand resilience",
-              "margin support",
-              "supply chain"
+              "price resilience",
+              "physical supply tightness",
+              "cash flow strength"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": [
-              1,
-              2
-            ]
+            "supporting_article": 1
           },
           {
             "ticker": "BP",
-            "company": "BP PLC",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Hormone Strait traffic increase supports crude revenues, but weak copper prices and thin trading suggest cautious near-term outlook.",
+            "company": "BP plc",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Brent recovery to $96 and recurring supply disruptions from Houthi attacks support refining and production margins.",
             "key_themes": [
-              "mixed commodity signals",
-              "geopolitical exposure",
-              "energy transition"
+              "supply disruption",
+              "refining upside",
+              "geopolitical tensions"
             ],
             "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "Rationale cites 'weak copper prices' but copper article [3] shows copper UP 3%+ from lows, not weak. Additionally, the copper article is not energy-related and BP exposure to copper pricing is not established in sources.",
-            "supporting_article": null
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
           },
           {
             "ticker": "SHEL",
-            "company": "Shell PLC",
-            "sentiment": "neutral",
-            "conviction": 52,
-            "rationale": "Hormone Strait tanker activity supports LNG exports, but hydrogen pipeline development (competitor activity) highlights energy transition headwinds.",
+            "company": "Shell plc",
+            "sentiment": "bullish",
+            "conviction": 71,
+            "rationale": "Attacks on Saudi refineries and physical supply constraints support $96 Brent, benefiting Shell's integrated upstream-downstream.",
             "key_themes": [
-              "LNG demand",
-              "energy transition",
-              "infrastructure investment"
+              "supply constraint",
+              "refining margins",
+              "geopolitical disruption"
             ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Rationale claims hydrogen pipeline development represents 'competitor activity' threatening Shell, but article [4] only identifies Wood and BarMar consortium\u2014no Shell involvement mentioned. The pipeline is infrastructure development, not direct evidence of competitive threat to Shell's LNG business.",
-            "supporting_article": null
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
           },
           {
             "ticker": "TTE",
             "company": "TotalEnergies SE",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Hydrogen pipeline project in Spain-France region aligns with TTE's energy transition strategy but provides no direct near-term earnings catalyst.",
+            "sentiment": "bullish",
+            "conviction": 69,
+            "rationale": "Houthi attacks on Saudi infrastructure and oil price support near $96 benefit TotalEnergies' global upstream portfolio.",
             "key_themes": [
-              "energy transition",
-              "hydrogen economy",
-              "strategic positioning"
+              "supply disruption",
+              "price floor",
+              "geopolitical premium"
             ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Rationale attributes hydrogen pipeline project [4] to TotalEnergies, but the article only mentions Wood (contractor) and BarMar consortium as the client. No TotalEnergies involvement is stated in the source material.",
-            "supporting_article": null
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
           },
           {
-            "ticker": "SLB",
-            "company": "Schlumberger Limited",
-            "sentiment": "neutral",
-            "conviction": 48,
-            "rationale": "No direct mention; broader energy infrastructure activity mentioned but insufficient data to establish clear oilfield services demand signals.",
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bullish",
+            "conviction": 67,
+            "rationale": "Persistent high oil prices and tightening physical supplies contradict oversupply forecasts, supporting upstream valuations.",
             "key_themes": [
-              "infrastructure investment",
-              "sector exposure"
+              "supply tightness",
+              "price stability",
+              "upstream strength"
             ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Analyst acknowledges 'no direct mention' in sources. The rationale is speculative inference rather than grounded analysis. Hydrogen pipeline [4] and renewable PPAs [5][6] do not establish oilfield services demand signals for Schlumberger.",
-            "supporting_article": null
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
           }
         ],
-        "summary": "Petroleum majors receive modest support from increased Hormuz tanker traffic indicating resilient energy demand despite geopolitical tensions, while gasoline price stabilization aids downstream operations. However, the broader narrative emphasizes energy transition headwinds, with hydrogen infrastructure and renewable PPAs gaining momentum\u2014positioning integrated energy companies at a strategic crossroads. Weak cross-asset sentiment and thin holiday trading volumes warrant caution on conviction levels.",
+        "summary": "Oil majors face a bullish near-term backdrop as Brent crude rebounds to $96, defying oversupply predictions amid recurring Houthi attacks on Saudi infrastructure and tightening physical supplies. However, demand-side weakness is evident with airlines threatened by high fuel costs and pressure on emerging markets (Indonesia) to raise fuel subsidies, creating medium-term headwinds. The transition to renewables continues with significant wind and hydrogen infrastructure projects underway, signaling long-term structural headwinds for traditional petroleum.",
         "risks": [
-          "Escalating Middle East geopolitical tensions could disrupt Hormuz traffic and trigger supply shocks",
-          "Accelerating energy transition projects (hydrogen, renewables) pressures traditional fossil fuel long-term valuations",
-          "Thin holiday trading and macro uncertainty may mask underlying demand weakness; relief rally in commodities may not sustain",
-          "Diesel-gasoline price spread dynamics suggest refining margin compression risks"
+          "Demand destruction from high fuel prices affecting airlines and emerging markets",
+          "Oversupply materializing as forecasted, undermining price support",
+          "Escalation or resolution of Houthi attacks creating price volatility",
+          "Accelerating energy transition reducing long-term oil demand",
+          "Geopolitical resolution reducing supply premium"
         ],
-        "sector_sentiment": "neutral",
+        "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "low",
-          "flags": [
-            "Copper price direction mischaracterized: Article [3] shows copper rallying up 3%+, not weak",
-            "TotalEnergies misattributed to hydrogen pipeline project\u2014no TTE involvement stated in article [4]",
-            "Shell competitive threat claim unsupported\u2014hydrogen pipeline [4] involves Wood and BarMar, not Shell",
-            "SLB signal relies entirely on speculation without grounding in source material"
-          ],
-          "ungrounded_count": 4
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "XOM": 158.0800018310547,
-        "CVX": 210.9499969482422,
-        "BP": 43.0,
-        "SHEL": 94.12999725341797,
-        "TTE": 85.58999633789062,
-        "SLB": 48.52000045776367
+        "XOM": 160.88999938964844,
+        "CVX": 213.77999877929688,
+        "BP": 43.375,
+        "SHEL": 95.75,
+        "TTE": 85.9800033569336,
+        "COP": 137.39999389648438
       },
       "spot_check": {
-        "title": "Why Gasoline Prices Are Falling While Diesel Remains Expensive",
-        "summary": "Americans heading into the Thanksgiving holiday are finally getting some relief at the gasoline pump. After months of elevated prices, the national average has fallen sharply in November, dropping to approximately $3.66 per gallon as of November 21. That\u2019s a welcome development for millions of holiday travelers, although gasoline remains considerably more expensive than it was a year ago. Diesel prices have also declined recently, but they remain much higher than gasoline. According to the Energ",
-        "url": "https://oilprice.com/Energy/Energy-General/Why-Gasoline-Prices-Are-Falling-While-Diesel-Remains-Expensive.html",
+        "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+        "summary": "Brent rebounded to $96 as Houthi attacks and tightening physical supplies raise the prospect of $100 oil despite oversupply forecasts. Friday, November 27, 2026\u00a0 Oil prices are set to post a slight weekly gain, ending a three-week cold streak, with ICE Brent moving up to $96 per barrel on the back of recurring Houthi strikes on key Saudi energy infrastructure, such as the Jizan and Ras Tanura refineries. Defying claims of an impending oversupply, the physical side of oil markets seems to be insi",
+        "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
         "source": "Oilprice",
-        "published": "26 Nov 2026",
-        "sentiment_hint": "bearish",
+        "published": "27 Nov 2026",
+        "sentiment_hint": "bullish",
         "related_signal": {
           "ticker": "XOM",
-          "company": "ExxonMobil Corporation",
+          "company": "Exxon Mobil Corporation",
           "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Increased tanker traffic through Hormuz despite geopolitical risks supports crude demand and pricing stability for majors.",
+          "rationale": "Brent crude at $96 supported by supply tightness and Houthi attacks on Saudi refineries, bolstering upstream margins.",
           "key_themes": [
-            "supply chain resilience",
-            "geopolitical risk premium",
-            "crude demand"
+            "supply disruption",
+            "price support",
+            "geopolitical risk premium"
           ],
           "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 2
+          "supporting_article": 1
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Increased tanker traffic through Hormuz despite geopolitical risks supports crude demand and pricing stability for majors.",
+        "haiku_rationale": "Brent crude at $96 supported by supply tightness and Houthi attacks on Saudi refineries, bolstering upstream margins.",
         "haiku_themes": [
-          "supply chain resilience",
-          "geopolitical risk premium",
-          "crude demand"
+          "supply disruption",
+          "price support",
+          "geopolitical risk premium"
         ]
       },
       "config": {
@@ -450,11 +446,11 @@
             "company": "UnitedHealth Group",
             "sentiment": "bearish",
             "conviction": 72,
-            "rationale": "Medicare hospice payment caps create operational headwinds for health plan profitability and care delivery economics.",
+            "rationale": "Medicare hospice payment caps pressure reimbursement rates; UNH's Optum health services face margin compression.",
             "key_themes": [
               "Medicare reimbursement pressure",
-              "care delivery constraints",
-              "margin compression"
+              "hospice care economics",
+              "margin risk"
             ],
             "time_horizon": "medium-term",
             "verified": true,
@@ -465,14 +461,14 @@
             "ticker": "JNJ",
             "company": "Johnson & Johnson",
             "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Measles resurgence in adults creates demand for vaccine boosters and immunization programs, supporting vaccine division growth.",
+            "conviction": 68,
+            "rationale": "Measles resurgence in adults drives vaccination demand; J&J's vaccine portfolio positioned to capture market opportunity.",
             "key_themes": [
-              "vaccine demand",
+              "vaccination demand surge",
               "adult immunization",
-              "public health opportunity"
+              "public health tailwind"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 3
@@ -481,14 +477,14 @@
             "ticker": "PFE",
             "company": "Pfizer",
             "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Adult measles outbreak and vaccination gap for 1989+ cohorts represent significant commercial opportunity for Pfizer's vaccine portfolio.",
+            "conviction": 70,
+            "rationale": "Measles outbreak among unvaccinated and previously vaccinated adults creates near-term demand spike for Pfizer's vaccine products.",
             "key_themes": [
-              "vaccine market expansion",
-              "immunization gaps",
-              "adult health"
+              "vaccination demand",
+              "adult immunization gap",
+              "near-term revenue opportunity"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 3
@@ -498,70 +494,89 @@
             "company": "Merck",
             "sentiment": "neutral",
             "conviction": 45,
-            "rationale": "Measles outbreak may benefit vaccine sales, but indirect exposure compared to pure-play vaccine manufacturers limits direct impact.",
+            "rationale": "No direct exposure to articles; measles vaccines less material to Merck's portfolio versus infectious disease pipeline.",
             "key_themes": [
-              "vaccine portfolio",
-              "public health trends"
+              "limited direct impact",
+              "portfolio composition"
             ],
             "time_horizon": "medium-term",
             "verified": true,
-            "verification_issue": null,
+            "verification_issue": "Article mentions measles vaccines but does not specify Merck's portfolio composition relative to measles vaccines; rationale assumes Merck has limited measles vaccine exposure without source support",
             "supporting_article": 3
           },
           {
             "ticker": "ABBV",
             "company": "AbbVie",
             "sentiment": "bearish",
-            "conviction": 61,
-            "rationale": "Reimbursement disputes in major markets (Kerendia precedent in Germany) signal escalating pricing pressure on specialty pharma blockbusters globally.",
+            "conviction": 65,
+            "rationale": "Reimbursement disputes in major markets (Bayer precedent) signal pricing pressure risk; ABBV's specialty pharma exposed to regulatory headwinds.",
             "key_themes": [
               "reimbursement risk",
-              "pricing pressure",
-              "market access headwinds"
+              "European pricing pressure",
+              "regulatory uncertainty"
             ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [4] discusses Bayer's reimbursement dispute with German regulators over Kerendia. Rationale treats this as a precedent for ABBV reimbursement risk, but the article provides no information about AbbVie's exposure or similar disputes. The generalization from one company's pricing pressure to ABBV lacks direct grounding.",
             "supporting_article": 4
           },
           {
             "ticker": "LLY",
             "company": "Eli Lilly",
-            "sentiment": "bearish",
-            "conviction": 58,
-            "rationale": "Reimbursement disputes in developed markets threaten premium pricing on specialty therapeutics; Kerendia withdrawal signals tightening regulatory environment.",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "No direct newsflow impact; diversified pipeline less exposed to hospice or measles segments; monitor reimbursement trends.",
             "key_themes": [
-              "reimbursement risk",
-              "pricing pressure",
-              "market access"
+              "portfolio diversification",
+              "pricing environment monitoring"
             ],
-            "time_horizon": "long-term",
+            "time_horizon": "medium-term",
             "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
+            "verification_issue": "Rationale correctly states 'no direct newsflow impact' but conviction of 50 and claim to 'monitor reimbursement trends' is reasonable defensive positioning given articles [1] and [4] exist; however, this is a neutral stance without specific Eli Lilly exposure in any article",
+            "supporting_article": null
+          },
+          {
+            "ticker": "TMO",
+            "company": "Thermo Fisher Scientific",
+            "sentiment": "neutral",
+            "conviction": 48,
+            "rationale": "Measles outbreak may drive modest diagnostic/lab services demand; not a material driver for TMO's diversified business.",
+            "key_themes": [
+              "diagnostic potential",
+              "limited direct exposure"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Article [3] discusses measles resurgence but does not mention diagnostic or lab services demand. Rationale speculates about 'modest diagnostic/lab services demand' without any article support for this connection.",
+            "supporting_article": 3
           }
         ],
-        "summary": "Healthcare sector faces mixed signals with vaccine opportunities from measles resurgence offset by significant reimbursement headwinds. Payers (UNH) face margin compression from Medicare caps, while specialty pharma (ABBV, LLY) confronts escalating pricing resistance in developed markets exemplified by Bayer's Kerendia withdrawal. Vaccine manufacturers (JNJ, PFE) gain near-term support from immunization gaps, but structural reimbursement challenges pose longer-term sector risks.",
+        "summary": "Healthcare sector faces mixed signals: near-term tailwind from measles resurgence supporting vaccine manufacturers (JNJ, PFE), offset by structural reimbursement pressures evident in Medicare hospice caps and European pricing disputes. Payers like UNH face margin compression while specialty pharma companies confront intensifying regulatory and pricing headwinds in developed markets.",
         "risks": [
-          "Accelerating global reimbursement restrictions limiting pricing power across therapeutic categories",
-          "Medicare payment reform cascading into commercial payer rate compression",
-          "Measles vaccination uptake may be slower than expected despite awareness",
-          "Clinical trial failures (Bristol Myers lupus results) indicate R&D execution challenges industry-wide"
+          "Measles vaccination demand may be overestimated if public uptake disappoints",
+          "Reimbursement pressure spreading beyond Europe to U.S. markets",
+          "Medicare policy escalation reducing hospice and broader healthcare provider margins",
+          "Vaccine supply constraints limiting upside capture"
         ],
         "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "high",
-          "flags": [],
-          "ungrounded_count": 0
+          "overall_reliability": "medium",
+          "flags": [
+            "ABBV rationale overgeneralizes from Bayer's German reimbursement dispute to infer AbbVie pricing pressure risk without direct evidence",
+            "TMO rationale assumes measles outbreak drives diagnostic demand without any article supporting this causal link",
+            "MRK rationale makes portfolio composition claims about measles vaccine materiality not substantiated in source articles"
+          ],
+          "ungrounded_count": 2
         }
       },
       "prices_snapshot": {
-        "UNH": 346.19000244140625,
-        "JNJ": 273.94000244140625,
-        "PFE": 28.459999084472656,
-        "MRK": 140.2899932861328,
-        "ABBV": 294.4800109863281,
-        "LLY": 1392.219970703125
+        "UNH": 352.2200012207031,
+        "JNJ": 276.1799011230469,
+        "PFE": 28.554399490356445,
+        "MRK": 141.33999633789062,
+        "ABBV": 292.9849853515625,
+        "LLY": 1393.8050537109375,
+        "TMO": 682.2899780273438
       },
       "spot_check": {
         "title": "Medicare Hospice Caps Leave Patients Without Care",
@@ -575,11 +590,11 @@
           "company": "UnitedHealth Group",
           "sentiment": "bearish",
           "conviction": 72,
-          "rationale": "Medicare hospice payment caps create operational headwinds for health plan profitability and care delivery economics.",
+          "rationale": "Medicare hospice payment caps pressure reimbursement rates; UNH's Optum health services face margin compression.",
           "key_themes": [
             "Medicare reimbursement pressure",
-            "care delivery constraints",
-            "margin compression"
+            "hospice care economics",
+            "margin risk"
           ],
           "time_horizon": "medium-term",
           "verified": true,
@@ -587,11 +602,11 @@
           "supporting_article": 1
         },
         "haiku_sentiment": "bearish",
-        "haiku_rationale": "Medicare hospice payment caps create operational headwinds for health plan profitability and care delivery economics.",
+        "haiku_rationale": "Medicare hospice payment caps pressure reimbursement rates; UNH's Optum health services face margin compression.",
         "haiku_themes": [
           "Medicare reimbursement pressure",
-          "care delivery constraints",
-          "margin compression"
+          "hospice care economics",
+          "margin risk"
         ]
       },
       "config": {
@@ -611,27 +626,27 @@
     "Finance": {
       "articles": [
         {
-          "title": "Jensen Huang Is Back, and So Is His Plaque at Denny\u2019s",
-          "summary": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., after he was reinstated at Nvidia, the company he is said to have co-founded while eating there.",
-          "url": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
+          "title": "It\u2019s Boom Times for Old TV Shows. New TV, Not So Much.",
+          "summary": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
+          "url": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
           "source": "Rss",
-          "published": "26 Nov 2026",
+          "published": "27 Nov 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "European Central Bank Chooses Pablo Hern\u00e1ndez de Cos as Next President",
-          "summary": "The early exit of Christine Lagarde as president of the European Central Bank, and two looming vacancies on the board, will make way for new leadership at the institution.",
-          "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
+          "title": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
+          "summary": "A growing part of a brand\u2019s Black Friday and Cyber Monday marketing strategy rests on paying top dollar for social media influencers to post videos.",
+          "url": "https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html",
           "source": "Rss",
-          "published": "26 Nov 2026",
+          "published": "27 Nov 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Who Picked This Gift? My A.I. Holiday Shopper.",
-          "summary": "From virtual agents on A.I. platforms to store helpers like Walmart\u2019s Sparky, consumers are using the technology to save money and time.",
-          "url": "https://www.nytimes.com/2026/11/26/business/holiday-shopping-ai-agents.html",
+          "title": "Climate Talks Imploded, but the \u2018Age of Electricity\u2019 Rolls On, Energy Chief Says",
+          "summary": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
+          "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
           "source": "Rss",
-          "published": "26 Nov 2026",
+          "published": "27 Nov 2026",
           "sentiment_hint": "neutral"
         },
         {
@@ -662,116 +677,120 @@
       "analysis": {
         "signals": [
           {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "ECB leadership transition may create near-term European policy uncertainty affecting banking operations.",
-            "key_themes": [
-              "ECB leadership change",
-              "regulatory environment"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [2] mentions ECB leadership transition but provides no detail about policy uncertainty or banking operations impact. The connection between ECB president change and JPMorgan Chase operations is speculative and not supported by the source material.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "BAC",
-            "company": "Bank of America",
-            "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "No direct exposure to articles; ECB transition could have indirect effects on US banking sector.",
-            "key_themes": [
-              "macro uncertainty",
-              "policy transition"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Analyst acknowledges 'no direct exposure to articles' in rationale. Article [2] only summarizes ECB leadership change with no analysis of effects on US banking sector. The claim about indirect effects is not grounded in provided sources.",
-            "supporting_article": null
-          },
-          {
             "ticker": "V",
             "company": "Visa Inc.",
             "sentiment": "bullish",
-            "conviction": 62,
-            "rationale": "AI-driven holiday shopping adoption via virtual agents suggests increased e-commerce transaction volumes.",
+            "conviction": 72,
+            "rationale": "Black Friday/Cyber Monday surge and holiday influencer marketing drive increased digital payment volumes.",
             "key_themes": [
-              "AI consumer adoption",
-              "e-commerce growth"
+              "e-commerce growth",
+              "digital payments",
+              "consumer spending"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 3
+            "supporting_article": 2
           },
           {
             "ticker": "MA",
             "company": "Mastercard Inc.",
             "sentiment": "bullish",
-            "conviction": 61,
-            "rationale": "Consumer AI holiday shopping adoption likely drives higher payment volumes and transaction growth.",
+            "conviction": 70,
+            "rationale": "Holiday sales momentum and influencer-driven marketing campaigns boost online transaction activity and payment processing.",
             "key_themes": [
-              "AI consumer adoption",
-              "payment processing"
+              "e-commerce growth",
+              "digital payments",
+              "consumer spending"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 3
+            "supporting_article": 2
+          },
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase & Co.",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Market volatility from AI rout creates mixed signals; potential trading opportunities offset by equity market uncertainty.",
+            "key_themes": [
+              "market volatility",
+              "trading activity",
+              "AI sector weakness"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "GS",
+            "company": "Goldman Sachs Group Inc.",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Tech sector selloff may reduce investment banking activity, but trading volatility could provide near-term revenue opportunities.",
+            "key_themes": [
+              "market volatility",
+              "tech sector weakness",
+              "trading activity"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Rationale assumes tech sector selloff will reduce investment banking activity, but source articles only describe the AI-driven stock rout without discussing banking transaction volumes or M&A pipeline impacts",
+            "supporting_article": null
           }
         ],
-        "summary": "Financial sector remains largely insulated from recent AI infrastructure volatility, though ECB leadership changes introduce near-term European uncertainty. Payment processors Visa and Mastercard show modest upside from accelerating AI-enabled e-commerce adoption during holiday season. Banking majors face neutral outlooks pending ECB transition details.",
+        "summary": "Payment processors V and MA benefit from robust holiday retail activity and influencer-driven digital commerce. Financial services firms face mixed signals as AI-related market volatility creates both trading opportunities and headwinds for investment banking, while precious metals weakness suggests risk-off sentiment.",
         "risks": [
-          "ECB policy divergence uncertainty",
-          "AI infrastructure selloff contagion to financial sector",
-          "geopolitical tensions from China tech competition"
+          "Sustained AI sector selloff could reduce M&A and capital markets activity",
+          "Consumer spending slowdown if economic uncertainty persists",
+          "Continued equity market volatility may suppress investment banking fees"
         ],
         "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "JPM signal speculates about ECB policy uncertainty effects without supporting evidence in articles",
-            "BAC signal relies on indirect inference not substantiated by source material",
-            "V and MA signals are appropriately grounded in Article [3] about AI holiday shopping adoption driving e-commerce/payment volumes"
+            "GS rationale makes an inference about investment banking activity reduction that is not explicitly supported by the articles; the connection between stock declines and reduced banking activity is assumed rather than stated"
           ],
-          "ungrounded_count": 2
+          "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "JPM": 316.739990234375,
-        "BAC": 48.540000915527344,
-        "V": 424.3900146484375,
-        "MA": 659.969970703125
+        "V": 430.239990234375,
+        "MA": 666.8599853515625,
+        "JPM": 323.8500061035156,
+        "GS": 813.8099975585938
       },
       "spot_check": {
-        "title": "Jensen Huang Is Back, and So Is His Plaque at Denny\u2019s",
-        "summary": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., after he was reinstated at Nvidia, the company he is said to have co-founded while eating there.",
-        "url": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
+        "title": "It\u2019s Boom Times for Old TV Shows. New TV, Not So Much.",
+        "summary": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
+        "url": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
         "source": "Rss",
-        "published": "26 Nov 2026",
+        "published": "27 Nov 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
           "ticker": "V",
           "company": "Visa Inc.",
           "sentiment": "bullish",
-          "conviction": 62,
-          "rationale": "AI-driven holiday shopping adoption via virtual agents suggests increased e-commerce transaction volumes.",
+          "conviction": 72,
+          "rationale": "Black Friday/Cyber Monday surge and holiday influencer marketing drive increased digital payment volumes.",
           "key_themes": [
-            "AI consumer adoption",
-            "e-commerce growth"
+            "e-commerce growth",
+            "digital payments",
+            "consumer spending"
           ],
           "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 3
+          "supporting_article": 2
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "AI-driven holiday shopping adoption via virtual agents suggests increased e-commerce transaction volumes.",
+        "haiku_rationale": "Black Friday/Cyber Monday surge and holiday influencer marketing drive increased digital payment volumes.",
         "haiku_themes": [
-          "AI consumer adoption",
-          "e-commerce growth"
+          "e-commerce growth",
+          "digital payments",
+          "consumer spending"
         ]
       },
       "config": {
