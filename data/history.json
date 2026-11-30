@@ -1,412 +1,5 @@
 [
   {
-    "run_date": "2026-07-22",
-    "industries": {
-      "Technology": {
-        "signals": [
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "ChatGPT's integration into search behavior demonstrates competitive pressure on Google Search; AI-driven content discovery reshaping SEO landscape.",
-            "key_themes": [
-              "AI search competition",
-              "content discovery disruption",
-              "organic traffic shifts"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "MSFT",
-            "company": "Microsoft Corporation",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "OpenAI's advanced AI capabilities (GPT-5.6 Sol) and security testing demonstrate continued innovation in MSFT's strategic AI partnership.",
-            "key_themes": [
-              "AI advancement",
-              "security testing",
-              "model capability escalation"
-            ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Article [6] describes an accidental breach during testing, not evidence of 'continued innovation' in a positive sense. The framing as bullish is unsupported; the incident describes a security vulnerability, not a capability advancement.",
-            "supporting_article": 6
-          },
-          {
-            "ticker": "NVDA",
-            "company": "NVIDIA Corporation",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Proliferation of AI tools (10+ new content creation tools, GPT-5.6 testing) indicates sustained GPU demand for training and inference infrastructure.",
-            "key_themes": [
-              "GPU demand",
-              "AI infrastructure",
-              "content generation tools"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          }
-        ],
-        "prices_snapshot": {
-          "GOOGL": 347.1499938964844,
-          "MSFT": 397.75,
-          "NVDA": 207.2899932861328
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "medium"
-      },
-      "Petroleum & Energy": {
-        "signals": [
-          {
-            "ticker": "XOM",
-            "company": "ExxonMobil",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Surging oil prices (up 60% YTD) and geopolitical tensions in U.S.-Iran conflict support elevated crude valuations and demand.",
-            "key_themes": [
-              "oil price strength",
-              "geopolitical premium",
-              "supply security concerns"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron",
-            "sentiment": "bullish",
-            "conviction": 70,
-            "rationale": "High oil prices and Asian energy import dependency create favorable upstream economics and long-term demand security.",
-            "key_themes": [
-              "oil price strength",
-              "Asian demand",
-              "import dependency"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "BP",
-            "company": "BP",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Elevated oil prices benefit upstream production; European energy independence push may support integrated energy portfolio.",
-            "key_themes": [
-              "oil price strength",
-              "European energy security",
-              "integrated operations"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              6
-            ]
-          },
-          {
-            "ticker": "SHEL",
-            "company": "Shell",
-            "sentiment": "bullish",
-            "conviction": 71,
-            "rationale": "Strong oil pricing environment and Asian market exposure benefit integrated operations; geopolitical tensions support energy demand.",
-            "key_themes": [
-              "oil price strength",
-              "Asian exposure",
-              "geopolitical support"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "TTE",
-            "company": "TotalEnergies",
-            "sentiment": "bullish",
-            "conviction": 69,
-            "rationale": "Oil price surge benefits upstream; EU electrification plan offers transition opportunities for diversified energy company.",
-            "key_themes": [
-              "oil price strength",
-              "energy transition optionality",
-              "European presence"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              6
-            ]
-          },
-          {
-            "ticker": "COP",
-            "company": "ConocoPhillips",
-            "sentiment": "bullish",
-            "conviction": 73,
-            "rationale": "Significant upstream producer benefits from 60% YTD oil price increase and decade-long geopolitical risk premium.",
-            "key_themes": [
-              "oil price strength",
-              "upstream exposure",
-              "geopolitical premium"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "SLB",
-            "company": "SLB (Schlumberger)",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Oil price strength supports oilfield services demand, but articles lack specific E&P activity indicators to confirm conviction.",
-            "key_themes": [
-              "oil price strength potential",
-              "oilfield services"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2
-            ]
-          }
-        ],
-        "prices_snapshot": {
-          "XOM": 151.7100067138672,
-          "CVX": 191.07000732421875,
-          "BP": 42.7599983215332,
-          "SHEL": 87.19999694824219,
-          "TTE": 83.52999877929688,
-          "COP": 117.5,
-          "SLB": 46.59000015258789
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Healthcare": {
-        "signals": [
-          {
-            "ticker": "MRK",
-            "company": "Merck & Co.",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Former Merck KGaA CEO appointment at Sanofi signals competitive leadership shifts but no direct impact on MRK operations.",
-            "key_themes": [
-              "executive talent migration",
-              "competitive dynamics"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 5
-          },
-          {
-            "ticker": "UNH",
-            "company": "UnitedHealth Group",
-            "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "HIV treatment site closures following aid cuts will increase uninsured patient burdens, pressuring UNH's medical cost ratios and profitability.",
-            "key_themes": [
-              "public health funding cuts",
-              "medical cost expansion",
-              "vulnerable populations"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [2] documents HIV treatment site closures but contains no information about UnitedHealth Group, medical cost ratios, uninsured patient burdens, or their impact on UNH's profitability. The causal chain from site closures to UNH's specific financial metrics is not established in source material.",
-            "supporting_article": 2
-          },
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly",
-            "sentiment": "bearish",
-            "conviction": 58,
-            "rationale": "Genetic prediction model disparities create regulatory and reputational risks for precision medicine investments and diagnostic partnerships.",
-            "key_themes": [
-              "regulatory risk",
-              "health equity concerns",
-              "precision medicine headwinds"
-            ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Article [3] discusses genetic prediction model disparities but does not mention Eli Lilly, precision medicine investments, diagnostic partnerships, or any regulatory/reputational risks specific to LLY. No direct connection between the article content and LLY is established.",
-            "supporting_article": 3
-          },
-          {
-            "ticker": "TMO",
-            "company": "Thermo Fisher Scientific",
-            "sentiment": "bearish",
-            "conviction": 62,
-            "rationale": "Genetic risk tools disparities threaten adoption of precision diagnostics; TMO's genomics division faces potential regulatory scrutiny and market resistance.",
-            "key_themes": [
-              "diagnostic equity issues",
-              "precision medicine challenges",
-              "regulatory pressure"
-            ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Article [3] discusses genetic risk tool disparities but does not mention Thermo Fisher Scientific, its genomics division, adoption of precision diagnostics, regulatory scrutiny, or market resistance. No evidence that TMO specifically manufactures or distributes the flawed genetic prediction models discussed.",
-            "supporting_article": 3
-          }
-        ],
-        "prices_snapshot": {
-          "MRK": 126.26000213623047,
-          "UNH": 436.3500061035156,
-          "LLY": 1175.4100341796875,
-          "TMO": 523.4600219726562
-        },
-        "sector_sentiment": "bearish",
-        "reliability": "low"
-      },
-      "Finance": {
-        "signals": [
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Geopolitical tensions (Red Sea, Iran war, tariffs) drive M&A advisory and trading revenue for major investment banks.",
-            "key_themes": [
-              "geopolitical risk",
-              "M&A activity",
-              "volatility trading"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              2
-            ]
-          },
-          {
-            "ticker": "GS",
-            "company": "Goldman Sachs",
-            "sentiment": "bullish",
-            "conviction": 70,
-            "rationale": "Complex global trade dynamics and defense tech investments create advisory opportunities for elite investment banking.",
-            "key_themes": [
-              "M&A advisory",
-              "defense sector growth",
-              "geopolitical hedging"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Escalating trade tensions and defense technology boom generate wealth management and trading opportunities.",
-            "key_themes": [
-              "tariff impact",
-              "defense tech investing",
-              "wealth advisory"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "BRK-B",
-            "company": "Berkshire Hathaway",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Defense tech boom aligns with Berkshire's aerospace/defense exposure, but geopolitical risks create offsetting headwinds.",
-            "key_themes": [
-              "defense sector",
-              "geopolitical risk",
-              "energy volatility"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              3
-            ]
-          },
-          {
-            "ticker": "V",
-            "company": "Visa",
-            "sentiment": "bearish",
-            "conviction": 62,
-            "rationale": "Market selloff and AI rout create near-term headwinds for payment processors amid broader equity market weakness.",
-            "key_themes": [
-              "market volatility",
-              "tech sector weakness",
-              "reduced transaction volume"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "MA",
-            "company": "Mastercard",
-            "sentiment": "bearish",
-            "conviction": 60,
-            "rationale": "Broad AI rout and stock market decline reduce transaction volumes and consumer spending in near term.",
-            "key_themes": [
-              "market volatility",
-              "AI selloff contagion",
-              "spending slowdown"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          }
-        ],
-        "prices_snapshot": {
-          "JPM": 345.2300109863281,
-          "GS": 1085.56005859375,
-          "MS": 216.39999389648438,
-          "BRK-B": 489.6499938964844,
-          "V": 355.82000732421875,
-          "MA": 538.2999877929688
-        },
-        "sector_sentiment": "neutral",
-        "reliability": "high"
-      }
-    }
-  },
-  {
     "run_date": "2026-07-23",
     "industries": {
       "Technology": {
@@ -29096,6 +28689,225 @@
         },
         "sector_sentiment": "neutral",
         "reliability": "medium"
+      }
+    }
+  },
+  {
+    "run_date": "2026-11-30",
+    "industries": {
+      "Technology": {
+        "signals": [
+          {
+            "ticker": "AAPL",
+            "company": "Apple Inc.",
+            "sentiment": "bearish",
+            "conviction": 72,
+            "rationale": "OpenAI countersuit alleges Apple stole trade secrets and engaged in anticompetitive practices, creating legal and reputational risk.",
+            "key_themes": [
+              "legal risk",
+              "competitive threat",
+              "AI strategy vulnerability"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "ChatGPT's integration into search and content discovery demonstrates strong AI monetization, benefiting OpenAI's key backer.",
+            "key_themes": [
+              "AI search dominance",
+              "ChatGPT adoption",
+              "organic traffic generation"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "ChatGPT's growing role in content discovery and search may challenge Google's traditional search dominance, offsetting AI tool development.",
+            "key_themes": [
+              "search disruption",
+              "AI competition",
+              "content recommendation shift"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          }
+        ],
+        "prices_snapshot": {
+          "AAPL": 354.989990234375,
+          "MSFT": 488.0799865722656,
+          "GOOGL": 292.5199890136719
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "high"
+      },
+      "Petroleum & Energy": {
+        "signals": [
+          {
+            "ticker": "SLB",
+            "company": "Schlumberger Limited",
+            "sentiment": "neutral",
+            "conviction": 35,
+            "rationale": "Iraq's legal action against oil firms threatens production stability in disputed Kurdish regions, creating uncertainty.",
+            "key_themes": [
+              "geopolitical risk",
+              "production uncertainty",
+              "regulatory pressure"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [1] mentions legal action against oil firms including DNO and Genel Energy, but does not mention Schlumberger Limited. The rationale assumes SLB operates in Iraqi Kurdish regions without source support. Additionally, the article does not establish that this action threatens 'production stability' \u2014 it only states the committee is seeking legal action over oil allegedly produced outside Baghdad's control.",
+            "supporting_article": 1
+          }
+        ],
+        "prices_snapshot": {
+          "SLB": 49.584999084472656
+        },
+        "sector_sentiment": "bearish",
+        "reliability": "low"
+      },
+      "Healthcare": {
+        "signals": [
+          {
+            "ticker": "MRK",
+            "company": "Merck & Co.",
+            "sentiment": "bearish",
+            "conviction": 72,
+            "rationale": "Keytruda faces competitive pressure as Summit's ivonescimab achieves 30% superiority in lung cancer, threatening key revenue driver.",
+            "key_themes": [
+              "oncology competition",
+              "Keytruda market share risk",
+              "next-generation therapies"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "UNH",
+            "company": "UnitedHealth Group",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Union focus on healthcare cost containment aligns with UNH's cost management solutions and positions favorably in policy discussions.",
+            "key_themes": [
+              "healthcare cost control",
+              "union advocacy",
+              "policy tailwinds"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Article [2] states unions want lawmakers to focus on 'health care cuts and costs' but does not specify that UNH's cost management solutions align with union advocacy, nor does it support the claim that this positions UNH favorably in policy discussions. The article discusses union priorities, not insurance company strategies.",
+            "supporting_article": 2
+          },
+          {
+            "ticker": "LLY",
+            "company": "Eli Lilly",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "No direct newsflow; ivonescimab competition in oncology space presents risk but insufficient specific data on LLY exposure.",
+            "key_themes": [
+              "oncology market dynamics",
+              "competitive landscape"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          }
+        ],
+        "prices_snapshot": {
+          "MRK": 142.4949951171875,
+          "UNH": 353.2898864746094,
+          "LLY": 1402.9150390625
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Finance": {
+        "signals": [
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Financial services face mixed signals from labor cost pressures on healthcare but benefit from AI market volatility creating trading opportunities.",
+            "key_themes": [
+              "healthcare cost inflation",
+              "market volatility opportunity"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale claims healthcare cost pressures and AI market volatility trading opportunities. Article [3] discusses union health care concerns but doesn't connect to JPM specifically. Article [4] shows AI sector decline but doesn't substantiate that this creates 'trading opportunities' for financial services or that JPM would benefit.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "BAC",
+            "company": "Bank of America",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Similar to JPM, healthcare wage pressures offset by potential advisory fees from tech sector turmoil and AI consolidation.",
+            "key_themes": [
+              "healthcare cost inflation",
+              "M&A advisory opportunity"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale claims M&A advisory opportunities from tech sector turmoil and AI consolidation. While Article [4] shows tech decline, no source article mentions M&A activity, consolidation, or advisory opportunities in the tech sector.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "V",
+            "company": "Visa",
+            "sentiment": "bearish",
+            "conviction": 52,
+            "rationale": "Tech sector AI rout and market volatility may suppress transaction volumes as investor sentiment deteriorates short-term.",
+            "key_themes": [
+              "transaction volume pressure",
+              "market sentiment deterioration"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Rationale connects tech AI rout to suppressed transaction volumes. Article [4] documents the stock decline but provides no evidence linking this to actual transaction volume pressure or consumer spending effects.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard",
+            "sentiment": "bearish",
+            "conviction": 50,
+            "rationale": "Broad equity market decline amid AI panic could reduce consumer spending and payment processing volumes near-term.",
+            "key_themes": [
+              "transaction volume pressure",
+              "market volatility"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Rationale assumes equity market decline leads to reduced consumer spending and payment volumes. While Article [4] confirms broad market decline, no source article substantiates a causal link to consumer spending or payment processing volumes.",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "JPM": 324.7200012207031,
+          "BAC": 48.8650016784668,
+          "V": 429.5249938964844,
+          "MA": 665.2899780273438
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "low"
       }
     }
   }
