@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-11-30",
-  "run_time": "2026-11-30T19:56:34.576235Z",
+  "run_date": "2026-12-02",
+  "run_time": "2026-12-02T03:56:44.763614Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,60 +29,63 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "My favorite Govee lamps are more than 30 percent off today",
-          "summary": "If you\u2019re looking for a holiday gift or discounted smart lighting, Govee\u2019s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling it for $53.99 ($26 off) for Cyber Monday, which matches its best price to date. Govee\u2019s [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
+          "title": "Congress passed a giant infrastructure bill",
+          "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but [&#8230;]",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
           "source": "Theverge",
-          "published": "30 Nov 2026",
+          "published": "01 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-          "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
+          "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his [&#8230;]",
+          "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
           "source": "Theverge",
-          "published": "30 Nov 2026",
+          "published": "01 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Nintendo\u2019s Switch 2 console is $50 off for Cyber Monday",
-          "summary": "If you\u2019re hoping to save some cash on a Nintendo Switch 2, you can still do so through Saturday, December 5th, giving you a few more days to take advantage of the excellent holiday promo. For a limited time, Nintendo has knocked $50 off one of its two current console bundles, temporarily rolling back the [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+          "title": "Itch.io announces indie game festival after Steam cancellation",
+          "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get [&#8230;]",
+          "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
           "source": "Theverge",
-          "published": "30 Nov 2026",
+          "published": "01 Dec 2026",
           "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "AAPL",
-            "company": "Apple Inc.",
-            "sentiment": "bearish",
-            "conviction": 72,
-            "rationale": "OpenAI countersuit alleges Apple stole trade secrets and engaged in anticompetitive practices, creating legal and reputational risk.",
+            "ticker": "NVDA",
+            "company": "NVIDIA Corporation",
+            "sentiment": "bullish",
+            "conviction": 82,
+            "rationale": "Infrastructure bill fast-tracks AI data center power projects; CEO Huang navigating export controls and regulatory scrutiny",
             "key_themes": [
-              "legal risk",
-              "competitive threat",
-              "AI strategy vulnerability"
+              "AI data center infrastructure",
+              "regulatory compliance",
+              "geopolitical risk management"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 5
+            "supporting_article": [
+              4,
+              5
+            ]
           },
           {
             "ticker": "MSFT",
             "company": "Microsoft Corporation",
             "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "ChatGPT's integration into search and content discovery demonstrates strong AI monetization, benefiting OpenAI's key backer.",
+            "conviction": 71,
+            "rationale": "ChatGPT integration driving organic SEO displacement and AI-powered content recommendation, benefiting enterprise AI adoption",
             "key_themes": [
-              "AI search dominance",
-              "ChatGPT adoption",
-              "organic traffic generation"
+              "AI search integration",
+              "organic traffic generation",
+              "content creation AI"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 2
@@ -92,25 +95,42 @@
             "company": "Alphabet Inc.",
             "sentiment": "neutral",
             "conviction": 55,
-            "rationale": "ChatGPT's growing role in content discovery and search may challenge Google's traditional search dominance, offsetting AI tool development.",
+            "rationale": "ChatGPT's growing role in content discovery and traffic diversion poses competitive threat to traditional search model",
             "key_themes": [
-              "search disruption",
-              "AI competition",
-              "content recommendation shift"
+              "AI search competition",
+              "organic traffic displacement",
+              "content recommendation"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "TSM",
+            "company": "Taiwan Semiconductor Manufacturing Company",
+            "sentiment": "bullish",
+            "conviction": 73,
+            "rationale": "Infrastructure bill and AI data center acceleration increase demand for advanced chip manufacturing; geopolitical focus on supply security",
+            "key_themes": [
+              "AI chip demand",
+              "supply chain security",
+              "infrastructure investment"
             ],
             "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 2
+            "supporting_article": 4
           }
         ],
-        "summary": "The tech sector shows mixed signals driven by AI advancement and legal friction. ChatGPT's integration into user workflows presents both opportunity (MSFT) and competitive risk (GOOGL), while Apple faces material legal exposure from OpenAI over alleged trade secret theft. The broader AI tool ecosystem continues expanding with open-source projects gaining momentum, favoring companies with strong AI infrastructure and partnerships.",
+        "summary": "The tech sector shows bullish momentum driven by accelerating AI infrastructure investment (infrastructure bill fast-tracking data centers) and AI tool proliferation transforming content creation and search dynamics. NVDA and TSM benefit from hardware demand surge, while MSFT gains from ChatGPT's expanding role in content discovery. Regulatory scrutiny on chip exports and competitive AI search threats present near-term headwinds.",
         "risks": [
-          "Escalating IP litigation between major tech players could slow AI development and partnerships",
-          "Open-source AI tools (REA with 430k GitHub stars) may commoditize proprietary AI advantages",
-          "Regulatory scrutiny on anticompetitive practices cited in OpenAI-Apple dispute could impact tech majors"
+          "NVDA CEO regulatory scrutiny and export control compliance",
+          "GOOGL competitive threat from AI-powered search displacement",
+          "geopolitical tensions affecting semiconductor supply chains",
+          "infrastructure bill implementation delays"
         ],
-        "sector_sentiment": "neutral",
+        "sector_sentiment": "bullish",
         "verification": {
           "overall_reliability": "high",
           "flags": [],
@@ -118,9 +138,10 @@
         }
       },
       "prices_snapshot": {
-        "AAPL": 354.989990234375,
-        "MSFT": 488.0799865722656,
-        "GOOGL": 292.5199890136719
+        "NVDA": 156.6699981689453,
+        "MSFT": 475.4599914550781,
+        "GOOGL": 299.9800109863281,
+        "TSM": 378.32000732421875
       },
       "spot_check": {
         "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
@@ -130,27 +151,30 @@
         "published": "05 Nov 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "AAPL",
-          "company": "Apple Inc.",
-          "sentiment": "bearish",
-          "conviction": 72,
-          "rationale": "OpenAI countersuit alleges Apple stole trade secrets and engaged in anticompetitive practices, creating legal and reputational risk.",
+          "ticker": "NVDA",
+          "company": "NVIDIA Corporation",
+          "sentiment": "bullish",
+          "conviction": 82,
+          "rationale": "Infrastructure bill fast-tracks AI data center power projects; CEO Huang navigating export controls and regulatory scrutiny",
           "key_themes": [
-            "legal risk",
-            "competitive threat",
-            "AI strategy vulnerability"
+            "AI data center infrastructure",
+            "regulatory compliance",
+            "geopolitical risk management"
           ],
           "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 5
+          "supporting_article": [
+            4,
+            5
+          ]
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "OpenAI countersuit alleges Apple stole trade secrets and engaged in anticompetitive practices, creating legal and reputational risk.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Infrastructure bill fast-tracks AI data center power projects; CEO Huang navigating export controls and regulatory scrutiny",
         "haiku_themes": [
-          "legal risk",
-          "competitive threat",
-          "AI strategy vulnerability"
+          "AI data center infrastructure",
+          "regulatory compliance",
+          "geopolitical risk management"
         ]
       },
       "config": {
@@ -170,27 +194,35 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son",
-          "summary": "An Iraqi government committee is seeking legal action against the Kurdistan Regional Government, four oil companies including Norway's DNO and Turkey's Genel Energy, and a son of former Kurdish leader Masoud Barzani, over oil it says was produced, moved and sold outside Baghdad's control. The state news agency INA carried the committee's six recommendations on Monday, a day before federal and Kurdish officials were due in Baghdad for a national dialogue conference meant to settle the fight over ",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraqi-Panel-Targets-Kurdish-Government-Oil-Firms-and-Barzanis-Son.html",
+          "title": "Argentina\u2019s $51 Billion LNG Gamble Is a Bet on Asian Demand",
+          "summary": "Argentina\u2019s YPF this week announced a decision to move forward with a liquefied natural gas export project that would cost over $50 billion and produce 12 million tons of LNG annually. The decision comes amid a continuing squeeze in global liquefied gas supply caused by the war in the Persian Gulf. The question some are asking is, what happens to all that new LNG capacity when the war ends? The Argentina LNG project, which will take until 2031 to build, will source its natural gas from the vast ",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html",
           "source": "Oilprice",
-          "published": "30 Nov 2026",
-          "sentiment_hint": "bullish"
+          "published": "02 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "China\u2019s Push for Central Asian Connectivity Gains Speed",
-          "summary": "A Eurasian Development Bank report details the rapid growth of connectivity between China and Central Asia in 2020-2025. The report, published November 19 and titled Central Asia\u2019s Transport Links with China, states that 51 million tons of freight moved between Central Asia and the PRC by rail and road in 2025. Continued growth is projected in the coming years, enabled by steadily expanding infrastructure. For example, the Kazakh Transport Ministry reports that construction work on the Bakhty-Ay",
-          "url": "https://oilprice.com/Energy/Energy-General/Chinas-Push-for-Central-Asian-Connectivity-Gains-Speed.html",
+          "title": "LNG Glut Is Coming, But Not For A Few Years",
+          "summary": "It\u2019s been a difficult year for global LNG buyers who have had to contend with disrupted term supplies at the Strait of Hormuz and soaring spot prices in tightening markets. Things will likely get worse before they get better, as gas importers, consumers, and industry in Europe will have to go through this winter without Qatari LNG supply, with gas prices tripled compared to last year\u2019s and gas inventories at multi-year lows. The Middle East crisis delayed by at least two years the global LNG glu",
+          "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Is-Coming-But-Not-For-A-Few-Years.html",
           "source": "Oilprice",
-          "published": "30 Nov 2026",
-          "sentiment_hint": "bullish"
+          "published": "02 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
-          "summary": "The UK\u2019s National Grid plans to invest $15.7 billion (\u00a312 billion) in its electricity distribution business by 2033 to strengthen and expand the electricity network connections for more than 20 million UK residents. National Grid on Monday published its ED3 business plan for its Electricity Distribution (NGED) business, covering the price control period April 2028 to March 2033. The business plan entails \u00a312 billion of proposed investment, which would be about 50% higher compared to the previous",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+          "title": "Ford to End German Carmaking: \u201cThe Most Expensive Place to Build a Car\u201d",
+          "summary": "Ford Motor Company (NYSE: F) is ending nearly a century of car manufacturing in Germany, dealing another blow to Europe's largest economy as its automotive industry struggles with soaring production costs, intensifying Chinese competition, and a costly transition to electric vehicles. The U.S. automaker announced on Tuesday that it would cease vehicle production at its Cologne Niehl factory in June 2028, affecting around 2,300 jobs and triggering special charges of up to $2.2 billion. The site, ",
+          "url": "https://oilprice.com/Energy/Energy-General/Ford-to-End-German-Carmaking-The-Most-Expensive-Place-to-Build-a-Car.html",
           "source": "Oilprice",
-          "published": "30 Nov 2026",
+          "published": "01 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Ormat to buy geothermal complex and storage projects for $340m",
+          "summary": "Ormat Technologies has agreed to acquire the Coso geothermal power complex along with two battery energy storage projects from affiliates of Atlantica Sustainable Infrastructure in a deal valued at $340m.",
+          "url": "https://www.energymonitor.ai/news/ormat-technologies-geothermal-complex/",
+          "source": "Energymonitor",
+          "published": "01 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
@@ -208,84 +240,134 @@
           "source": "Energymonitor",
           "published": "30 Nov 2026",
           "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Rezolv Energy selects Vestas for 292.5MW Romanian wind project",
-          "summary": "Rezolv Energy has signed an agreement with Vestas to supply 45 turbines for the 292.5MW Dunarea East wind farm.",
-          "url": "https://www.energymonitor.ai/news/rezolv-energy-selects-vestas-romanian-wind/",
-          "source": "Energymonitor",
-          "published": "27 Nov 2026",
-          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "SLB",
-            "company": "Schlumberger Limited",
-            "sentiment": "neutral",
-            "conviction": 35,
-            "rationale": "Iraq's legal action against oil firms threatens production stability in disputed Kurdish regions, creating uncertainty.",
+            "ticker": "TTE",
+            "company": "TotalEnergies SE",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Tight LNG markets support higher realized prices through 2028-2031; Argentina project validates long-term demand thesis.",
             "key_themes": [
-              "geopolitical risk",
-              "production uncertainty",
-              "regulatory pressure"
+              "LNG supply tightness",
+              "pricing power",
+              "long-term contracts"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              2
+            ]
+          },
+          {
+            "ticker": "SHEL",
+            "company": "Shell plc",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "LNG supply deficit persists 2-3 years; Middle East disruptions sustain premium pricing for existing production capacity.",
+            "key_themes": [
+              "LNG premium pricing",
+              "supply disruptions",
+              "earnings upside"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2
+            ]
+          },
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "No direct LNG exposure mentioned; beneficiary of tight gas markets but not specifically highlighted in articles.",
+            "key_themes": [
+              "natural gas upside",
+              "indirect exposure"
             ],
             "time_horizon": "medium-term",
             "verified": false,
-            "verification_issue": "Article [1] mentions legal action against oil firms including DNO and Genel Energy, but does not mention Schlumberger Limited. The rationale assumes SLB operates in Iraqi Kurdish regions without source support. Additionally, the article does not establish that this action threatens 'production stability' \u2014 it only states the committee is seeking legal action over oil allegedly produced outside Baghdad's control.",
-            "supporting_article": 1
+            "verification_issue": "Rationale claims ConocoPhillips has 'no direct LNG exposure mentioned' and is only an 'indirect beneficiary' \u2014 but this is an admission that the articles provide no basis for the signal. The analyst offers no specific evidence linking COP to tight gas markets from the provided sources.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "XOM",
+            "company": "Exxon Mobil Corporation",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "LNG supply tightness supportive, but no specific project involvement or exposure detailed in provided articles.",
+            "key_themes": [
+              "gas market dynamics",
+              "limited direct impact"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Rationale states 'no specific project involvement or exposure detailed in provided articles' \u2014 this is a self-admission that the signal lacks grounding. While LNG supply tightness is documented, no article links Exxon Mobil to this dynamic or positions it as a beneficiary.",
+            "supporting_article": null
           }
         ],
-        "summary": "The petroleum sector faces headwinds from geopolitical tensions in Iraq's Kurdish regions and accelerating global energy transition. Articles 3-6 highlight substantial capital flows into renewable infrastructure and grid modernization, signaling structural demand shifts away from traditional oil. Central Asian connectivity growth (Article 2) may benefit midstream operations, but cannot offset broader energy transition pressures.",
+        "summary": "Global LNG markets face 2-3 year supply deficit due to Persian Gulf disruptions, supporting realized prices for major producers through 2028-2031. Argentina's $51B project and delayed LNG glut creation benefit incumbent producers with existing capacity. Renewable energy expansion and energy transition headwinds present offsetting medium-to-long-term structural challenges to fossil fuel demand.",
         "risks": [
-          "Iraqi government enforcement actions could disrupt oil production and company operations in Kurdistan",
-          "Accelerating renewable energy deployment and grid investment reduces long-term demand for hydrocarbons",
-          "Geopolitical tensions in Middle East may escalate, affecting regional oil supply stability"
+          "Persian Gulf conflict resolution could collapse LNG spot premiums faster than expected",
+          "Argentina LNG project delays or cost overruns could reduce supply assumptions",
+          "Accelerating energy transition and renewable capacity buildout erodes long-term gas demand",
+          "Buyer demand destruction from sustained high prices may dampen projected volumes"
         ],
-        "sector_sentiment": "bearish",
+        "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "low",
+          "overall_reliability": "medium",
           "flags": [
-            "Schlumberger (SLB) is not mentioned in any source article",
-            "Rationale assumes SLB operates in disputed Kurdish oil regions without evidence",
-            "The characterization of the legal action as threatening 'production stability' is not supported; the article only describes the committee's allegations and recommendations"
+            "COP and XOM signals lack grounding: analyst acknowledged lack of evidence but assigned positive sentiment anyway",
+            "TTE and SHEL signals are well-supported by Articles [1] and [2] on LNG supply tightness and long-term demand",
+            "No articles mention TotalEnergies, Shell, ConocoPhillips, or Exxon Mobil by name, limiting verification of company-specific claims"
           ],
-          "ungrounded_count": 1
+          "ungrounded_count": 2
         }
       },
       "prices_snapshot": {
-        "SLB": 49.584999084472656
+        "TTE": 87.83000183105469,
+        "SHEL": 97.45999908447266,
+        "COP": 140.0,
+        "XOM": 162.11000061035156
       },
       "spot_check": {
-        "title": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son",
-        "summary": "An Iraqi government committee is seeking legal action against the Kurdistan Regional Government, four oil companies including Norway's DNO and Turkey's Genel Energy, and a son of former Kurdish leader Masoud Barzani, over oil it says was produced, moved and sold outside Baghdad's control. The state news agency INA carried the committee's six recommendations on Monday, a day before federal and Kurdish officials were due in Baghdad for a national dialogue conference meant to settle the fight over ",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraqi-Panel-Targets-Kurdish-Government-Oil-Firms-and-Barzanis-Son.html",
+        "title": "LNG Glut Is Coming, But Not For A Few Years",
+        "summary": "It\u2019s been a difficult year for global LNG buyers who have had to contend with disrupted term supplies at the Strait of Hormuz and soaring spot prices in tightening markets. Things will likely get worse before they get better, as gas importers, consumers, and industry in Europe will have to go through this winter without Qatari LNG supply, with gas prices tripled compared to last year\u2019s and gas inventories at multi-year lows. The Middle East crisis delayed by at least two years the global LNG glu",
+        "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Is-Coming-But-Not-For-A-Few-Years.html",
         "source": "Oilprice",
-        "published": "30 Nov 2026",
-        "sentiment_hint": "bullish",
+        "published": "02 Dec 2026",
+        "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "SLB",
-          "company": "Schlumberger Limited",
-          "sentiment": "neutral",
-          "conviction": 35,
-          "rationale": "Iraq's legal action against oil firms threatens production stability in disputed Kurdish regions, creating uncertainty.",
+          "ticker": "TTE",
+          "company": "TotalEnergies SE",
+          "sentiment": "bullish",
+          "conviction": 72,
+          "rationale": "Tight LNG markets support higher realized prices through 2028-2031; Argentina project validates long-term demand thesis.",
           "key_themes": [
-            "geopolitical risk",
-            "production uncertainty",
-            "regulatory pressure"
+            "LNG supply tightness",
+            "pricing power",
+            "long-term contracts"
           ],
-          "time_horizon": "medium-term",
-          "verified": false,
-          "verification_issue": "Article [1] mentions legal action against oil firms including DNO and Genel Energy, but does not mention Schlumberger Limited. The rationale assumes SLB operates in Iraqi Kurdish regions without source support. Additionally, the article does not establish that this action threatens 'production stability' \u2014 it only states the committee is seeking legal action over oil allegedly produced outside Baghdad's control.",
-          "supporting_article": 1
+          "time_horizon": "long-term",
+          "verified": true,
+          "verification_issue": null,
+          "supporting_article": [
+            1,
+            2
+          ]
         },
-        "haiku_sentiment": "neutral",
-        "haiku_rationale": "Iraq's legal action against oil firms threatens production stability in disputed Kurdish regions, creating uncertainty.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Tight LNG markets support higher realized prices through 2028-2031; Argentina project validates long-term demand thesis.",
         "haiku_themes": [
-          "geopolitical risk",
-          "production uncertainty",
-          "regulatory pressure"
+          "LNG supply tightness",
+          "pricing power",
+          "long-term contracts"
         ]
       },
       "config": {
@@ -305,49 +387,49 @@
     "Healthcare": {
       "articles": [
         {
-          "title": "Can Exposure to Black Mold Really Induce Murderous Rage?",
-          "summary": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there\u2019s no scientific evidence to support that.",
-          "url": "https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html",
+          "title": "Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner",
+          "summary": "Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.",
+          "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
           "source": "Rss",
-          "published": "29 Nov 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
-          "summary": "Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.",
-          "url": "https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html",
-          "source": "Rss",
-          "published": "30 Nov 2026",
+          "published": "01 Dec 2026",
           "sentiment_hint": "bearish"
         },
         {
-          "title": "How a Cold War Peptide Landed on the F.D.A.\u2019s Agenda",
-          "summary": "The peptide epitalon is now available by prescription in the United States. Its origin story starts with a Soviet meat-processing plant.",
-          "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html",
+          "title": "\u2018Paradoxical\u2019 Clue Helps Unravel the Cruel Biology of Early Alzheimer\u2019s",
+          "summary": "Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.",
+          "url": "https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html",
           "source": "Rss",
-          "published": "28 Nov 2026",
+          "published": "01 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "<a href=\"https://www.fiercepharma.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech\" hreflang=\"en\">GSK subs in AZ vet to replace cancer chief heading to BioNTech</a>",
-          "summary": "GSK\u2019s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca.",
-          "url": "https://www.fiercepharma.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
+          "title": "Colorado Starts an Effort to Provide Health Care Cost Transparency",
+          "summary": "Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.",
+          "url": "https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html",
+          "source": "Rss",
+          "published": "01 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "<a href=\"https://www.fiercepharma.com/pharma/following-qulipta-abbvie-scopes-out-menstrual-migraine-prevention-filing-cgrp-blockbuster\" hreflang=\"en\">Following Qulipta, AbbVie scopes out menstrual migraine prevention filing for CGRP blockbuster Ubrelvy</a>",
+          "summary": "Some seven years on from the CGRP receptor antagonist\u2019s FDA approval as a migraine treatment, AbbVie is laying out the case for Ubrelvy as a preventive medicine for women struggling with migraine attacks around their menstrual periods.",
+          "url": "https://www.fiercepharma.com/pharma/following-qulipta-abbvie-scopes-out-menstrual-migraine-prevention-filing-cgrp-blockbuster",
           "source": "Fiercepharma",
           "published": "",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "<a href=\"https://www.fiercepharma.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death\" hreflang=\"en\">Summit\u2019s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit</a>",
-          "summary": "Summit\u2019s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody\u2014and the entire class\u2014as a potential next-generation oncology backbone.",
-          "url": "https://www.fiercepharma.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+          "title": "<a href=\"https://www.fiercepharma.com/pharma/jj-details-55b-us-investment-plan-850m-spend-rd-and-manufacturing-upgrades\" hreflang=\"en\">J&amp;J adds more color to massive US investment with $850M outlay on R&amp;D, manufacturing upgrades</a>",
+          "summary": "Nearly halfway through the particulars of its $55 billion U.S. investment pledge, Johnson &amp; Johnson has laid out plans for R&amp;D and manufacturing expansions at facilities in California and Puerto Rico.",
+          "url": "https://www.fiercepharma.com/pharma/jj-details-55b-us-investment-plan-850m-spend-rd-and-manufacturing-upgrades",
           "source": "Fiercepharma",
           "published": "",
-          "sentiment_hint": "bullish"
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "<a href=\"https://www.fiercepharma.com/pharma/bayer-commits-eur500m-beijing-expansion-ramping-momentum-china\" hreflang=\"en\">Bayer commits \u20ac500M to Beijing expansion, ramping up momentum in China</a>",
-          "summary": "After a critical approval by Chinese regulators and an early-stage deal with Hansoh Pharma, Bayer is adding to its momentum in China with a 500-million-euro investment in its Beijing production facility.",
-          "url": "https://www.fiercepharma.com/pharma/bayer-commits-eur500m-beijing-expansion-ramping-momentum-china",
+          "title": "<a href=\"https://www.fiercepharma.com/marketing/seat-table-bms-whips-schizophrenia-community-cooking-events-cobenfy-connections-push\" hreflang=\"en\">A seat at the table: BMS whips up schizophrenia community cooking events in Cobenfy Connections push</a>",
+          "summary": "The company hosted two in-person community dinner and cooking events this year in Chicago and LA, inviting people with schizophrenia and their caretakers to take part in a hands-on experience and discuss their care journey with others who may relate.",
+          "url": "https://www.fiercepharma.com/marketing/seat-table-bms-whips-schizophrenia-community-cooking-events-cobenfy-connections-push",
           "source": "Fiercepharma",
           "published": "",
           "sentiment_hint": "neutral"
@@ -356,102 +438,121 @@
       "analysis": {
         "signals": [
           {
-            "ticker": "MRK",
-            "company": "Merck & Co.",
-            "sentiment": "bearish",
+            "ticker": "ABBV",
+            "company": "AbbVie Inc.",
+            "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Keytruda faces competitive pressure as Summit's ivonescimab achieves 30% superiority in lung cancer, threatening key revenue driver.",
+            "rationale": "Ubrelvy menstrual migraine prevention filing expands CGRP blockbuster addressable market and revenue runway.",
             "key_themes": [
-              "oncology competition",
-              "Keytruda market share risk",
-              "next-generation therapies"
+              "label expansion",
+              "CGRP franchise growth",
+              "migraine market penetration"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "$850M R&D and manufacturing investments signal confidence in pipeline and domestic production capabilities.",
+            "key_themes": [
+              "capital allocation",
+              "manufacturing expansion",
+              "R&D investment"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
             "supporting_article": 5
+          },
+          {
+            "ticker": "LLY",
+            "company": "Eli Lilly and Company",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Alzheimer's tau research breakthrough could benefit tau-targeting programs, but early-stage uncertainty remains.",
+            "key_themes": [
+              "Alzheimer's research",
+              "tau pathology",
+              "treatment innovation"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Article [2] discusses tau research breakthrough but does not mention Eli Lilly or any company-specific programs. Analyst assumes LLY benefits from tau research without source support.",
+            "supporting_article": null
           },
           {
             "ticker": "UNH",
             "company": "UnitedHealth Group",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Union focus on healthcare cost containment aligns with UNH's cost management solutions and positions favorably in policy discussions.",
+            "sentiment": "bearish",
+            "conviction": 62,
+            "rationale": "Colorado cost transparency initiatives increase regulatory pressure on payer margins and negotiation leverage.",
             "key_themes": [
-              "healthcare cost control",
-              "union advocacy",
-              "policy tailwinds"
-            ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Article [2] states unions want lawmakers to focus on 'health care cuts and costs' but does not specify that UNH's cost management solutions align with union advocacy, nor does it support the claim that this positions UNH favorably in policy discussions. The article discusses union priorities, not insurance company strategies.",
-            "supporting_article": 2
-          },
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "No direct newsflow; ivonescimab competition in oncology space presents risk but insufficient specific data on LLY exposure.",
-            "key_themes": [
-              "oncology market dynamics",
-              "competitive landscape"
+              "price transparency",
+              "regulatory pressure",
+              "margin compression risk"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 5
+            "supporting_article": 3
           }
         ],
-        "summary": "Healthcare sector shows mixed signals with significant oncology competitive dynamics emerging. Merck faces material Keytruda revenue risk from superior competing therapies, while cost-containment themes benefiting health insurers like UnitedHealth gain political momentum. Pipeline innovation remains robust but established franchises face incremental pressure.",
+        "summary": "Healthcare sector shows mixed signals with positive drug development news offset by regulatory headwinds. FDA leadership change under RFK Jr. introduces uncertainty around vaccine and drug approval policies, while emerging cost transparency requirements threaten payer economics. Pharma companies benefit from pipeline expansion and R&D investment, but face potential approval pathway volatility.",
         "risks": [
-          "Keytruda revenue cliff risk if ivonescimab gains market share",
-          "regulatory uncertainty around novel cancer therapies",
-          "political pressure on drug pricing limiting industry pricing power"
+          "RFK Jr.-appointed FDA commissioner's vaccine skepticism could disrupt immunology portfolios and approval timelines",
+          "Cost transparency mandates expanding beyond Colorado could compress pricing power across the sector",
+          "Regulatory uncertainty around drug approval standards under new FDA leadership",
+          "Long development timelines for Alzheimer's tau therapies create execution risk"
         ],
         "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "UNH signal makes an unsupported logical leap: union advocacy for cost containment does not establish that UNH benefits from this or is positioned favorably\u2014this is analyst inference not grounded in source material"
+            "LLY signal lacks grounding: The Alzheimer's tau research article does not mention Eli Lilly or confirm the company has tau-targeting programs in development. The analyst made an unsupported inference that generic tau research benefits LLY specifically."
           ],
           "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "MRK": 142.4949951171875,
-        "UNH": 353.2898864746094,
-        "LLY": 1402.9150390625
+        "ABBV": 284.8299865722656,
+        "JNJ": 265.80999755859375,
+        "LLY": 1376.93994140625,
+        "UNH": 350.6000061035156
       },
       "spot_check": {
-        "title": "Can Exposure to Black Mold Really Induce Murderous Rage?",
-        "summary": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there\u2019s no scientific evidence to support that.",
-        "url": "https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html",
-        "source": "Rss",
-        "published": "29 Nov 2026",
+        "title": "<a href=\"https://www.fiercepharma.com/pharma/following-qulipta-abbvie-scopes-out-menstrual-migraine-prevention-filing-cgrp-blockbuster\" hreflang=\"en\">Following Qulipta, AbbVie scopes out menstrual migraine prevention filing for CGRP blockbuster Ubrelvy</a>",
+        "summary": "Some seven years on from the CGRP receptor antagonist\u2019s FDA approval as a migraine treatment, AbbVie is laying out the case for Ubrelvy as a preventive medicine for women struggling with migraine attacks around their menstrual periods.",
+        "url": "https://www.fiercepharma.com/pharma/following-qulipta-abbvie-scopes-out-menstrual-migraine-prevention-filing-cgrp-blockbuster",
+        "source": "Fiercepharma",
+        "published": "",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "MRK",
-          "company": "Merck & Co.",
-          "sentiment": "bearish",
+          "ticker": "ABBV",
+          "company": "AbbVie Inc.",
+          "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Keytruda faces competitive pressure as Summit's ivonescimab achieves 30% superiority in lung cancer, threatening key revenue driver.",
+          "rationale": "Ubrelvy menstrual migraine prevention filing expands CGRP blockbuster addressable market and revenue runway.",
           "key_themes": [
-            "oncology competition",
-            "Keytruda market share risk",
-            "next-generation therapies"
+            "label expansion",
+            "CGRP franchise growth",
+            "migraine market penetration"
           ],
           "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 5
+          "supporting_article": 4
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "Keytruda faces competitive pressure as Summit's ivonescimab achieves 30% superiority in lung cancer, threatening key revenue driver.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Ubrelvy menstrual migraine prevention filing expands CGRP blockbuster addressable market and revenue runway.",
         "haiku_themes": [
-          "oncology competition",
-          "Keytruda market share risk",
-          "next-generation therapies"
+          "label expansion",
+          "CGRP franchise growth",
+          "migraine market penetration"
         ]
       },
       "config": {
@@ -471,28 +572,28 @@
     "Finance": {
       "articles": [
         {
-          "title": "Fired Warner Bros. Film Chiefs Land at Netflix",
-          "summary": "Pamela Abdy and Michael De Luca will run their own film label, which will produce five movies a year.",
-          "url": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
+          "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+          "summary": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
           "source": "Rss",
-          "published": "30 Nov 2026",
+          "published": "02 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
-          "summary": "The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.",
-          "url": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+          "title": "Warren Buffett Wanted Most People Investing in Index Funds",
+          "summary": "Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn\u2019t mean he wanted you to try to do the same thing.",
+          "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
           "source": "Rss",
-          "published": "30 Nov 2026",
+          "published": "02 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
-          "summary": "Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.",
-          "url": "https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html",
+          "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+          "summary": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
           "source": "Rss",
-          "published": "30 Nov 2026",
-          "sentiment_hint": "bearish"
+          "published": "02 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
           "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -522,117 +623,153 @@
       "analysis": {
         "signals": [
           {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Financial services face mixed signals from labor cost pressures on healthcare but benefit from AI market volatility creating trading opportunities.",
+            "ticker": "BRK-B",
+            "company": "Berkshire Hathaway Inc.",
+            "sentiment": "bearish",
+            "conviction": 72,
+            "rationale": "Warren Buffett's death removes a guiding investment philosophy and may trigger portfolio reassessment by successor leadership.",
             "key_themes": [
-              "healthcare cost inflation",
-              "market volatility opportunity"
+              "leadership transition",
+              "investment philosophy uncertainty",
+              "portfolio management changes"
             ],
             "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase & Co.",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Financial sector broadly resilient to AI sector volatility; no direct negative impact from DeepSeek rout or Buffett's passing.",
+            "key_themes": [
+              "sector stability",
+              "wealth management opportunity"
+            ],
+            "time_horizon": "short-term",
             "verified": false,
-            "verification_issue": "Rationale claims healthcare cost pressures and AI market volatility trading opportunities. Article [3] discusses union health care concerns but doesn't connect to JPM specifically. Article [4] shows AI sector decline but doesn't substantiate that this creates 'trading opportunities' for financial services or that JPM would benefit.",
+            "verification_issue": "Rationale claims financial sector resilience to AI volatility and wealth management opportunity, but source articles provide no information about JPMorgan Chase, financial sector impacts, or wealth management implications",
             "supporting_article": null
           },
           {
             "ticker": "BAC",
-            "company": "Bank of America",
+            "company": "Bank of America Corp.",
             "sentiment": "neutral",
             "conviction": 42,
-            "rationale": "Similar to JPM, healthcare wage pressures offset by potential advisory fees from tech sector turmoil and AI consolidation.",
+            "rationale": "Banking sector insulated from AI infrastructure selloff; potential benefit from market volatility creating advisory opportunities.",
             "key_themes": [
-              "healthcare cost inflation",
-              "M&A advisory opportunity"
+              "market volatility opportunity",
+              "investment banking"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": false,
-            "verification_issue": "Rationale claims M&A advisory opportunities from tech sector turmoil and AI consolidation. While Article [4] shows tech decline, no source article mentions M&A activity, consolidation, or advisory opportunities in the tech sector.",
+            "verification_issue": "Rationale claims banking sector insulation from AI selloff and advisory opportunities, but source articles contain no data on banking sector performance, market impacts on banks, or investment banking activity",
+            "supporting_article": null
+          },
+          {
+            "ticker": "GS",
+            "company": "Goldman Sachs Group Inc.",
+            "sentiment": "neutral",
+            "conviction": 48,
+            "rationale": "Market dislocation from AI selloff may create M&A and advisory opportunities for investment banking operations.",
+            "key_themes": [
+              "market volatility",
+              "investment banking activity"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Rationale speculates M&A and advisory opportunities from market dislocation, but source articles provide no information about Goldman Sachs, investment banking activity, or market conditions creating such opportunities",
             "supporting_article": null
           },
           {
             "ticker": "V",
-            "company": "Visa",
-            "sentiment": "bearish",
-            "conviction": 52,
-            "rationale": "Tech sector AI rout and market volatility may suppress transaction volumes as investor sentiment deteriorates short-term.",
-            "key_themes": [
-              "transaction volume pressure",
-              "market sentiment deterioration"
-            ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "Rationale connects tech AI rout to suppressed transaction volumes. Article [4] documents the stock decline but provides no evidence linking this to actual transaction volume pressure or consumer spending effects.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "MA",
-            "company": "Mastercard",
-            "sentiment": "bearish",
+            "company": "Visa Inc.",
+            "sentiment": "neutral",
             "conviction": 50,
-            "rationale": "Broad equity market decline amid AI panic could reduce consumer spending and payment processing volumes near-term.",
+            "rationale": "Payment volume resilience during market volatility; broader equity selloff may temporarily pressure transaction volumes.",
             "key_themes": [
-              "transaction volume pressure",
+              "payment processing stability",
               "market volatility"
             ],
             "time_horizon": "short-term",
             "verified": false,
-            "verification_issue": "Rationale assumes equity market decline leads to reduced consumer spending and payment volumes. While Article [4] confirms broad market decline, no source article substantiates a causal link to consumer spending or payment processing volumes.",
+            "verification_issue": "Rationale discusses payment volume resilience and transaction volume impacts, but source articles contain no information about Visa, payment processing, or transaction volume trends",
+            "supporting_article": null
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard Inc.",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Similar to Visa; payment networks remain essential infrastructure despite broader tech sector weakness.",
+            "key_themes": [
+              "payment processing stability",
+              "market volatility"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Rationale claims payment networks remain essential infrastructure despite tech weakness, but source articles provide no information about Mastercard, payment processing resilience, or market impacts on payment networks",
             "supporting_article": null
           }
         ],
-        "summary": "Financial sector faces headwinds from labor-driven healthcare cost inflation that unions are actively pursuing with Congress, potentially squeezing wage margins. Payment processors face near-term pressure from broader equity market volatility sparked by AI concerns, though financial advisory services may benefit from resulting M&A activity. Healthcare cost management remains a structural concern for financial institutions and their clients.",
+        "summary": "Warren Buffett's passing creates medium-term uncertainty for BRK-B and investment philosophy followers, while the DeepSeek-driven AI sector selloff has minimal direct impact on traditional finance stocks. JPM, BAC, GS, and MS remain well-positioned as their core businesses are insulated from AI infrastructure volatility, though payment processors V and MA face modest headwinds from broader market dislocation.",
         "risks": [
-          "Accelerating healthcare cost inflation eroding financial sector margins",
-          "Prolonged AI sector volatility reducing trading activity and payment volumes",
-          "Labor union political leverage forcing higher healthcare benefit costs",
-          "Tech sector consolidation reducing overall market liquidity and transaction volumes"
+          "BRK-B succession execution risk and potential portfolio rebalancing",
+          "Continued AI sector volatility could trigger broader market correction impacting financial services",
+          "Reduced consumer spending and transaction volumes if equity market stress persists",
+          "Berkshire's cash deployment decisions under new leadership affecting sector flows"
         ],
         "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "low",
           "flags": [
-            "All four signals make causal claims (healthcare costs \u2192 financial services impacts, market decline \u2192 transaction volume pressure) that are not supported by the source articles",
-            "Sources discuss stock price movements and sector sentiment but do not provide evidence of actual business impact (spending, transactions, M&A activity) the analyst claims",
-            "M&A advisory opportunity claim is entirely speculative with no source support"
+            "Only 1 of 6 analyst signals is grounded in source material",
+            "5 signals contain unsupported speculation about financial services and payment processing sectors not covered in articles",
+            "Analyst appears to have constructed sector-wide narratives without factual basis from provided sources",
+            "BRK-B signal is grounded but JPM/BAC/GS/V/MA signals are entirely speculative extensions beyond article scope"
           ],
-          "ungrounded_count": 4
+          "ungrounded_count": 5
         }
       },
       "prices_snapshot": {
-        "JPM": 324.7200012207031,
-        "BAC": 48.8650016784668,
-        "V": 429.5249938964844,
-        "MA": 665.2899780273438
+        "BRK-B": 573.719970703125,
+        "JPM": 324.1099853515625,
+        "BAC": 48.70000076293945,
+        "GS": 849.02001953125,
+        "V": 424.9700012207031,
+        "MA": 661.4199829101562
       },
       "spot_check": {
-        "title": "Fired Warner Bros. Film Chiefs Land at Netflix",
-        "summary": "Pamela Abdy and Michael De Luca will run their own film label, which will produce five movies a year.",
-        "url": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
+        "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+        "summary": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
+        "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
         "source": "Rss",
-        "published": "30 Nov 2026",
+        "published": "02 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "V",
-          "company": "Visa",
+          "ticker": "BRK-B",
+          "company": "Berkshire Hathaway Inc.",
           "sentiment": "bearish",
-          "conviction": 52,
-          "rationale": "Tech sector AI rout and market volatility may suppress transaction volumes as investor sentiment deteriorates short-term.",
+          "conviction": 72,
+          "rationale": "Warren Buffett's death removes a guiding investment philosophy and may trigger portfolio reassessment by successor leadership.",
           "key_themes": [
-            "transaction volume pressure",
-            "market sentiment deterioration"
+            "leadership transition",
+            "investment philosophy uncertainty",
+            "portfolio management changes"
           ],
-          "time_horizon": "short-term",
-          "verified": false,
-          "verification_issue": "Rationale connects tech AI rout to suppressed transaction volumes. Article [4] documents the stock decline but provides no evidence linking this to actual transaction volume pressure or consumer spending effects.",
-          "supporting_article": null
+          "time_horizon": "medium-term",
+          "verified": true,
+          "verification_issue": null,
+          "supporting_article": 3
         },
         "haiku_sentiment": "bearish",
-        "haiku_rationale": "Tech sector AI rout and market volatility may suppress transaction volumes as investor sentiment deteriorates short-term.",
+        "haiku_rationale": "Warren Buffett's death removes a guiding investment philosophy and may trigger portfolio reassessment by successor leadership.",
         "haiku_themes": [
-          "transaction volume pressure",
-          "market sentiment deterioration"
+          "leadership transition",
+          "investment philosophy uncertainty",
+          "portfolio management changes"
         ]
       },
       "config": {
