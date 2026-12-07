@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-04",
-  "run_time": "2026-12-04T15:39:48.966174Z",
+  "run_date": "2026-12-07",
+  "run_time": "2026-12-07T20:29:59.575852Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,37 +29,82 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Jensen Huang\u2019s testimony does not compute",
-          "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
-          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+          "title": "Amazon\u2019s Echo Time is back down to its Black Friday price",
+          "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its [&#8230;]",
+          "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
           "source": "Theverge",
-          "published": "04 Dec 2026",
+          "published": "07 Dec 2026",
+          "sentiment_hint": "bullish"
+        },
+        {
+          "title": "Kindle books are getting author commentaries",
+          "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo [&#8230;]",
+          "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+          "source": "Theverge",
+          "published": "07 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-          "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that\u2019s not the case with Google\u2019s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+          "title": "The PlayStation 5 is back in stock",
+          "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out of stock. [&#8230;]",
+          "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
           "source": "Theverge",
-          "published": "04 Dec 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "The Kindle is finally a great gadget",
-          "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) [&#8230;]",
-          "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-          "source": "Theverge",
-          "published": "04 Dec 2026",
+          "published": "07 Dec 2026",
           "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
-        "signals": [],
-        "summary": "{\n  \"signals\": [\n    {\n      \"ticker\": \"NVDA\",\n      \"company\": \"NVIDIA Corporation\",\n      \"sentiment\": \"bearish\",\n      \"conviction\": 72,\n      \"rationale\": \"CEO Jensen Huang's Congressional testimony appears to have worsened regulatory scrutiny and lawmaker concerns regarding AI chip dominance.\",\n      \"key_themes\": [\"regulatory risk\", \"antitrust concerns\", \"government scrutiny\"],\n      \"time_horizon\": \"medium-term\"\n    },\n    {\n      \"ticker\": \"GOOGL\",\n      \"company\": Alphabet Inc.\",\n      ",
-        "risks": [],
-        "sector_sentiment": "neutral"
+        "signals": [
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's dominance in AI-driven search and content discovery threatens Google's traditional search monetization model.",
+            "key_themes": [
+              "AI search disruption",
+              "organic traffic displacement",
+              "competitive pressure"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "ChatGPT's growing role as content discovery and recommendation engine strengthens Microsoft's AI positioning and enterprise adoption.",
+            "key_themes": [
+              "AI market expansion",
+              "ChatGPT utility",
+              "content discovery"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          }
+        ],
+        "summary": "Articles reveal a critical shift in how users discover content and information: AI assistants like ChatGPT are becoming primary discovery mechanisms, displacing traditional search and organic traffic channels. This fundamentally threatens Google's search-based advertising model while validating Microsoft's AI investment strategy. Open-source AI tools gaining traction also indicate broader AI democratization, though specific hardware/semiconductor beneficiaries are unclear from these sources.",
+        "risks": [
+          "Regulatory scrutiny on AI-driven content recommendations and market concentration",
+          "Uncertainty around monetization models for AI-powered discovery versus traditional search advertising",
+          "Open-source AI competition may commoditize AI capabilities, reducing pricing power"
+        ],
+        "sector_sentiment": "neutral",
+        "verification": {
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
+        }
       },
-      "prices_snapshot": {},
+      "prices_snapshot": {
+        "GOOGL": 287.7900085449219,
+        "MSFT": 455.25
+      },
       "spot_check": {
         "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
         "summary": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? \n\n You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever clipboard trick, or a mechanic in an old game. Until recently, finding out meant months of learning disassemblers and reading assembly code. A new open-source project called REA changes that. It has earned more than 430,000 stars on GitHub, and in this guide ",
@@ -67,10 +112,29 @@
         "source": "Feedburner",
         "published": "05 Nov 2026",
         "sentiment_hint": "neutral",
-        "related_signal": null,
-        "haiku_sentiment": "neutral",
-        "haiku_rationale": "",
-        "haiku_themes": []
+        "related_signal": {
+          "ticker": "GOOGL",
+          "company": "Alphabet Inc.",
+          "sentiment": "bullish",
+          "conviction": 72,
+          "rationale": "ChatGPT's dominance in AI-driven search and content discovery threatens Google's traditional search monetization model.",
+          "key_themes": [
+            "AI search disruption",
+            "organic traffic displacement",
+            "competitive pressure"
+          ],
+          "time_horizon": "medium-term",
+          "verified": true,
+          "verification_issue": null,
+          "supporting_article": 2
+        },
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "ChatGPT's dominance in AI-driven search and content discovery threatens Google's traditional search monetization model.",
+        "haiku_themes": [
+          "AI search disruption",
+          "organic traffic displacement",
+          "competitive pressure"
+        ]
       },
       "config": {
         "icon": "\ud83d\udcbb",
@@ -89,209 +153,156 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
-          "summary": "The UK\u2019s energy regulator is in talks with the National Energy System Operator (NESO) to change the rules of wind power trading in order to save billions of pounds in balancing costs that it has to pay to keep the grid stable, Akshay Kaul, Director General for Infrastructure at the regulator Ofgem, told Bloomberg in an interview published on Friday. Under the current regulations, when wind power generation exceeds grid availability, UK power prices drop to artificially low levels, encouraging tr",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Mulls-Changes-to-Wind-Power-Trade-to-Slash-Grid-Balancing-Cost.html",
+          "title": "How Qatar\u2019s Latest LNG Deal Fits Into Trump\u2019s New World Order",
+          "summary": "The announcement of a long-term agreement for QatarEnergy to supply India\u2019s Gujarat Energy Limited (GEL) with 0.4 million tonnes per annum (mtpa) of liquefied natural gas (LNG) for a period of ten years, starting in 2028, represents a double win for Washington, in line with President Donald Trump\u2019s three-bloc vision of the world, as analysed in full in my brand-new book on the\u00a0great oil market reset. It adds another key Western-aligned Middle Eastern energy power to those already supplying major",
+          "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
           "source": "Oilprice",
-          "published": "04 Dec 2026",
-          "sentiment_hint": "bearish"
-        },
-        {
-          "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
-          "summary": "Iran\u2019s Revolutionary Guards claimed Friday that three oil tankers struck naval mines in the Strait of Hormuz overnight, causing explosions and fires that left the ships unable to continue their voyages. Two more tankers reportedly turned back toward the Persian Gulf. If that sounds familiar, it should. Iran made almost exactly the same announcement on Tuesday. According to the IRGC Navy, two of Friday\u2019s alleged mine strikes occurred north of Oman\u2019s Khasab port, with the third near the Musandam P",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
-          "source": "Oilprice",
-          "published": "04 Dec 2026",
+          "published": "07 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
-          "summary": "NATO Secretary-General Mark Rutte said that there was \"no consensus\" within the military alliance on whether to shoot down Russian missiles heading toward the alliance in Ukrainian airspace, as the foreign ministers of member states met in Brussels on December 2. US Secretary of State Marco Rubio, who also attended the meeting, warned that Moscow's all-out war against Ukraine risked drawing other countries into a wider conflict. \"The only thing worse than the war that currently exists is a war t",
-          "url": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
+          "title": "Central Asia Eyes New Trade Corridor Linking the Caspian and Arabian Seas",
+          "summary": "Envoys from Central and South Asia have endorsed a connectivity project that strives to build a trade network stretching from the Caspian to Arabian seas, enabling the expansion of trade with the United States and European Union. \u201cWe need access to new markets. We need access to the American market,\u201d Furqat Sidikov, Uzbekistan\u2019s ambassador in Washington, said during a December 2 event in the US capital dedicated to examining the\u00a0Silk\u00a0Seven-Plus (S7+) initiative, which promotes the creation of a ",
+          "url": "https://oilprice.com/Geopolitics/Asia/Central-Asia-Eyes-New-Trade-Corridor-Linking-the-Caspian-and-Arabian-Seas.html",
           "source": "Oilprice",
-          "published": "04 Dec 2026",
-          "sentiment_hint": "bullish"
-        },
-        {
-          "title": "Statkraft signs agreement for UK\u2019s offshore wind farm",
-          "summary": "Statkraft has signed a power purchase agreement (PPA) with UK\u2019s Norfolk Vanguard East, covering around 345MW of its offshore wind farm's expected capacity.",
-          "url": "https://www.energymonitor.ai/news/statkraft-agreement-offshore-wind-farm/",
-          "source": "Energymonitor",
-          "published": "04 Dec 2026",
+          "published": "07 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "National Grid secures $1.55bn to strengthen UK electricity network",
-          "summary": "National Grid Electricity Transmission (NGET) has secured the National Wealth Fund\u2019s commitment of \u00a31.2bn ($1.55bn) for critical infrastructure investment to improve the reliability, affordability and resilience of electricity network in the UK.",
-          "url": "https://www.energymonitor.ai/news/national-grid-uk-electricity-network/",
-          "source": "Energymonitor",
-          "published": "04 Dec 2026",
-          "sentiment_hint": "bearish"
+          "title": "Abu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos",
+          "summary": "Abu Dhabi's XRG and MidOcean Energy are in early talks over a joint takeover of Santos, Bloomberg reported on Monday. The report came five days after MidOcean bought 13.05% of the Australian gas producer and said it had no current intention of making a takeover offer. No bid has been made, and the talks may not produce one. Santos shares rose 7.1% to A$10.10, their highest close since November 2014. MidOcean is the LNG company of Washington-based EIG, and Saudi Aramco held 24% of it, according t",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Abu-Dhabis-XRG-Aramco-Backed-MidOcean-Weigh-Joint-Bid-for-Santos.html",
+          "source": "Oilprice",
+          "published": "07 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "EU Innovation Fund allocates $587m to heat and hydrogen projects",
-          "summary": "The EU has awarded \u20ac543m ($587m) to 49 clean heat and hydrogen projects through its 2025 Innovation Fund auctions.",
-          "url": "https://www.energymonitor.ai/news/eu-innovation-fund-allocates-hydrogen/",
+          "title": "From diesel power to solar and battery storage: Closing LATAM\u2019s electricity gap",
+          "summary": "From fishing communities in Mexico to rural clinics in Peru, solar power and battery storage are making electricity more accessible and reliable. In Brazil, these technologies could reduce reliance on diesel power.",
+          "url": "https://www.energymonitor.ai/sponsored/from-diesel-power-to-solar-and-battery-storage-closing-latams-electricity-gap/",
           "source": "Energymonitor",
-          "published": "03 Dec 2026",
+          "published": "07 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "UK\u2019s Ofgem approves 16 LDES projects to add 7.65GW",
+          "summary": "The UK\u2019s Ofgem has approved 16 long duration electricity storage (LDES) projects under its newly introduced cap and floor scheme.",
+          "url": "https://www.energymonitor.ai/news/ofgem-approves-16-ldes-projects/",
+          "source": "Energymonitor",
+          "published": "07 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Zeevonk wind farm receives $227m EIB support for phase 1",
+          "summary": "The European Investment Bank (EIB) is lending \u20ac210m ($227m) towards the first phase of the Zeevonk offshore wind farm in the Netherlands.",
+          "url": "https://www.energymonitor.ai/news/zeevonk-receives-227m-eib-support/",
+          "source": "Energymonitor",
+          "published": "07 Dec 2026",
           "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "BP",
-            "company": "BP plc",
-            "sentiment": "bearish",
-            "conviction": 72,
-            "rationale": "Geopolitical tensions in Strait of Hormuz threaten crude supply routes; repeated mine strike incidents elevate shipping risk premiums.",
-            "key_themes": [
-              "geopolitical risk",
-              "supply chain disruption",
-              "energy security"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
             "ticker": "SHEL",
             "company": "Shell plc",
-            "sentiment": "bearish",
-            "conviction": 70,
-            "rationale": "Hormuz corridor volatility increases operational risk for major oil trader and tanker operator in strategically critical region.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Qatar LNG deal signals sustained demand from India; Western-aligned energy supply aligns with geopolitical shifts favoring majors",
             "key_themes": [
-              "geopolitical risk",
-              "supply chain disruption",
-              "shipping exposure"
+              "LNG demand growth",
+              "geopolitical realignment",
+              "long-term contracts"
             ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Article [1] discusses Qatar LNG deal with India but does not mention Shell plc. The rationale attributes this deal to Shell without source support. Shell is not identified as a party to the QatarEnergy-GEL agreement.",
+            "supporting_article": null
           },
           {
             "ticker": "TTE",
             "company": "TotalEnergies SE",
-            "sentiment": "bearish",
+            "sentiment": "bullish",
             "conviction": 68,
-            "rationale": "Escalating Middle East tensions and potential NATO-Russia expansion threaten production assets and crude export logistics.",
+            "rationale": "Central Asia trade corridor development creates pipeline infrastructure opportunities; EU market access supports LNG expansion positioning",
             "key_themes": [
-              "geopolitical risk",
-              "conflict escalation",
-              "asset exposure"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "XOM",
-            "company": "Exxon Mobil Corporation",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Global oil producer benefits from supply-side tightness from Hormuz disruptions, but geopolitical risk dampens upside.",
-            "key_themes": [
-              "supply disruption",
-              "geopolitical risk",
-              "price volatility"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron Corporation",
-            "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "US-focused upstream operator less directly exposed to Hormuz logistics, but global commodity price volatility presents mixed signals.",
-            "key_themes": [
-              "geopolitical risk",
-              "commodity pricing",
-              "portfolio diversification"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "SLB",
-            "company": "SLB (Schlumberger)",
-            "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "Oilfield services company faces reduced client drilling activity if geopolitical tensions suppress energy investment and capital deployment.",
-            "key_themes": [
-              "capex cycle risk",
-              "geopolitical uncertainty",
-              "demand pressure"
+              "infrastructure development",
+              "market access",
+              "LNG supply chains"
             ],
             "time_horizon": "medium-term",
             "verified": false,
-            "verification_issue": "Rationale claims geopolitical tensions will suppress energy investment and reduce drilling activity. While Articles 2 and 3 document geopolitical tensions (Hormuz mine strikes and NATO-Russia conflict), no source article directly connects these events to reduced drilling activity, capex cuts, or oilfield services demand. The causal chain from geopolitical events to SLB client capex reduction is an inference not supported by the sources.",
+            "verification_issue": "Article [2] discusses Central Asia trade corridor (S7+ initiative) but does not mention TotalEnergies or specific LNG infrastructure projects. The rationale makes unsupported claims about TTE's positioning and pipeline opportunities not present in the source material.",
             "supporting_article": null
+          },
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Santos asset activity noted but COP not directly involved; broader LNG sector tailwinds offset by competitive M&A dynamics",
+            "key_themes": [
+              "LNG competition",
+              "asset consolidation"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
           }
         ],
-        "summary": "Energy sector faces near-term headwinds from escalating geopolitical tensions in the Strait of Hormuz and broader NATO-Russia conflict dynamics, creating supply chain risks for integrated oil majors and logistics operators. Simultaneously, rapid UK and EU renewable energy infrastructure investment signals structural energy transition momentum that presents long-term pressure on traditional petroleum demand. Near-term crude supply tightness from Hormuz disruptions provides temporary price support, but geopolitical uncertainty and clean energy pivot create mixed sentiment across the sector.",
+        "summary": "Energy majors face a bifurcated outlook: traditional oil & gas benefits from geopolitical realignment favoring Western-aligned LNG suppliers (Qatar-India deal) and Central Asian infrastructure development, supporting long-term contract visibility. Simultaneously, renewable energy projects (UK storage, Dutch offshore wind) signal accelerating energy transition headwinds that will pressure legacy fossil fuel growth beyond 2028.",
         "risks": [
-          "Further escalation of Hormuz shipping incidents could trigger supply shocks and energy price spikes",
-          "NATO-Russia conflict expansion beyond Ukraine increases geopolitical premium and policy uncertainty",
-          "Accelerating renewable energy deployment and grid modernization reduce long-term fossil fuel demand",
-          "Extended geopolitical instability dampens upstream capital investment and oilfield services demand"
+          "Energy transition acceleration reducing long-term LNG demand assumptions",
+          "Renewable energy subsidies and LDES competition eroding fossil fuel project economics",
+          "Geopolitical instability in Central Asia and Middle East disrupting trade corridor execution",
+          "Santos takeover resulting in non-Western operator reducing Western energy influence"
         ],
-        "sector_sentiment": "bearish",
+        "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "medium",
+          "overall_reliability": "low",
           "flags": [
-            "SLB rationale relies on unstated causal assumption about capex cycle suppression that is not grounded in any source article"
+            "Shell (SHEL) is not mentioned in the Qatar LNG deal article; rationale appears to conflate QatarEnergy with Shell",
+            "TotalEnergies (TTE) is not mentioned in the Central Asia trade corridor article; claims about LNG expansion positioning are unsupported",
+            "SHEL and TTE signals lack direct source grounding and appear to be inferences not substantiated by the articles"
           ],
-          "ungrounded_count": 1
+          "ungrounded_count": 2
         }
       },
       "prices_snapshot": {
-        "BP": 44.04999923706055,
-        "SHEL": 97.77999877929688,
-        "TTE": 87.43499755859375,
-        "XOM": 161.53500366210938,
-        "CVX": 210.75999450683594,
-        "SLB": 48.52000045776367
+        "SHEL": 98.9800033569336,
+        "TTE": 88.21499633789062,
+        "COP": 136.25
       },
       "spot_check": {
-        "title": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
-        "summary": "The UK\u2019s energy regulator is in talks with the National Energy System Operator (NESO) to change the rules of wind power trading in order to save billions of pounds in balancing costs that it has to pay to keep the grid stable, Akshay Kaul, Director General for Infrastructure at the regulator Ofgem, told Bloomberg in an interview published on Friday. Under the current regulations, when wind power generation exceeds grid availability, UK power prices drop to artificially low levels, encouraging tr",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Mulls-Changes-to-Wind-Power-Trade-to-Slash-Grid-Balancing-Cost.html",
+        "title": "How Qatar\u2019s Latest LNG Deal Fits Into Trump\u2019s New World Order",
+        "summary": "The announcement of a long-term agreement for QatarEnergy to supply India\u2019s Gujarat Energy Limited (GEL) with 0.4 million tonnes per annum (mtpa) of liquefied natural gas (LNG) for a period of ten years, starting in 2028, represents a double win for Washington, in line with President Donald Trump\u2019s three-bloc vision of the world, as analysed in full in my brand-new book on the\u00a0great oil market reset. It adds another key Western-aligned Middle Eastern energy power to those already supplying major",
+        "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
         "source": "Oilprice",
-        "published": "04 Dec 2026",
-        "sentiment_hint": "bearish",
+        "published": "07 Dec 2026",
+        "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "BP",
-          "company": "BP plc",
-          "sentiment": "bearish",
+          "ticker": "SHEL",
+          "company": "Shell plc",
+          "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Geopolitical tensions in Strait of Hormuz threaten crude supply routes; repeated mine strike incidents elevate shipping risk premiums.",
+          "rationale": "Qatar LNG deal signals sustained demand from India; Western-aligned energy supply aligns with geopolitical shifts favoring majors",
           "key_themes": [
-            "geopolitical risk",
-            "supply chain disruption",
-            "energy security"
+            "LNG demand growth",
+            "geopolitical realignment",
+            "long-term contracts"
           ],
-          "time_horizon": "short-term",
-          "verified": true,
-          "verification_issue": null,
-          "supporting_article": 2
+          "time_horizon": "long-term",
+          "verified": false,
+          "verification_issue": "Article [1] discusses Qatar LNG deal with India but does not mention Shell plc. The rationale attributes this deal to Shell without source support. Shell is not identified as a party to the QatarEnergy-GEL agreement.",
+          "supporting_article": null
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "Geopolitical tensions in Strait of Hormuz threaten crude supply routes; repeated mine strike incidents elevate shipping risk premiums.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Qatar LNG deal signals sustained demand from India; Western-aligned energy supply aligns with geopolitical shifts favoring majors",
         "haiku_themes": [
-          "geopolitical risk",
-          "supply chain disruption",
-          "energy security"
+          "LNG demand growth",
+          "geopolitical realignment",
+          "long-term contracts"
         ]
       },
       "config": {
@@ -311,137 +322,118 @@
     "Healthcare": {
       "articles": [
         {
-          "title": "A Tragic Death Raises Questions About Gene Therapy for Brain Diseases",
-          "summary": "The failure showcases why the blood-brain barrier continues to confound us. Doctors aren\u2019t sure what to try next.",
-          "url": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html",
+          "title": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
+          "summary": "Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don\u2019t become mental scars.",
+          "url": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html",
           "source": "Rss",
-          "published": "04 Dec 2026",
+          "published": "07 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women",
-          "summary": "A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.",
-          "url": "https://www.nytimes.com/2026/12/03/health/cdc-measles-pregnant-women.html",
+          "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
+          "summary": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
+          "url": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
           "source": "Rss",
-          "published": "03 Dec 2026",
+          "published": "06 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+          "summary": "A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.",
+          "url": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
+          "source": "Rss",
+          "published": "05 Dec 2026",
           "sentiment_hint": "bearish"
         },
         {
-          "title": "Disease Experts Propose National Criteria for What Counts as a Measles Death",
-          "summary": "The push for a uniform standard follows a nasty fight between Health Secretary Robert F. Kennedy Jr. and Pennsylvania over deaths the state had attributed to the disease.",
-          "url": "https://www.nytimes.com/2026/12/03/health/definition-measles-death.html",
-          "source": "Rss",
-          "published": "03 Dec 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "<a href=\"https://www.fiercepharma.com/pharma/ono-deciphera-plot-swift-launch-following-1st-fda-approval-rare-brain-cancer\" hreflang=\"en\">Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer</a>",
-          "summary": "With subsidiary Deciphera ready to take the product to market in the U.S., Ono Pharmaceuticals has secured an FDA nod for its BTK inhibitor tirabrutinib in the rare brain cancer primary central nervous system lymphoma.",
-          "url": "https://www.fiercepharma.com/pharma/ono-deciphera-plot-swift-launch-following-1st-fda-approval-rare-brain-cancer",
+          "title": "<a href=\"https://www.fiercepharma.com/pharma/ultragenyx-founder-steps-down-after-16-years-rare-disease-biotech-enters-new-chapter\" hreflang=\"en\">Ultragenyx founder steps down after 16 years as rare disease biotech enters new chapter</a>",
+          "summary": "Ultragenyx founder and longtime CEO Emil Kakkis, M.D., Ph.D., has stepped down after more than 16 years leading the rare disease drugmaker as the company enters a new phase marked by recent gene therapy approvals and a push toward profitability.",
+          "url": "https://www.fiercepharma.com/pharma/ultragenyx-founder-steps-down-after-16-years-rare-disease-biotech-enters-new-chapter",
           "source": "Fiercepharma",
           "published": "",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "<a href=\"https://www.fiercepharma.com/pharma/ivonescimab-landmark-win-bayer-33b-hansoh-adc-deal-ono-alzheimers-flop\" hreflang=\"en\">Fierce Pharma Asia\u2014Ivonescimab\u2019s landmark win; Bayer\u2019s $3.3B Hansoh ADC deal; Ono\u2019s Alzheimer\u2019s flop</a>",
-          "summary": "The PD-1xVEGF class enjoyed a major boost. Bayer got a bispecific ADC from Hansoh for up to $3.3 billion. Ono Pharma is moving an Alzheimer's disease candidate into phase 3 testing despite a phase 2 setback. And more.",
-          "url": "https://www.fiercepharma.com/pharma/ivonescimab-landmark-win-bayer-33b-hansoh-adc-deal-ono-alzheimers-flop",
+          "title": "<a href=\"https://www.fiercepharma.com/marketing/abbott-scores-128000-blood-donations-big-ten-rivalry-rematch\" hreflang=\"en\">Abbott scores 128,000 blood donations in Big Ten rivalry rematch</a>",
+          "summary": "Abbott has declared the winner of its latest blood drive with the Big Ten Conference, writing the University of Wisconsin a $1 million check after it secured the top spot for the second year in a row.",
+          "url": "https://www.fiercepharma.com/marketing/abbott-scores-128000-blood-donations-big-ten-rivalry-rematch",
           "source": "Fiercepharma",
           "published": "",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "<a href=\"https://www.fiercepharma.com/pharma/jjs-intravesical-balversa-beats-chemo-phase-3-bladder-cancer-trial\" hreflang=\"en\">J&amp;J\u2019s intravesical Balversa beats chemo in phase 3 bladder cancer trial</a>",
-          "summary": "Johnson &amp; Johnson hopes some positive topline phase 3 results for an intravesical version of Balversa could fill an unmet need in certain patients with intermediate-risk non-muscle-invasive bladder cancer.",
-          "url": "https://www.fiercepharma.com/pharma/jjs-intravesical-balversa-beats-chemo-phase-3-bladder-cancer-trial",
+          "title": "<a href=\"https://www.fiercepharma.com/sponsored/how-probiogen-scales-complex-biopharma-manufacturing\" hreflang=\"en\">How ProBioGen Scales Complex Biopharma Manufacturing</a>",
+          "summary": "ProBioGen COO Simon Bulling explains how tailored processes, advanced analytics and CDMO ownership build confidence at scale.",
+          "url": "https://www.fiercepharma.com/sponsored/how-probiogen-scales-complex-biopharma-manufacturing",
           "source": "Fiercepharma",
           "published": "",
-          "sentiment_hint": "bullish"
+          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "JNJ",
-            "company": "Johnson & Johnson",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Balversa intravesical formulation achieved positive phase 3 results in bladder cancer, addressing unmet medical need",
-            "key_themes": [
-              "oncology pipeline advancement",
-              "bladder cancer treatment",
-              "phase 3 success"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
-          },
-          {
-            "ticker": "TMO",
-            "company": "Thermo Fisher Scientific",
+            "ticker": "ABBV",
+            "company": "AbbVie Inc.",
             "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Gene therapy setback and measles outbreak response may impact diagnostic and research tool demand near-term",
+            "conviction": 35,
+            "rationale": "Abbott blood drive initiative demonstrates corporate social responsibility but lacks direct therapeutic or commercial impact on ABBV operations.",
             "key_themes": [
-              "gene therapy challenges",
-              "diagnostic demand volatility"
+              "corporate engagement",
+              "brand visibility"
             ],
             "time_horizon": "short-term",
             "verified": false,
-            "verification_issue": "Rationale assumes Thermo Fisher Scientific has material exposure to gene therapy diagnostics and measles outbreak response tools, but no articles establish TMO's business involvement in these areas. Article [1] discusses gene therapy failure generically, Article [2] discusses CDC measles guidance, and Article [3] discusses measles death criteria\u2014none mention TMO or diagnostic/research tool suppliers.",
-            "supporting_article": null
+            "verification_issue": "Company in article [5] is 'Abbott', not 'AbbVie Inc.' (ABBV). Abbott and AbbVie are separate entities. Abbott is a diagnostics/medical device company; AbbVie is a pharmaceutical company spun off from Abbott in 2013. The blood drive article does not support claims about ABBV operations.",
+            "supporting_article": 5
           }
         ],
-        "summary": "Healthcare sector shows mixed signals with positive clinical trial progress (JNJ oncology) offset by setbacks in gene therapy innovation and emerging infectious disease concerns. Measles resurgence and regulatory uncertainty around disease reporting standards create near-term headwinds, while established pharma with solid pipeline progress demonstrates resilience.",
+        "summary": "The analyzed articles lack meaningful catalysts for the specified healthcare majors. News focuses on emerging public health issues (tick-induced allergies, psychedelic support services), biotech leadership transitions, and tangential corporate initiatives rather than pipeline developments, regulatory approvals, or commercial performance affecting JNJ, UNH, PFE, MRK, ABBV, LLY, or TMO. No actionable investment signals detected.",
         "risks": [
-          "Gene therapy safety concerns may dampen investor enthusiasm for biotech across sector",
-          "Measles outbreak and regulatory/political disputes over disease reporting undermine public health credibility",
-          "Limited positive catalysts for major portfolio companies PFE, MRK, ABBV, LLY in this article set"
+          "Emerging infectious disease risks (tick-borne allergen syndrome) could impact healthcare costs",
+          "Psychedelic drug legalization trends may create regulatory uncertainty for traditional pharma",
+          "Lack of visibility into pipeline progress for major healthcare players"
         ],
         "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "medium",
+          "overall_reliability": "low",
           "flags": [
-            "TMO signal lacks grounding: no source material establishes Thermo Fisher's connection to gene therapy diagnostics or measles outbreak response capabilities",
-            "TMO conviction level (45) is relatively high for a neutral signal with unsubstantiated causal links"
+            "Ticker symbol mismatch: ABBV (AbbVie Inc.) does not correspond to Abbott, the company featured in the blood drive article",
+            "Attribution error: Conflating Abbott's corporate social responsibility initiative with AbbVie's business operations"
           ],
           "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "JNJ": 270.1199951171875,
-        "TMO": 695.8200073242188
+        "ABBV": 288.8699951171875
       },
       "spot_check": {
-        "title": "A Tragic Death Raises Questions About Gene Therapy for Brain Diseases",
-        "summary": "The failure showcases why the blood-brain barrier continues to confound us. Doctors aren\u2019t sure what to try next.",
-        "url": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html",
+        "title": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
+        "summary": "Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don\u2019t become mental scars.",
+        "url": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html",
         "source": "Rss",
-        "published": "04 Dec 2026",
+        "published": "07 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "JNJ",
-          "company": "Johnson & Johnson",
-          "sentiment": "bullish",
-          "conviction": 72,
-          "rationale": "Balversa intravesical formulation achieved positive phase 3 results in bladder cancer, addressing unmet medical need",
+          "ticker": "ABBV",
+          "company": "AbbVie Inc.",
+          "sentiment": "neutral",
+          "conviction": 35,
+          "rationale": "Abbott blood drive initiative demonstrates corporate social responsibility but lacks direct therapeutic or commercial impact on ABBV operations.",
           "key_themes": [
-            "oncology pipeline advancement",
-            "bladder cancer treatment",
-            "phase 3 success"
+            "corporate engagement",
+            "brand visibility"
           ],
-          "time_horizon": "medium-term",
-          "verified": true,
-          "verification_issue": null,
-          "supporting_article": 6
+          "time_horizon": "short-term",
+          "verified": false,
+          "verification_issue": "Company in article [5] is 'Abbott', not 'AbbVie Inc.' (ABBV). Abbott and AbbVie are separate entities. Abbott is a diagnostics/medical device company; AbbVie is a pharmaceutical company spun off from Abbott in 2013. The blood drive article does not support claims about ABBV operations.",
+          "supporting_article": 5
         },
-        "haiku_sentiment": "bullish",
-        "haiku_rationale": "Balversa intravesical formulation achieved positive phase 3 results in bladder cancer, addressing unmet medical need",
+        "haiku_sentiment": "neutral",
+        "haiku_rationale": "Abbott blood drive initiative demonstrates corporate social responsibility but lacks direct therapeutic or commercial impact on ABBV operations.",
         "haiku_themes": [
-          "oncology pipeline advancement",
-          "bladder cancer treatment",
-          "phase 3 success"
+          "corporate engagement",
+          "brand visibility"
         ]
       },
       "config": {
@@ -461,27 +453,27 @@
     "Finance": {
       "articles": [
         {
-          "title": "Declining Payrolls and Falling Unemployment? Get Used to It.",
-          "summary": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
-          "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+          "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+          "summary": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration\u2019s rollback of regulations.",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
           "source": "Rss",
-          "published": "04 Dec 2026",
+          "published": "07 Dec 2026",
           "sentiment_hint": "bearish"
         },
         {
-          "title": "You\u2019re About to Make Your Last Mortgage Payment. Now What?",
-          "summary": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
-          "url": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
+          "title": "A24, the Studio Behind \u2018You Can See Everything,\u2019 Raises $400 Million",
+          "summary": "The new fund-raising round valued A24, which also made the highly profitable horror movie \u201cBackrooms,\u201d at about $5 billion.",
+          "url": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html",
           "source": "Rss",
-          "published": "04 Dec 2026",
+          "published": "07 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Congress Isn\u2019t Done With Jensen Huang",
-          "summary": "Lawmakers may haul Nvidia\u2019s chief executive back for more questions about what he and the company knew about its chips being smuggled into China.",
-          "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
+          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+          "summary": "Nvidia\u2019s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
+          "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
           "source": "Rss",
-          "published": "04 Dec 2026",
+          "published": "07 Dec 2026",
           "sentiment_hint": "bearish"
         },
         {
@@ -513,122 +505,95 @@
         "signals": [
           {
             "ticker": "JPM",
-            "company": "JPMorgan Chase & Co.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Mortgage payoff cycle and credit card debt management trends support lending and fee generation opportunities.",
-            "key_themes": [
-              "mortgage origination",
-              "consumer credit",
-              "financial advisory"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [2] discusses mortgage payoff and credit card debt management, but only as consumer financial advice (rewards, cash reserves, debt paydown). It does not support claims about lending opportunities, fee generation, or mortgage origination revenue for JPMorgan Chase.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "BAC",
-            "company": "Bank of America Corp.",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Mortgage refinancing and credit card debt consolidation cycles provide revenue uplift for retail banking operations.",
-            "key_themes": [
-              "retail banking",
-              "mortgage services",
-              "consumer lending"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [2] mentions mortgage refinancing and credit card debt consolidation as consumer topics, but provides no evidence these cycles generate revenue uplift for Bank of America or retail banking operations.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "V",
-            "company": "Visa Inc.",
+            "company": "JPMorgan Chase",
             "sentiment": "neutral",
             "conviction": 55,
-            "rationale": "Declining payrolls and workforce changes may pressure consumer spending and payment volumes near-term.",
+            "rationale": "Warren's Banking Committee leadership may increase regulatory scrutiny on large banks amid Trump rollback tensions.",
             "key_themes": [
-              "consumer spending",
-              "demographic shifts",
-              "payment volumes"
+              "regulatory risk",
+              "political scrutiny"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 1
           },
           {
-            "ticker": "MA",
-            "company": "Mastercard Inc.",
+            "ticker": "GS",
+            "company": "Goldman Sachs",
             "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Workforce trajectory uncertainty creates near-term headwinds for transaction volume growth and consumer mobility.",
+            "conviction": 50,
+            "rationale": "Elevated regulatory uncertainty from Warren's committee role creates mixed near-term outlook for investment banks.",
             "key_themes": [
-              "consumer spending",
-              "demographic trends",
-              "payment processing"
+              "regulatory risk",
+              "political uncertainty"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Banking sector faces potential regulatory headwinds under Warren's Senate Banking Committee leadership.",
+            "key_themes": [
+              "regulatory risk",
+              "political scrutiny"
+            ],
+            "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 1
           }
         ],
-        "summary": "Financial services sector faces mixed signals: traditional banking gains from mortgage and credit refinancing cycles amid economic transitions, while payment processors face near-term headwinds from declining payrolls and demographic workforce shifts. The AI sector correction presents limited direct impact to this finance cohort, though broader market volatility may persist. Mortgage servicers (JPM, BAC) are positioned favorably while payment networks (V, MA) face cyclical consumer spending pressures.",
+        "summary": "Finance sector faces mixed signals as Elizabeth Warren assumes Senate Banking Committee leadership, creating potential regulatory headwinds for large banks. Articles on AI disruption and tech selloffs are tangential to core financial services; payment processors and diversified financials lack clear direct exposure to highlighted themes. Regulatory uncertainty dominates near-term outlook.",
         "risks": [
-          "accelerating payroll declines reduce consumer credit demand",
-          "tech sector AI rout spreads to broader equity markets",
-          "mortgage rate changes disrupt refinancing activity",
-          "credit card delinquencies rise if unemployment accelerates"
+          "regulatory escalation under Warren",
+          "market volatility spillover from tech selloff",
+          "Trump administration policy conflicts"
         ],
         "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "JPM rationale infers business opportunity from consumer advice article without evidence of actual lending/fee revenue impact",
-            "BAC rationale assumes mortgage refinancing and debt consolidation cycles create retail banking revenue uplift, but source only discusses these as consumer financial decisions, not banking revenue drivers",
-            "Both JPM and BAC signals appear to conflate consumer financial behavior topics with institutional banking revenue opportunities"
-          ],
-          "ungrounded_count": 2
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "JPM": 319.1199951171875,
-        "BAC": 46.84000015258789,
-        "V": 434.6600036621094,
-        "MA": 675.2100219726562
+        "JPM": 314.6300048828125,
+        "GS": 803.9000244140625,
+        "MS": 167.1300048828125
       },
       "spot_check": {
-        "title": "Declining Payrolls and Falling Unemployment? Get Used to It.",
-        "summary": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
-        "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+        "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+        "summary": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration\u2019s rollback of regulations.",
+        "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
         "source": "Rss",
-        "published": "04 Dec 2026",
+        "published": "07 Dec 2026",
         "sentiment_hint": "bearish",
         "related_signal": {
           "ticker": "JPM",
-          "company": "JPMorgan Chase & Co.",
-          "sentiment": "bullish",
-          "conviction": 72,
-          "rationale": "Mortgage payoff cycle and credit card debt management trends support lending and fee generation opportunities.",
+          "company": "JPMorgan Chase",
+          "sentiment": "neutral",
+          "conviction": 55,
+          "rationale": "Warren's Banking Committee leadership may increase regulatory scrutiny on large banks amid Trump rollback tensions.",
           "key_themes": [
-            "mortgage origination",
-            "consumer credit",
-            "financial advisory"
+            "regulatory risk",
+            "political scrutiny"
           ],
           "time_horizon": "medium-term",
-          "verified": false,
-          "verification_issue": "Article [2] discusses mortgage payoff and credit card debt management, but only as consumer financial advice (rewards, cash reserves, debt paydown). It does not support claims about lending opportunities, fee generation, or mortgage origination revenue for JPMorgan Chase.",
-          "supporting_article": null
+          "verified": true,
+          "verification_issue": null,
+          "supporting_article": 1
         },
-        "haiku_sentiment": "bullish",
-        "haiku_rationale": "Mortgage payoff cycle and credit card debt management trends support lending and fee generation opportunities.",
+        "haiku_sentiment": "neutral",
+        "haiku_rationale": "Warren's Banking Committee leadership may increase regulatory scrutiny on large banks amid Trump rollback tensions.",
         "haiku_themes": [
-          "mortgage origination",
-          "consumer credit",
-          "financial advisory"
+          "regulatory risk",
+          "political scrutiny"
         ]
       },
       "config": {
