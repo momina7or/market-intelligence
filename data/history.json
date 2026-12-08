@@ -1,312 +1,5 @@
 [
   {
-    "run_date": "2026-07-30",
-    "industries": {
-      "Technology": {
-        "signals": [],
-        "prices_snapshot": {},
-        "sector_sentiment": "neutral",
-        "reliability": "unknown"
-      },
-      "Petroleum & Energy": {
-        "signals": [
-          {
-            "ticker": "SHEL",
-            "company": "Shell",
-            "sentiment": "bullish",
-            "conviction": 85,
-            "rationale": "Q2 adjusted earnings of $9.84B doubled YoY, significantly exceeding analyst expectations driven by higher oil/gas prices and record refinery utilization.",
-            "key_themes": [
-              "strong earnings beat",
-              "price tailwinds",
-              "refinery strength"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "XOM",
-            "company": "Exxon Mobil",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Successfully selling Canadian crude to Japan signals strong market demand and diversification opportunities for its Canadian operations.",
-            "key_themes": [
-              "demand strength",
-              "geographic diversification",
-              "trading activity"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "SLB",
-            "company": "Schlumberger",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Selected by Uniper for carbon capture technology at UK gas power project, demonstrating growing demand for energy transition solutions.",
-            "key_themes": [
-              "energy transition",
-              "carbon capture",
-              "technology deployment"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 5
-          }
-        ],
-        "prices_snapshot": {
-          "SHEL": 88.33999633789062,
-          "XOM": 156.75,
-          "SLB": 48.959999084472656
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Healthcare": {
-        "signals": [
-          {
-            "ticker": "ABBV",
-            "company": "AbbVie Inc.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "EU approval of Rinvoq for alopecia expands addressable market and revenue potential for key immunology asset.",
-            "key_themes": [
-              "regulatory approval",
-              "geographic expansion",
-              "new indication"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "UNH",
-            "company": "UnitedHealth Group",
-            "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Removal of Medicare drug premium subsidies pressures insurer margins and increases member cost-sharing burden.",
-            "key_themes": [
-              "policy headwind",
-              "margin pressure",
-              "Medicare exposure"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "PFE",
-            "company": "Pfizer Inc.",
-            "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "Elimination of Medicare premium subsidies reduces drug affordability and demand, pressuring pharmaceutical pricing power.",
-            "key_themes": [
-              "policy headwind",
-              "pricing pressure",
-              "demand risk"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly & Co.",
-            "sentiment": "bearish",
-            "conviction": 64,
-            "rationale": "Loss of Medicare subsidies creates affordability barriers for prescription medications, affecting demand trajectory.",
-            "key_themes": [
-              "policy headwind",
-              "access constraints",
-              "demand headwind"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "MRK",
-            "company": "Merck & Co.",
-            "sentiment": "bearish",
-            "conviction": 63,
-            "rationale": "Reduced Medicare drug premium subsidies may dampen demand for prescription drugs across therapeutic areas.",
-            "key_themes": [
-              "policy headwind",
-              "market access",
-              "pricing pressure"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "JNJ",
-            "company": "Johnson & Johnson",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Diversified pharma/medical device company with less direct exposure to Medicare drug subsidy changes than pure-play pharma.",
-            "key_themes": [
-              "policy headwind",
-              "diversified exposure"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "TMO",
-            "company": "Thermo Fisher Scientific",
-            "sentiment": "neutral",
-            "conviction": 40,
-            "rationale": "Life sciences tools/services company not directly impacted by pharmaceutical pricing or Medicare subsidy policy changes.",
-            "key_themes": [
-              "policy neutral"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "No source article discusses Thermo Fisher Scientific or life sciences tools/services companies in relation to Medicare subsidy policy",
-            "supporting_article": null
-          }
-        ],
-        "prices_snapshot": {
-          "ABBV": 263.29998779296875,
-          "UNH": 420.57000732421875,
-          "PFE": 25.149999618530273,
-          "LLY": 1210.02001953125,
-          "MRK": 130.36000061035156,
-          "JNJ": 265.5299987792969,
-          "TMO": 576.4600219726562
-        },
-        "sector_sentiment": "bearish",
-        "reliability": "medium"
-      },
-      "Finance": {
-        "signals": [
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Fed holding rates steady limits near-term NII expansion; inflation focus creates uncertainty for rate trajectory.",
-            "key_themes": [
-              "monetary policy",
-              "interest rate outlook",
-              "inflation management"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "BAC",
-            "company": "Bank of America",
-            "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "Fed's hesitancy on rate increases pressures net interest margins; hospital payment defaults may increase credit stress.",
-            "key_themes": [
-              "NII pressure",
-              "credit risk",
-              "healthcare sector exposure"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              3
-            ]
-          },
-          {
-            "ticker": "GS",
-            "company": "Goldman Sachs",
-            "sentiment": "neutral",
-            "conviction": 48,
-            "rationale": "Broad market volatility from AI sector rout creates trading opportunities but increases market uncertainty.",
-            "key_themes": [
-              "market volatility",
-              "trading activity",
-              "tech sector exposure"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "neutral",
-            "conviction": 47,
-            "rationale": "AI sell-off and wealth management client asset volatility create headwinds; Fed stance limits rate-driven revenue.",
-            "key_themes": [
-              "market volatility",
-              "wealth management",
-              "tech exposure"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "V",
-            "company": "Visa",
-            "sentiment": "bearish",
-            "conviction": 62,
-            "rationale": "Rising uninsured patient population and healthcare payment defaults reduce consumer spending and transaction volume.",
-            "key_themes": [
-              "consumer spending",
-              "healthcare coverage loss",
-              "payment volume risk"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article 3 mentions uninsured patients and payment defaults in healthcare, but does not establish a causal link between this trend and reduced consumer spending or Visa transaction volume. The leap from hospital payment defaults to consumer payment card usage is not supported by the source material.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "MA",
-            "company": "Mastercard",
-            "sentiment": "bearish",
-            "conviction": 60,
-            "rationale": "Uninsured population growth and emergency room payment defaults threaten transaction growth and consumer purchasing power.",
-            "key_themes": [
-              "consumer spending weakness",
-              "healthcare coverage loss",
-              "transaction volume"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article 3 mentions uninsured patients and payment defaults in healthcare, but does not establish a causal link between this trend and reduced consumer spending or Mastercard transaction volume. The leap from hospital payment defaults to consumer payment card usage is not supported by the source material.",
-            "supporting_article": null
-          }
-        ],
-        "prices_snapshot": {
-          "JPM": 344.7099914550781,
-          "BAC": 61.06999969482422,
-          "GS": 980.75,
-          "MS": 203.1300048828125,
-          "V": 368.7300109863281,
-          "MA": 563.3200073242188
-        },
-        "sector_sentiment": "bearish",
-        "reliability": "medium"
-      }
-    }
-  },
-  {
     "run_date": "2026-07-31",
     "industries": {
       "Technology": {
@@ -28828,6 +28521,326 @@
           "MS": 167.1300048828125
         },
         "sector_sentiment": "neutral",
+        "reliability": "high"
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-08",
+    "industries": {
+      "Technology": {
+        "signals": [
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 82,
+            "rationale": "Xbox Cloud Gaming expansion to Samsung smart TVs demonstrates monetization of gaming infrastructure; positions MSFT as cloud gaming leader.",
+            "key_themes": [
+              "cloud gaming expansion",
+              "hardware-agnostic strategy",
+              "content distribution"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 6
+          },
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 75,
+            "rationale": "Article 2 demonstrates ChatGPT integration driving organic traffic; GOOGL faces competitive threat from AI-driven search redirection patterns.",
+            "key_themes": [
+              "AI search disruption",
+              "content visibility risk",
+              "regulatory scrutiny"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article 2 describes ChatGPT recommending the analyst's course, but this demonstrates organic ranking by ChatGPT, not competitive threat to Google Search. The rationale incorrectly frames this as evidence of 'AI-driven search redirection patterns' threatening GOOGL, when the article does not establish Google Search displacement or competitive dynamics.",
+            "supporting_article": 2
+          },
+          {
+            "ticker": "META",
+            "company": "Meta Platforms Inc.",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Part of Data Center Coalition establishing AI infrastructure standards; moderate positive for capex planning but regulatory compliance burden unclear.",
+            "key_themes": [
+              "data center standards",
+              "regulatory compliance",
+              "AI infrastructure"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          }
+        ],
+        "prices_snapshot": {
+          "MSFT": 474.4750061035156,
+          "GOOGL": 286.7300109863281,
+          "META": 664.614990234375
+        },
+        "sector_sentiment": "bullish",
+        "reliability": "medium"
+      },
+      "Petroleum & Energy": {
+        "signals": [
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Central Asian project viability threatened by Afghanistan-Pakistan escalation; indirect exposure to regional infrastructure development.",
+            "key_themes": [
+              "geopolitical risk",
+              "Central Asia connectivity",
+              "project delays"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [1] discusses Afghanistan-Pakistan geopolitical risks and Central Asian connectivity threats, but ConocoPhillips is never mentioned. The rationale assumes COP has 'indirect exposure to regional infrastructure development' without evidence in source materials.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "TTE",
+            "company": "TotalEnergies",
+            "sentiment": "neutral",
+            "conviction": 48,
+            "rationale": "Central Asian operations face medium-term headwinds from deteriorating Afghanistan security; broader emerging market energy infrastructure at risk.",
+            "key_themes": [
+              "geopolitical risk",
+              "Central Asia exposure",
+              "project uncertainty"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [1] addresses Afghanistan security deterioration and Central Asian connectivity risks, but TotalEnergies is not mentioned in any source article. The rationale attributes Central Asian operations exposure to TTE without factual support.",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "COP": 137.16000366210938,
+          "TTE": 87.81999969482422
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "low"
+      },
+      "Healthcare": {
+        "signals": [
+          {
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
+            "sentiment": "bullish",
+            "conviction": 82,
+            "rationale": "Announced ambitious $100B pharma sales target by 2032 with accelerating growth trajectory and innovative medicine portfolio expansion.",
+            "key_themes": [
+              "pharma growth strategy",
+              "revenue acceleration",
+              "innovative pipeline"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "LLY",
+            "company": "Eli Lilly",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Gene therapy sickle cell awareness campaign suggests competitive market activity, but limited direct company impact from articles reviewed.",
+            "key_themes": [
+              "gene therapy competition",
+              "market awareness"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [4] mentions Genetix (gene therapy maker), not Eli Lilly. No evidence Eli Lilly is involved in this sickle cell awareness campaign or competitive positioning.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "PFE",
+            "company": "Pfizer",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Industry advocacy against Treasury investment restrictions provides defensive support, but no company-specific positive catalysts identified.",
+            "key_themes": [
+              "regulatory headwinds",
+              "industry advocacy"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 6
+          },
+          {
+            "ticker": "MRK",
+            "company": "Merck",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Industry-wide Treasury restriction concerns create defensive positioning; no company-specific catalysts present in articles.",
+            "key_themes": [
+              "regulatory risk mitigation",
+              "industry collaboration"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 6
+          },
+          {
+            "ticker": "ABBV",
+            "company": "AbbVie",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Part of pharma industry advocacy against investment restrictions; no differentiated catalysts or headwinds evident.",
+            "key_themes": [
+              "regulatory advocacy",
+              "policy uncertainty"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 6
+          },
+          {
+            "ticker": "UNH",
+            "company": "UnitedHealth Group",
+            "sentiment": "bearish",
+            "conviction": 65,
+            "rationale": "Hospital mismanagement allegations and quality-of-care incidents suggest operational risks and potential reputational/liability exposure.",
+            "key_themes": [
+              "operational risk",
+              "quality of care concerns",
+              "liability exposure"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Article [1] discusses St. John's Episcopal Hospital in Queens with no mention of UnitedHealth Group ownership or affiliation. The hospital mismanagement allegations cannot be directly attributed to UNH without evidence of ownership/operation.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "TMO",
+            "company": "Thermo Fisher Scientific",
+            "sentiment": "neutral",
+            "conviction": 40,
+            "rationale": "Embryo cryobank discussion touches life sciences infrastructure; indirect relevance but insufficient for meaningful investment signal.",
+            "key_themes": [
+              "life sciences infrastructure"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          }
+        ],
+        "prices_snapshot": {
+          "JNJ": 269.0400085449219,
+          "LLY": 1429.114990234375,
+          "PFE": 28.975000381469727,
+          "MRK": 143.72000122070312,
+          "ABBV": 291.2250061035156,
+          "UNH": 362.6650085449219,
+          "TMO": 716.6799926757812
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Finance": {
+        "signals": [
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Tech sector volatility from AI rout may impact investment banking pipelines, but no direct exposure",
+            "key_themes": [
+              "tech sector volatility",
+              "geopolitical risk",
+              "trade dynamics"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "GS",
+            "company": "Goldman Sachs",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Broad market selloff creates advisory opportunities but uncertainty weighs on M&A activity outlook",
+            "key_themes": [
+              "market volatility",
+              "AI sector disruption",
+              "trading volatility"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "neutral",
+            "conviction": 48,
+            "rationale": "Equity trading volatility from AI rout may boost near-term revenue, but geopolitical risks dampen outlook",
+            "key_themes": [
+              "trading volatility",
+              "geopolitical tensions",
+              "sector rotation"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "V",
+            "company": "Visa",
+            "sentiment": "bearish",
+            "conviction": 55,
+            "rationale": "Broad market selloff and risk-off sentiment may reduce transaction volumes and consumer spending near-term",
+            "key_themes": [
+              "market volatility",
+              "consumer sentiment",
+              "risk-off environment"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard",
+            "sentiment": "bearish",
+            "conviction": 52,
+            "rationale": "AI panic selling and broader equity rout creates headwinds for payment processing activity and volumes",
+            "key_themes": [
+              "market volatility",
+              "risk-off sentiment",
+              "consumer activity"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          }
+        ],
+        "prices_snapshot": {
+          "JPM": 310.3949890136719,
+          "GS": 800.489990234375,
+          "MS": 168.24000549316406,
+          "V": 436.2449951171875,
+          "MA": 676.0499877929688
+        },
+        "sector_sentiment": "bearish",
         "reliability": "high"
       }
     }
