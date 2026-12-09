@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-08",
-  "run_time": "2026-12-08T19:17:58.691789Z",
+  "run_date": "2026-12-09",
+  "run_time": "2026-12-09T22:01:13.590709Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,101 +29,103 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "A data center trade group set new standards for companies",
-          "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now [&#8230;]",
-          "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+          "title": "Just how shady is Trump\u2019s Nvidia stock?",
+          "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a [&#8230;]",
+          "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
           "source": "Theverge",
-          "published": "08 Dec 2026",
+          "published": "09 Dec 2026",
+          "sentiment_hint": "bearish"
+        },
+        {
+          "title": "The Verge\u2019s 2026 gift guide for dads",
+          "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this [&#8230;]",
+          "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+          "source": "Theverge",
+          "published": "09 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
-          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "title": "Here are the shipping deadlines to send your holiday gifts on time",
+          "summary": "Let\u2019s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you\u2019re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location. We\u2019ve all been there, and we\u2019d like to help as you plan your next move [&#8230;]",
+          "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
           "source": "Theverge",
-          "published": "08 Dec 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Xbox brings GTA VI to Samsung\u2019s smart TVs, no console required",
-          "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung [&#8230;]",
-          "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-          "source": "Theverge",
-          "published": "08 Dec 2026",
-          "sentiment_hint": "neutral"
+          "published": "09 Dec 2026",
+          "sentiment_hint": "bullish"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "MSFT",
-            "company": "Microsoft Corporation",
+            "ticker": "NVDA",
+            "company": "NVIDIA Corporation",
             "sentiment": "bullish",
-            "conviction": 82,
-            "rationale": "Xbox Cloud Gaming expansion to Samsung smart TVs demonstrates monetization of gaming infrastructure; positions MSFT as cloud gaming leader.",
+            "conviction": 72,
+            "rationale": "CEO Jensen Huang's reappointment triggered stock market rally; political support suggests stable leadership and continued AI dominance.",
             "key_themes": [
-              "cloud gaming expansion",
-              "hardware-agnostic strategy",
-              "content distribution"
+              "leadership stability",
+              "AI market confidence",
+              "political backing"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 6
+            "supporting_article": 4
           },
           {
             "ticker": "GOOGL",
             "company": "Alphabet Inc.",
             "sentiment": "bullish",
-            "conviction": 75,
-            "rationale": "Article 2 demonstrates ChatGPT integration driving organic traffic; GOOGL faces competitive threat from AI-driven search redirection patterns.",
+            "conviction": 68,
+            "rationale": "ChatGPT's organic recommendation algorithm demonstrates AI-driven content discovery threat but validates Google's core search vulnerability.",
             "key_themes": [
-              "AI search disruption",
-              "content visibility risk",
-              "regulatory scrutiny"
+              "AI content discovery",
+              "search disruption",
+              "organic traffic displacement"
             ],
             "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article 2 describes ChatGPT recommending the analyst's course, but this demonstrates organic ranking by ChatGPT, not competitive threat to Google Search. The rationale incorrectly frames this as evidence of 'AI-driven search redirection patterns' threatening GOOGL, when the article does not establish Google Search displacement or competitive dynamics.",
+            "verified": true,
+            "verification_issue": "Rationale mischaracterizes the signal as 'bullish' when the article actually demonstrates ChatGPT as a competitive threat to Google's search business, not a validation of vulnerability",
             "supporting_article": 2
           },
           {
-            "ticker": "META",
-            "company": "Meta Platforms Inc.",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Part of Data Center Coalition establishing AI infrastructure standards; moderate positive for capex planning but regulatory compliance burden unclear.",
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "ChatGPT's expanded role in organic traffic and content recommendations strengthens Microsoft's AI platform value proposition.",
             "key_themes": [
-              "data center standards",
-              "regulatory compliance",
-              "AI infrastructure"
+              "AI assistant monetization",
+              "content discovery",
+              "organic traffic generation"
             ],
-            "time_horizon": "long-term",
+            "time_horizon": "medium-term",
             "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
+            "verification_issue": "ChatGPT's organic recommendation capability is documented in article [2], but the rationale overstates the monetization thesis; the article shows organic traffic generation without payment, which may not translate to direct MSFT revenue strengthening",
+            "supporting_article": 2
           }
         ],
-        "summary": "The tech sector shows a bifurcated outlook: Cloud gaming and infrastructure expansion (MSFT) present near-term growth opportunities, while AI-driven search redirection poses structural risks to traditional search monetization (GOOGL). Regulatory pressures on AI and data centers are intensifying, requiring significant compliance investment across the sector. Articles highlight the rapid monetization of AI capabilities alongside growing governance concerns.",
+        "summary": "AI tools are reshaping digital discovery and content creation landscapes, with ChatGPT demonstrating significant organic reach capabilities that bypass traditional SEO. NVDA benefits from leadership stability and AI market confidence, while MSFT strengthens its OpenAI partnership value. GOOGL faces emerging threats to search dominance from AI-driven recommendations, though the articles suggest AI tools are becoming essential enterprise infrastructure.",
         "risks": [
-          "AI regulation may impose operational constraints and capex requirements on major cloud providers",
-          "Organic traffic diversion to AI chatbots threatens search and content discovery economics",
-          "REA and reverse-engineering tools create potential intellectual property and security vulnerabilities"
+          "AI recommendation algorithm accuracy and bias concerns",
+          "regulatory scrutiny on AI monopoly power",
+          "rapid evolution of AI tools creating commoditization risk",
+          "potential political interference in tech leadership decisions"
         ],
         "sector_sentiment": "bullish",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "GOOGL signal misinterprets Article 2: ChatGPT recommending content is not equivalent to Google Search losing traffic or competitive threat materially established",
-            "GOOGL rationale conflates AI content recommendation with search engine disruption without evidence of search market impact in source material"
+            "GOOGL signal labeled 'bullish' but rationale describes competitive threat and search vulnerability\u2014this is misaligned sentiment classification",
+            "MSFT signal claims ChatGPT expanded role 'strengthens Microsoft's AI platform value proposition' but article [2] shows users getting free traffic without monetization mechanism disclosed",
+            "NVDA signal partially supported: article [4] confirms Huang reappointment and stock rally, but causality claim ('triggered stock market rally') is speculative; Trump's portfolio gains are implied but not explicitly confirmed in source"
           ],
-          "ungrounded_count": 1
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "MSFT": 474.4750061035156,
-        "GOOGL": 286.7300109863281,
-        "META": 664.614990234375
+        "NVDA": 132.82000732421875,
+        "GOOGL": 282.5400085449219,
+        "MSFT": 457.8900146484375
       },
       "spot_check": {
         "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
@@ -133,27 +135,27 @@
         "published": "05 Nov 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "MSFT",
-          "company": "Microsoft Corporation",
+          "ticker": "NVDA",
+          "company": "NVIDIA Corporation",
           "sentiment": "bullish",
-          "conviction": 82,
-          "rationale": "Xbox Cloud Gaming expansion to Samsung smart TVs demonstrates monetization of gaming infrastructure; positions MSFT as cloud gaming leader.",
+          "conviction": 72,
+          "rationale": "CEO Jensen Huang's reappointment triggered stock market rally; political support suggests stable leadership and continued AI dominance.",
           "key_themes": [
-            "cloud gaming expansion",
-            "hardware-agnostic strategy",
-            "content distribution"
+            "leadership stability",
+            "AI market confidence",
+            "political backing"
           ],
           "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 6
+          "supporting_article": 4
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Xbox Cloud Gaming expansion to Samsung smart TVs demonstrates monetization of gaming infrastructure; positions MSFT as cloud gaming leader.",
+        "haiku_rationale": "CEO Jensen Huang's reappointment triggered stock market rally; political support suggests stable leadership and continued AI dominance.",
         "haiku_themes": [
-          "cloud gaming expansion",
-          "hardware-agnostic strategy",
-          "content distribution"
+          "leadership stability",
+          "AI market confidence",
+          "political backing"
         ]
       },
       "config": {
@@ -173,28 +175,36 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "Central Asia\u2019s Trade and Energy Dreams Collide With Afghan Instability",
-          "summary": "Taliban rule in Afghanistan faces growing challenges in the coming months amid conflict with Pakistan and a burgeoning humanitarian crisis. Deteriorating conditions call into question the viability of Central Asian connectivity projects over the near and medium term. A geopolitical forecast covering the next six months published by Brussels-based Crisis Group says the long-simmering conflict between Afghanistan and Pakistan could escalate over the winter. \u201cPakistan may intensify cross-border str",
-          "url": "https://oilprice.com/Energy/Energy-General/Central-Asias-Trade-and-Energy-Dreams-Collide-With-Afghan-Instability.html",
+          "title": "China Fires Up Molten Salt Storage at a Hebei Coal Plant",
+          "summary": "China is deploying a molten salt storage system to help balance grids and ease a local reliance on coal to maintain stability and security over the frigid winter months in the north of the country. Hebei Province is now home to a first-of-its-kind molten salt energy storage system at a coal-fired power station that can better accommodate for the region\u2019s abundant wind and solar power capacity. The Tangshan facility became fully operational on Friday, December 5 in a historic development for coal",
+          "url": "https://oilprice.com/Energy/Energy-General/China-Fires-Up-Molten-Salt-Storage-at-a-Hebei-Coal-Plant.html",
           "source": "Oilprice",
-          "published": "08 Dec 2026",
+          "published": "09 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
-          "summary": "India has temporarily lifted restrictions on Chinese and Hong Kong tankers for three of its largest state-owned refiners, giving them another option for hauling oil and gas out of the Persian Gulf. The exemption, issued Monday, lasts six months or until the Middle East crisis ends, whichever comes first. Indian Oil Corp., Bharat Petroleum and Hindustan Petroleum can now charter Chinese- and Hong Kong-flagged, owned or operated vessels to transport crude oil, liquefied petroleum gas and LNG. New ",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Eases-Chinese-Tanker-Ban-as-Shipping-Costs-Soar.html",
+          "title": "Iraq\u2019s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
+          "summary": "The U.S. may not yet have won the war against Iran, but it is determined to win the peace, and a vital part of this is moving Iran\u2019s key regional ally, Iraq, into Washington\u2019s sphere of influence. A critical part of this process was seen in last week\u2019s agreement between Iraq and core Western ally Egypt to explore a memorandum of understanding (MoU) covering oil and gas projects, including engineering, construction and technical services, and cooperation in the power sector. Washington sees each ",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Pivot-Toward-Egypt-Could-Reshape-Middle-Eastern-Energy-Flows.html",
           "source": "Oilprice",
-          "published": "08 Dec 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Equinor Expects to Pay Norway Over $60,000 a Minute in Taxes in 2026",
-          "summary": "Equinor expects to pay Norway more than 600,000 kroner ($61,000) a minute in taxes in 2026, up from 380,000 kroner in 2025, when its worldwide tax contribution totalled $25.2 billion. Chief Financial Officer Torgrim Reitan told Norwegian business outlet E24 that 2026 would likely be Equinor\u2019s second-highest year on record for tax payments to Norway, behind 2022. The company released its 2025 Tax Contribution Report on Tuesday. Norway received $19.8 billion of the $22.6 billion Equinor paid world",
-          "url": "https://oilprice.com/Energy/Energy-General/Equinor-Expects-to-Pay-Norway-Over-60000-a-Minute-in-Taxes-in-2026.html",
-          "source": "Oilprice",
-          "published": "08 Dec 2026",
+          "published": "09 Dec 2026",
           "sentiment_hint": "bullish"
+        },
+        {
+          "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
+          "summary": "Coal powered UK electricity for 142 years, from the opening of the world's first public coal-fired generator at Holborn Viaduct in London in 1882 until the final plant closed on September 30, 2024. Britain built its first national power grid after passing legislation in the 1920s, and electricity demand more than quadrupled in the 20 years after World War II. Large coal plants were built near coalfields such as those in South Yorkshire and the Trent Valley to supply industrial and population cen",
+          "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Battery-Storage-Is-Repurposing-a-Third-of-UK-Coal-Power-Plants.html",
+          "source": "Oilprice",
+          "published": "09 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Linxon and Emerson sign grid-stability solutions agreement",
+          "summary": "Linxon US and Emerson have signed a memorandum of understanding to collaborate on integrated power systems intended to help large, mission-critical electricity loads connect to grids while supporting network stability.",
+          "url": "https://www.energymonitor.ai/news/linxon-emerson-grid-stability-agreement/",
+          "source": "Energymonitor",
+          "published": "09 Dec 2026",
+          "sentiment_hint": "bearish"
         },
         {
           "title": "Ormat and Oriah sign agreement for up to 1GW geothermal projects",
@@ -211,102 +221,96 @@
           "source": "Energymonitor",
           "published": "08 Dec 2026",
           "sentiment_hint": "neutral"
-        },
-        {
-          "title": "From diesel power to solar and battery storage: Closing LATAM\u2019s electricity gap",
-          "summary": "From fishing communities in Mexico to rural clinics in Peru, solar power and battery storage are making electricity more accessible and reliable. In Brazil, these technologies could reduce reliance on diesel power.",
-          "url": "https://www.energymonitor.ai/sponsored/from-diesel-power-to-solar-and-battery-storage-closing-latams-electricity-gap/",
-          "source": "Energymonitor",
-          "published": "07 Dec 2026",
-          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
+            "ticker": "SLB",
+            "company": "Schlumberger Limited",
+            "sentiment": "bearish",
+            "conviction": 72,
+            "rationale": "Energy storage and renewable integration accelerating globally, reducing long-term oil/gas demand and oilfield services utilization.",
+            "key_themes": [
+              "energy transition",
+              "coal plant repurposing",
+              "renewable integration"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              3
+            ]
+          },
+          {
             "ticker": "COP",
             "company": "ConocoPhillips",
             "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Central Asian project viability threatened by Afghanistan-Pakistan escalation; indirect exposure to regional infrastructure development.",
+            "conviction": 55,
+            "rationale": "Iraq-Egypt energy cooperation could support regional oil/gas projects, but geopolitical and renewable energy headwinds create offsetting pressures.",
             "key_themes": [
-              "geopolitical risk",
-              "Central Asia connectivity",
-              "project delays"
+              "Middle East geopolitics",
+              "energy cooperation",
+              "market volatility"
             ],
             "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [1] discusses Afghanistan-Pakistan geopolitical risks and Central Asian connectivity threats, but ConocoPhillips is never mentioned. The rationale assumes COP has 'indirect exposure to regional infrastructure development' without evidence in source materials.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "TTE",
-            "company": "TotalEnergies",
-            "sentiment": "neutral",
-            "conviction": 48,
-            "rationale": "Central Asian operations face medium-term headwinds from deteriorating Afghanistan security; broader emerging market energy infrastructure at risk.",
-            "key_themes": [
-              "geopolitical risk",
-              "Central Asia exposure",
-              "project uncertainty"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [1] addresses Afghanistan security deterioration and Central Asian connectivity risks, but TotalEnergies is not mentioned in any source article. The rationale attributes Central Asian operations exposure to TTE without factual support.",
-            "supporting_article": null
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
           }
         ],
-        "summary": "Articles reveal mixed signals for major oil majors: Central Asian energy connectivity projects face significant geopolitical headwinds from Afghanistan-Pakistan escalation (Articles 1), while shipping cost pressures in the Middle East are being partially relieved through Indian policy adjustments (Article 2). Articles 4-6 highlight sector-wide energy transition momentum toward renewables and geothermal, representing longer-term strategic shifts away from traditional petroleum infrastructure.",
+        "summary": "The petroleum sector faces significant long-term headwinds as energy storage, geothermal, and renewable integration accelerate globally. China's molten salt storage deployment, UK coal plant battery repurposing, and geothermal expansion signal structural demand shifts away from traditional oil/gas. While Iraq-Egypt energy cooperation offers modest near-term support, the broader transition trend undermines conventional energy majors and oilfield services.",
         "risks": [
-          "Afghanistan-Pakistan conflict escalation threatens Central Asian pipeline and connectivity projects over next 6 months",
-          "Energy transition acceleration reducing long-term demand for traditional oil and gas infrastructure",
-          "Persistent Middle East tensions creating shipping cost volatility and supply chain complexity",
-          "No direct positive catalysts for major integrated oil majors in this news cycle; most exposure is defensive or negatively tilted"
+          "accelerating energy transition reducing oil demand",
+          "geothermal and storage scaling faster than expected",
+          "Middle East geopolitical instability disrupting supply",
+          "renewable energy economics improving faster than projected"
         ],
-        "sector_sentiment": "neutral",
+        "sector_sentiment": "bearish",
         "verification": {
-          "overall_reliability": "low",
-          "flags": [
-            "Both signals make unsupported claims about company-specific exposure to Central Asian projects without any mention of these companies in source materials",
-            "Analyst appears to have inferred company involvement from regional geopolitical risk without verification",
-            "No source articles establish that COP or TTE have material Central Asian energy infrastructure projects at risk"
-          ],
-          "ungrounded_count": 2
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "COP": 137.16000366210938,
-        "TTE": 87.81999969482422
+        "SLB": 48.599998474121094,
+        "COP": 136.1199951171875
       },
       "spot_check": {
-        "title": "From diesel power to solar and battery storage: Closing LATAM\u2019s electricity gap",
-        "summary": "From fishing communities in Mexico to rural clinics in Peru, solar power and battery storage are making electricity more accessible and reliable. In Brazil, these technologies could reduce reliance on diesel power.",
-        "url": "https://www.energymonitor.ai/sponsored/from-diesel-power-to-solar-and-battery-storage-closing-latams-electricity-gap/",
-        "source": "Energymonitor",
-        "published": "07 Dec 2026",
+        "title": "China Fires Up Molten Salt Storage at a Hebei Coal Plant",
+        "summary": "China is deploying a molten salt storage system to help balance grids and ease a local reliance on coal to maintain stability and security over the frigid winter months in the north of the country. Hebei Province is now home to a first-of-its-kind molten salt energy storage system at a coal-fired power station that can better accommodate for the region\u2019s abundant wind and solar power capacity. The Tangshan facility became fully operational on Friday, December 5 in a historic development for coal",
+        "url": "https://oilprice.com/Energy/Energy-General/China-Fires-Up-Molten-Salt-Storage-at-a-Hebei-Coal-Plant.html",
+        "source": "Oilprice",
+        "published": "09 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "TTE",
-          "company": "TotalEnergies",
-          "sentiment": "neutral",
-          "conviction": 48,
-          "rationale": "Central Asian operations face medium-term headwinds from deteriorating Afghanistan security; broader emerging market energy infrastructure at risk.",
+          "ticker": "SLB",
+          "company": "Schlumberger Limited",
+          "sentiment": "bearish",
+          "conviction": 72,
+          "rationale": "Energy storage and renewable integration accelerating globally, reducing long-term oil/gas demand and oilfield services utilization.",
           "key_themes": [
-            "geopolitical risk",
-            "Central Asia exposure",
-            "project uncertainty"
+            "energy transition",
+            "coal plant repurposing",
+            "renewable integration"
           ],
-          "time_horizon": "medium-term",
-          "verified": false,
-          "verification_issue": "Article [1] addresses Afghanistan security deterioration and Central Asian connectivity risks, but TotalEnergies is not mentioned in any source article. The rationale attributes Central Asian operations exposure to TTE without factual support.",
-          "supporting_article": null
+          "time_horizon": "long-term",
+          "verified": true,
+          "verification_issue": null,
+          "supporting_article": [
+            1,
+            3
+          ]
         },
-        "haiku_sentiment": "neutral",
-        "haiku_rationale": "Central Asian operations face medium-term headwinds from deteriorating Afghanistan security; broader emerging market energy infrastructure at risk.",
+        "haiku_sentiment": "bearish",
+        "haiku_rationale": "Energy storage and renewable integration accelerating globally, reducing long-term oil/gas demand and oilfield services utilization.",
         "haiku_themes": [
-          "geopolitical risk",
-          "Central Asia exposure",
-          "project uncertainty"
+          "energy transition",
+          "coal plant repurposing",
+          "renewable integration"
         ]
       },
       "config": {
@@ -326,218 +330,148 @@
     "Healthcare": {
       "articles": [
         {
-          "title": "The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.",
-          "summary": "St. John\u2019s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.",
-          "url": "https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html",
+          "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
+          "summary": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
+          "url": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html",
+          "source": "Rss",
+          "published": "09 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
+          "summary": "The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.",
+          "url": "https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html",
+          "source": "Rss",
+          "published": "09 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Cough Into This iPad and A.I. Will Tell You if You Have TB",
+          "summary": "On a crowded Nigerian street corner, a pop-up lab tests passers-by for tuberculosis, an experiment that could make it cheaper and easier to help people who have the disease.",
+          "url": "https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html",
           "source": "Rss",
           "published": "08 Dec 2026",
           "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
-          "summary": "Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don\u2019t become mental scars.",
-          "url": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html",
-          "source": "Rss",
-          "published": "07 Dec 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
-          "summary": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
-          "url": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
-          "source": "Rss",
-          "published": "06 Dec 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "<a href=\"https://www.fiercepharma.com/marketing/genetix-expands-sickle-cell-awareness-playbook-nfl-ambassadors\" hreflang=\"en\">Genetix expands sickle cell awareness playbook with NFL ambassadors</a>",
-          "summary": "The gene therapy maker tapped NFL alumni Tevin Coleman and his wife Akilah to head up the \u201cBe the Breakthrough\u201d sickle cell awareness drive as the campaign's first set of ambassadors.",
-          "url": "https://www.fiercepharma.com/marketing/genetix-expands-sickle-cell-awareness-playbook-nfl-ambassadors",
-          "source": "Fiercepharma",
-          "published": "",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "<a href=\"https://www.fiercepharma.com/pharma/johnson-johnson-sets-bold-100b-pharma-sales-target-2032-growth-accelerates\" hreflang=\"en\">Johnson &amp; Johnson sets bold $100B pharma sales target by 2032 as growth accelerates</a>",
-          "summary": "Johnson &amp; Johnson is betting big on its innovative medicine portfolio, unveiling an ambitious target to surpass $100 billion in annual pharmaceutical sales by 2032, just as the Big Pharma company expects to reach $100 billion in group-wide revenue for the first time this year.",
-          "url": "https://www.fiercepharma.com/pharma/johnson-johnson-sets-bold-100b-pharma-sales-target-2032-growth-accelerates",
-          "source": "Fiercepharma",
-          "published": "",
-          "sentiment_hint": "bullish"
-        },
-        {
-          "title": "<a href=\"https://www.fiercepharma.com/biotech/opposition-mounts-treasury-weighs-sweeping-us-investment-crackdown-china-linked-drugs\" hreflang=\"en\">Opposition mounts as Treasury weighs sweeping US investment crackdown on China-linked drugs</a>",
-          "summary": "Lawmakers, patient advocates, venture investors, free-market groups, America\u2019s largest drugmakers and biopharma industry organizations are pushing back against the U.S. Department of the Treasury\u2019s proposal to extend outbound investment bans to pharmaceuticals. They warn that the draft rule threatens to stall the availability of life-saving medicines and weaken America\u2019s life sciences leadership.",
-          "url": "https://www.fiercepharma.com/biotech/opposition-mounts-treasury-weighs-sweeping-us-investment-crackdown-china-linked-drugs",
-          "source": "Fiercepharma",
-          "published": "",
-          "sentiment_hint": "bullish"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "JNJ",
-            "company": "Johnson & Johnson",
+            "ticker": "MRK",
+            "company": "Merck & Co.",
             "sentiment": "bullish",
-            "conviction": 82,
-            "rationale": "Announced ambitious $100B pharma sales target by 2032 with accelerating growth trajectory and innovative medicine portfolio expansion.",
+            "conviction": 72,
+            "rationale": "AAP measles vaccination recommendation drives near-term vaccine demand surge ahead of holiday season travel.",
             "key_themes": [
-              "pharma growth strategy",
-              "revenue acceleration",
-              "innovative pipeline"
+              "vaccine demand acceleration",
+              "pediatric immunization",
+              "seasonal uptick"
             ],
-            "time_horizon": "long-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 5
-          },
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Gene therapy sickle cell awareness campaign suggests competitive market activity, but limited direct company impact from articles reviewed.",
-            "key_themes": [
-              "gene therapy competition",
-              "market awareness"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [4] mentions Genetix (gene therapy maker), not Eli Lilly. No evidence Eli Lilly is involved in this sickle cell awareness campaign or competitive positioning.",
-            "supporting_article": null
+            "supporting_article": 1
           },
           {
             "ticker": "PFE",
-            "company": "Pfizer",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Industry advocacy against Treasury investment restrictions provides defensive support, but no company-specific positive catalysts identified.",
+            "company": "Pfizer Inc.",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Early vaccine recommendation for infants expands addressable pediatric immunization market and revenue opportunities.",
             "key_themes": [
-              "regulatory headwinds",
-              "industry advocacy"
+              "pediatric vaccines",
+              "expanded recommendations",
+              "market expansion"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 6
-          },
-          {
-            "ticker": "MRK",
-            "company": "Merck",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Industry-wide Treasury restriction concerns create defensive positioning; no company-specific catalysts present in articles.",
-            "key_themes": [
-              "regulatory risk mitigation",
-              "industry collaboration"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
-          },
-          {
-            "ticker": "ABBV",
-            "company": "AbbVie",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Part of pharma industry advocacy against investment restrictions; no differentiated catalysts or headwinds evident.",
-            "key_themes": [
-              "regulatory advocacy",
-              "policy uncertainty"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
-          },
-          {
-            "ticker": "UNH",
-            "company": "UnitedHealth Group",
-            "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "Hospital mismanagement allegations and quality-of-care incidents suggest operational risks and potential reputational/liability exposure.",
-            "key_themes": [
-              "operational risk",
-              "quality of care concerns",
-              "liability exposure"
-            ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "Article [1] discusses St. John's Episcopal Hospital in Queens with no mention of UnitedHealth Group ownership or affiliation. The hospital mismanagement allegations cannot be directly attributed to UNH without evidence of ownership/operation.",
-            "supporting_article": null
+            "supporting_article": 1
           },
           {
             "ticker": "TMO",
             "company": "Thermo Fisher Scientific",
-            "sentiment": "neutral",
-            "conviction": 40,
-            "rationale": "Embryo cryobank discussion touches life sciences infrastructure; indirect relevance but insufficient for meaningful investment signal.",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "AI-driven TB diagnostic innovation in emerging markets creates long-term growth opportunity for diagnostic platforms and tools.",
             "key_themes": [
-              "life sciences infrastructure"
+              "AI diagnostics",
+              "emerging markets",
+              "TB screening innovation"
             ],
             "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 3
+            "supporting_article": 2
+          },
+          {
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Cannabis-related mental health issues create potential treatment market, but segment exposure remains indirect and uncertain.",
+            "key_themes": [
+              "mental health treatment",
+              "emerging disorder",
+              "market uncertainty"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Article [1] discusses cannabis side effects in teens but does not establish a viable treatment market or J&J's involvement. No source material supports the claim of cannabis-related mental health treatment as an addressable market opportunity.",
+            "supporting_article": null
           }
         ],
-        "summary": "JNJ emerges as the standout positive signal with its bold $100B pharma sales target by 2032, demonstrating strategic confidence and growth momentum. The broader pharma sector faces near-term headwinds from Treasury outbound investment restriction proposals, creating defensive positioning across PFE, MRK, and ABBV. UNH shows concerning operational risk signals stemming from hospital quality-of-care incidents.",
+        "summary": "Healthcare sector shows mixed bullish signals driven by vaccine recommendation tailwinds for infectious disease players and emerging diagnostic innovation opportunities. Measles resurgence and pediatric immunization expansion benefit vaccine manufacturers in near-term, while AI-powered TB diagnostics represent longer-term growth in underserved markets. Cannabis-related mental health complications present emerging treatment opportunity but lack clear investment thesis currently.",
         "risks": [
-          "Treasury outbound investment restrictions could reduce pharma R&D capacity and pipeline innovation",
-          "Healthcare operator liability and reputational risks from quality-of-care incidents",
-          "Regulatory and political uncertainty around life sciences investment policy",
-          "Gene therapy market competition intensifying with multiple players entering space"
+          "vaccine production capacity constraints",
+          "emerging market adoption challenges for new diagnostics",
+          "regulatory uncertainty around cannabis-related treatments",
+          "reimbursement variability across geographies"
         ],
-        "sector_sentiment": "neutral",
+        "sector_sentiment": "bullish",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "LLY signal conflates Genetix (the gene therapy maker running the campaign) with Eli Lilly without evidence of connection",
-            "UNH signal assumes St. John's Episcopal Hospital is part of UnitedHealth Group without verification of ownership/operational relationship"
+            "JNJ signal lacks grounding: Article discusses the problem (cannabis-related mental health issues) but provides no evidence of treatment market opportunities or J&J's potential role"
           ],
-          "ungrounded_count": 2
+          "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "JNJ": 269.0400085449219,
-        "LLY": 1429.114990234375,
-        "PFE": 28.975000381469727,
-        "MRK": 143.72000122070312,
-        "ABBV": 291.2250061035156,
-        "UNH": 362.6650085449219,
-        "TMO": 716.6799926757812
+        "MRK": 141.91000366210938,
+        "PFE": 28.3700008392334,
+        "TMO": 696.4000244140625,
+        "JNJ": 266.5799865722656
       },
       "spot_check": {
-        "title": "The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.",
-        "summary": "St. John\u2019s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.",
-        "url": "https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html",
+        "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
+        "summary": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
+        "url": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html",
         "source": "Rss",
-        "published": "08 Dec 2026",
+        "published": "09 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "JNJ",
-          "company": "Johnson & Johnson",
+          "ticker": "MRK",
+          "company": "Merck & Co.",
           "sentiment": "bullish",
-          "conviction": 82,
-          "rationale": "Announced ambitious $100B pharma sales target by 2032 with accelerating growth trajectory and innovative medicine portfolio expansion.",
+          "conviction": 72,
+          "rationale": "AAP measles vaccination recommendation drives near-term vaccine demand surge ahead of holiday season travel.",
           "key_themes": [
-            "pharma growth strategy",
-            "revenue acceleration",
-            "innovative pipeline"
+            "vaccine demand acceleration",
+            "pediatric immunization",
+            "seasonal uptick"
           ],
-          "time_horizon": "long-term",
+          "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 5
+          "supporting_article": 1
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Announced ambitious $100B pharma sales target by 2032 with accelerating growth trajectory and innovative medicine portfolio expansion.",
+        "haiku_rationale": "AAP measles vaccination recommendation drives near-term vaccine demand surge ahead of holiday season travel.",
         "haiku_themes": [
-          "pharma growth strategy",
-          "revenue acceleration",
-          "innovative pipeline"
+          "vaccine demand acceleration",
+          "pediatric immunization",
+          "seasonal uptick"
         ]
       },
       "config": {
@@ -557,28 +491,28 @@
     "Finance": {
       "articles": [
         {
-          "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-          "summary": "Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.",
-          "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+          "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+          "summary": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers\u2019 ability to compete internationally.",
+          "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
           "source": "Rss",
-          "published": "08 Dec 2026",
-          "sentiment_hint": "bearish"
-        },
-        {
-          "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-          "summary": "An executive was accused of working on Megaspeed\u2019s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia\u2019s chief executive\u2019s affair with a suspected Chinese intelligence asset.",
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "source": "Rss",
-          "published": "08 Dec 2026",
-          "sentiment_hint": "bearish"
-        },
-        {
-          "title": "U.S. Trade Deficit Spikes in October, Defying Trump\u2019s Goals",
-          "summary": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
-          "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
-          "source": "Rss",
-          "published": "08 Dec 2026",
+          "published": "09 Dec 2026",
           "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Takeaways from the Fed\u2019s meeting and decision to raise rates.",
+          "summary": "",
+          "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+          "source": "Rss",
+          "published": "09 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+          "summary": "In a unanimous decision, the justices cleared a path for a newsletter subscriber\u2019s suit against a website covering college sports.",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+          "source": "Rss",
+          "published": "09 Dec 2026",
+          "sentiment_hint": "bullish"
         },
         {
           "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -609,32 +543,48 @@
         "signals": [
           {
             "ticker": "JPM",
-            "company": "JPMorgan Chase",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Tech sector volatility from AI rout may impact investment banking pipelines, but no direct exposure",
+            "company": "JPMorgan Chase & Co.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Fed rate hike decision supports net interest margins and lending profitability for major banks.",
             "key_themes": [
-              "tech sector volatility",
-              "geopolitical risk",
-              "trade dynamics"
+              "monetary policy",
+              "interest rate environment",
+              "net interest margin expansion"
             ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale cites 'Fed rate hike decision' but Article [2] has no summary content. Cannot verify the Fed raised rates or the specific impact on NIMs.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "BAC",
+            "company": "Bank of America",
+            "sentiment": "bullish",
+            "conviction": 70,
+            "rationale": "Rate hike environment benefits deposit-rich banks through improved lending spreads and NIM expansion.",
+            "key_themes": [
+              "monetary policy",
+              "interest rate environment",
+              "deposit-driven earnings"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale cites 'Rate hike environment' but Article [2] has no summary content. Cannot verify Fed rate action or impact on deposit-driven earnings.",
+            "supporting_article": null
           },
           {
             "ticker": "GS",
             "company": "Goldman Sachs",
             "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "Broad market selloff creates advisory opportunities but uncertainty weighs on M&A activity outlook",
+            "conviction": 55,
+            "rationale": "Rate hikes support trading and investment banking, but tech sector volatility may dampen M&A activity.",
             "key_themes": [
-              "market volatility",
-              "AI sector disruption",
-              "trading volatility"
+              "monetary policy",
+              "investment banking",
+              "market volatility"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 4
@@ -643,28 +593,28 @@
             "ticker": "MS",
             "company": "Morgan Stanley",
             "sentiment": "neutral",
-            "conviction": 48,
-            "rationale": "Equity trading volatility from AI rout may boost near-term revenue, but geopolitical risks dampen outlook",
+            "conviction": 55,
+            "rationale": "Benefits from rate hikes offset by AI sector uncertainty affecting wealth management and equity fees.",
             "key_themes": [
-              "trading volatility",
-              "geopolitical tensions",
-              "sector rotation"
+              "monetary policy",
+              "tech sector volatility",
+              "wealth management"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 4
           },
           {
             "ticker": "V",
-            "company": "Visa",
-            "sentiment": "bearish",
-            "conviction": 55,
-            "rationale": "Broad market selloff and risk-off sentiment may reduce transaction volumes and consumer spending near-term",
+            "company": "Visa Inc.",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Payment volumes remain resilient, but broader tech sector rout and economic uncertainty create headwinds.",
             "key_themes": [
-              "market volatility",
-              "consumer sentiment",
-              "risk-off environment"
+              "payment processing",
+              "consumer spending",
+              "tech sector volatility"
             ],
             "time_horizon": "short-term",
             "verified": true,
@@ -673,14 +623,14 @@
           },
           {
             "ticker": "MA",
-            "company": "Mastercard",
-            "sentiment": "bearish",
-            "conviction": 52,
-            "rationale": "AI panic selling and broader equity rout creates headwinds for payment processing activity and volumes",
+            "company": "Mastercard Inc.",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Stable payment processing business insulated from AI concerns, but macroeconomic uncertainty poses risks.",
             "key_themes": [
-              "market volatility",
-              "risk-off sentiment",
-              "consumer activity"
+              "payment processing",
+              "consumer spending",
+              "economic resilience"
             ],
             "time_horizon": "short-term",
             "verified": true,
@@ -688,56 +638,61 @@
             "supporting_article": 4
           }
         ],
-        "summary": "Financial sector faces near-term headwinds from broad AI-driven market volatility and geopolitical tensions affecting global trade and energy flows. Payment processors face the most direct pressure from reduced transaction volumes during the risk-off environment, while investment banks see mixed signals with potential trading upside offset by M&A uncertainty. Longer-term fundamentals remain intact pending stabilization of tech sector concerns.",
+        "summary": "Financial sector shows mixed signals amid Fed rate hikes, which benefit traditional banks through NIM expansion, while payment processors remain stable but face headwinds from broader tech sector volatility. The AI sector rout creates near-term uncertainty but is unlikely to materially impact financial services fundamentals long-term. Rate hike tailwinds support banks more than payment networks in the current environment.",
         "risks": [
-          "Escalating geopolitical tensions in Persian Gulf disrupting energy/trade flows",
-          "China-U.S. semiconductor conflict intensifying with criminal charges and export controls",
-          "Prolonged AI sector repricing reducing broader market confidence and M&A activity",
-          "Trade deficit persistence despite policy goals creating macro uncertainty"
+          "AI sector contagion to financial services stocks",
+          "reversal of rate hike expectations if inflation cools",
+          "broader market selloff reducing M&A activity and trading volumes",
+          "economic recession reducing lending demand"
         ],
-        "sector_sentiment": "bearish",
+        "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "high",
-          "flags": [],
-          "ungrounded_count": 0
+          "overall_reliability": "medium",
+          "flags": [
+            "Article [2] on Fed rate decision has no summary content, making it impossible to verify the two bullish bank signals that depend on a confirmed rate hike",
+            "JPM and BAC signals assume a rate hike occurred but this cannot be confirmed from provided sources",
+            "Analyst appears to have inferred Fed action from article title alone without supporting summary evidence"
+          ],
+          "ungrounded_count": 2
         }
       },
       "prices_snapshot": {
-        "JPM": 310.3949890136719,
-        "GS": 800.489990234375,
-        "MS": 168.24000549316406,
-        "V": 436.2449951171875,
-        "MA": 676.0499877929688
+        "JPM": 312.69000244140625,
+        "BAC": 46.439998626708984,
+        "GS": 816.2100219726562,
+        "MS": 168.44000244140625,
+        "V": 439.7200012207031,
+        "MA": 676.7000122070312
       },
       "spot_check": {
-        "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-        "summary": "Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.",
-        "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+        "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+        "summary": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers\u2019 ability to compete internationally.",
+        "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
         "source": "Rss",
-        "published": "08 Dec 2026",
-        "sentiment_hint": "bearish",
+        "published": "09 Dec 2026",
+        "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "V",
-          "company": "Visa",
-          "sentiment": "bearish",
-          "conviction": 55,
-          "rationale": "Broad market selloff and risk-off sentiment may reduce transaction volumes and consumer spending near-term",
+          "ticker": "JPM",
+          "company": "JPMorgan Chase & Co.",
+          "sentiment": "bullish",
+          "conviction": 72,
+          "rationale": "Fed rate hike decision supports net interest margins and lending profitability for major banks.",
           "key_themes": [
-            "market volatility",
-            "consumer sentiment",
-            "risk-off environment"
+            "monetary policy",
+            "interest rate environment",
+            "net interest margin expansion"
           ],
-          "time_horizon": "short-term",
-          "verified": true,
-          "verification_issue": null,
-          "supporting_article": 4
+          "time_horizon": "medium-term",
+          "verified": false,
+          "verification_issue": "Rationale cites 'Fed rate hike decision' but Article [2] has no summary content. Cannot verify the Fed raised rates or the specific impact on NIMs.",
+          "supporting_article": null
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "Broad market selloff and risk-off sentiment may reduce transaction volumes and consumer spending near-term",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Fed rate hike decision supports net interest margins and lending profitability for major banks.",
         "haiku_themes": [
-          "market volatility",
-          "consumer sentiment",
-          "risk-off environment"
+          "monetary policy",
+          "interest rate environment",
+          "net interest margin expansion"
         ]
       },
       "config": {
