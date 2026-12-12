@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-10",
-  "run_time": "2026-12-10T23:45:22.100241Z",
+  "run_date": "2026-12-12",
+  "run_time": "2026-12-12T00:09:46.753505Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,131 +29,111 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-          "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in [&#8230;]",
-          "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+          "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+          "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
           "source": "Theverge",
-          "published": "10 Dec 2026",
-          "sentiment_hint": "bearish"
-        },
-        {
-          "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "Theverge",
-          "published": "10 Dec 2026",
+          "published": "11 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-          "summary": "Editor\u2019s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony\u2019s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles\u2019 March price increases, or the continued [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+          "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+          "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss \u201cEX\u201d emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase [&#8230;]",
+          "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
           "source": "Theverge",
-          "published": "10 Dec 2026",
+          "published": "11 Dec 2026",
+          "sentiment_hint": "bearish"
+        },
+        {
+          "title": "Matic is making a robot with arms",
+          "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a [&#8230;]",
+          "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+          "source": "Theverge",
+          "published": "11 Dec 2026",
           "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "AAPL",
-            "company": "Apple Inc.",
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "HomeView smart display integration with third-party AI assistants (ChatGPT, Gemini, Claude) expands ecosystem value",
+            "rationale": "SynthID Detector expansion to C2PA metadata strengthens Google's AI content verification leadership and trust positioning.",
             "key_themes": [
-              "AI ecosystem expansion",
-              "smart home strategy",
-              "third-party partnerships"
+              "AI-generated content detection",
+              "platform trust infrastructure",
+              "competitive moat"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 5
+            "supporting_article": 4
           },
           {
             "ticker": "MSFT",
             "company": "Microsoft Corporation",
             "sentiment": "bullish",
-            "conviction": 75,
-            "rationale": "ChatGPT's growing prominence as organic traffic source and default AI recommendation engine strengthens OpenAI/MSFT moat",
+            "conviction": 65,
+            "rationale": "ChatGPT's growing influence on organic traffic and search behavior validates enterprise AI adoption and competitive positioning against traditional SEO.",
             "key_themes": [
-              "AI search dominance",
-              "ChatGPT adoption",
-              "organic discovery"
+              "AI search integration",
+              "organic traffic generation",
+              "enterprise adoption"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 2
-          },
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "ChatGPT and Gemini increasingly serve as direct answer sources, potentially displacing Google Search traffic and monetization",
-            "key_themes": [
-              "search disruption",
-              "AI competition",
-              "traffic diversion"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": "Partial support: Article [2] shows ChatGPT recommending content directly, supporting search displacement concern, but no explicit data on traffic diversion from Google Search or monetization impact",
-            "supporting_article": 2
           }
         ],
-        "summary": "AI assistants are fundamentally reshaping content discovery and traffic patterns, with ChatGPT emerging as a powerful recommendation engine that bypasses traditional search. Microsoft's OpenAI integration positions it advantageously, while Google faces structural threats to Search monetization as users receive direct AI answers. The broader tech sector shows strong AI momentum, though content creation tools and open-source innovation (REA) suggest competitive fragmentation.",
+        "summary": "Articles highlight accelerating AI adoption across content creation, search behavior, and content verification. Google's SynthID expansion and ChatGPT's organic traffic influence demonstrate that AI tools are reshaping digital ecosystems. The broader trend favors platform leaders with established AI infrastructure and content moderation capabilities.",
         "risks": [
-          "AI-generated content quality concerns could reduce advertiser ROI",
-          "regulatory scrutiny on AI training data and model transparency",
-          "OpenAI's multi-platform partnerships may dilute Microsoft's competitive advantage"
+          "Regulatory scrutiny on AI-generated content and synthetic media detection standards",
+          "Open-source alternatives (REA) may commoditize competitive advantages in AI tooling",
+          "User backlash against AI-modified content and verification fatigue"
         ],
         "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "GOOGL bearish signal extrapolates beyond source material - Article [2] shows one anecdotal example of ChatGPT providing direct recommendations, but does not provide evidence of systematic Google Search traffic displacement or monetization impact",
-            "MSFT conviction level (75) may be overstated - while Article [2] supports ChatGPT's role as recommendation engine, it shows only one user case study, not broad market adoption data"
-          ],
+          "overall_reliability": "high",
+          "flags": [],
           "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "AAPL": 341.42999267578125,
-        "MSFT": 441.6000061035156,
-        "GOOGL": 271.9800109863281
+        "GOOGL": 268.8500061035156,
+        "MSFT": 439.9100036621094
       },
       "spot_check": {
-        "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
-        "summary": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? \n\n You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever clipboard trick, or a mechanic in an old game. Until recently, finding out meant months of learning disassemblers and reading assembly code. A new open-source project called REA changes that. It has earned more than 430,000 stars on GitHub, and in this guide ",
-        "url": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
-        "source": "Feedburner",
-        "published": "05 Nov 2026",
+        "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "source": "Theverge",
+        "published": "11 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "MSFT",
-          "company": "Microsoft Corporation",
+          "ticker": "GOOGL",
+          "company": "Alphabet Inc.",
           "sentiment": "bullish",
-          "conviction": 75,
-          "rationale": "ChatGPT's growing prominence as organic traffic source and default AI recommendation engine strengthens OpenAI/MSFT moat",
+          "conviction": 72,
+          "rationale": "SynthID Detector expansion to C2PA metadata strengthens Google's AI content verification leadership and trust positioning.",
           "key_themes": [
-            "AI search dominance",
-            "ChatGPT adoption",
-            "organic discovery"
+            "AI-generated content detection",
+            "platform trust infrastructure",
+            "competitive moat"
           ],
           "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 2
+          "supporting_article": 4
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "ChatGPT's growing prominence as organic traffic source and default AI recommendation engine strengthens OpenAI/MSFT moat",
+        "haiku_rationale": "SynthID Detector expansion to C2PA metadata strengthens Google's AI content verification leadership and trust positioning.",
         "haiku_themes": [
-          "AI search dominance",
-          "ChatGPT adoption",
-          "organic discovery"
+          "AI-generated content detection",
+          "platform trust infrastructure",
+          "competitive moat"
         ]
       },
       "config": {
@@ -173,28 +153,28 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
-          "summary": "Brent fell from $136 a barrel on Oct. 8 to about $93 by the time the International Energy Agency published its November oil market report, and the forecasts for 2027 have kept leaning on it since. The agency expects world supply to grow by 6.6 million barrels per day next year, well ahead of demand, and it already sees a surplus in the fourth quarter of this year, the first since the Iran war began. Rystad Energy\u2019s Lin Ye warned of a \u201cbig, big surplus,\u201d, and the U.S. Energy Information Administr",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Five-Oil-Stocks-to-Watch-as-the-2027-Glut-Forecasts-Pile-Up.html",
+          "title": "The Harsh Economics Behind Venezuela\u2019s Oil Comeback",
+          "summary": "Judging by the number of oil deals signed in Caracas lately and the headlines announcing active appetite for Venezuelan heavy crude on the US Gulf Coast, a much-talked-about return to 2 million b/d production might sound within reach for the Latin American producer. The picture at Venezuela\u2019s ports and oil fields is different. While crude production has regained some ground, reaching approximately 1.23 million b/d in November, exports of crude and refined products fell by 22% from their May peak",
+          "url": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
           "source": "Oilprice",
-          "published": "10 Dec 2026",
-          "sentiment_hint": "neutral"
+          "published": "11 Dec 2026",
+          "sentiment_hint": "bullish"
         },
         {
-          "title": "Can Macron's Nuclear Push Keep France Ahead of China?",
-          "summary": "This week, the world\u2019s second-largest nuclear power producer announced a large expansion of its sector. French president Emmanuel Macron revealed a plan to build up to 20 new reactors in the coming years, many of which will be next-gen models that he claims will constitute a \u201creal revolution\u201d in the nation\u2019s energy system. Even this major expansion, however, can\u2019t prevent Europe\u2019s biggest nuclear producer from being overtaken \u2013 in terms of capacity as well as technology \u2013 by China\u2019s unstoppable\u2026",
-          "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Can-Macrons-Nuclear-Push-Keep-France-Ahead-of-China.html",
+          "title": "Will America's New Permitting Law Actually Lower Your Power Bill?",
+          "summary": "The United States has just enacted a major permitting reform law designed to cut the red tape and speed up energy project development around the country. The bipartisan bill aims to address problematically long and complex bureaucratic processings, lowering costs and easing the way for much-needed development. As the artificial intelligence boom has caused energy demand projections to skyrocket after decades of plateaued growth rates, getting more energy onto the grid fast is a critical energy s",
+          "url": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
           "source": "Oilprice",
-          "published": "10 Dec 2026",
-          "sentiment_hint": "neutral"
+          "published": "11 Dec 2026",
+          "sentiment_hint": "bullish"
         },
         {
-          "title": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
-          "summary": "U.S. LNG export capacity expansion could hit a wall in the medium term due to higher development costs and location limitations, the proponent of one of America\u2019s newest LNG facilities warns. The current wave of U.S. LNG capacity expansion is significantly boosting global supply and offsetting part of the flows still blocked at the Strait of Hormuz. However, the next expansion wave could hit constraints, including high capital expenditures and limited places where new projects can be built, Vive",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html",
+          "title": "U.S. Oil Drilling Inches Up Just as Prices Crash",
+          "summary": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country's competition watchdog found that margins have increased and some stations are charging motorists considerably more simply because they can. Chancellor John Healey told retailers on Friday to \"drop their prices,\" warning that he would be watching them \"like a hawk\" after the Competition and Markets Authority released its latest findings on the UK fuel market. According to the CMA's December 11 report, superm",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
           "source": "Oilprice",
-          "published": "10 Dec 2026",
-          "sentiment_hint": "neutral"
+          "published": "11 Dec 2026",
+          "sentiment_hint": "bearish"
         },
         {
           "title": "LCI to build Broadwing Energy plant in Illinois",
@@ -225,172 +205,136 @@
         "signals": [
           {
             "ticker": "XOM",
-            "company": "ExxonMobil Corporation",
-            "sentiment": "bearish",
+            "company": "Exxon Mobil Corporation",
+            "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "2027 oil glut forecasts with 6.6M bbl/day oversupply pressure crude prices and downstream margins.",
+            "rationale": "US permitting reform law accelerates energy project development, reducing regulatory delays and capex costs for major operators.",
             "key_themes": [
-              "oil oversupply",
-              "price pressure",
-              "demand-supply imbalance"
+              "permitting reform",
+              "capex efficiency",
+              "AI-driven demand growth"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 1
+            "supporting_article": 2
           },
           {
             "ticker": "CVX",
             "company": "Chevron Corporation",
-            "sentiment": "bearish",
+            "sentiment": "bullish",
             "conviction": 70,
-            "rationale": "Anticipated 2027 crude surplus and weak Brent pricing ($93/bbl) will compress integrated oil margins.",
+            "rationale": "Bipartisan permitting law streamlines project approvals and development timelines, supporting Chevron's domestic expansion plans.",
             "key_themes": [
-              "oil oversupply",
-              "price compression",
-              "upstream headwinds"
+              "regulatory efficiency",
+              "project acceleration",
+              "energy demand"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 1
+            "supporting_article": 2
+          },
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Permitting reform reduces bureaucratic costs for new drilling and development projects, improving project economics and ROI.",
+            "key_themes": [
+              "permitting acceleration",
+              "project economics",
+              "regulatory tailwinds"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
           },
           {
             "ticker": "BP",
             "company": "BP plc",
             "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Oil market surplus forecast for 2027 and current weak crude prices constrain profitability outlook.",
+            "conviction": 65,
+            "rationale": "UK fuel margin scrutiny and regulatory pressure from CMA threatens downstream profitability and retail margins in key market.",
             "key_themes": [
-              "oil glut",
-              "pricing pressure",
-              "earnings risk"
+              "regulatory pressure",
+              "margin compression",
+              "competitive intensity"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 1
+            "supporting_article": 3
           },
           {
             "ticker": "SHEL",
             "company": "Shell plc",
             "sentiment": "bearish",
-            "conviction": 69,
-            "rationale": "2027 oversupply of 6.6M bbl/day and Brent decline from $136 to $93 threaten integrated returns.",
+            "conviction": 68,
+            "rationale": "UK competition watchdog investigation into fuel margins creates pricing pressure and regulatory risk for European downstream operations.",
             "key_themes": [
-              "supply glut",
-              "price weakness",
-              "margin compression"
+              "regulatory scrutiny",
+              "margin pressure",
+              "UK market risk"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "TTE",
-            "company": "TotalEnergies SE",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Oil market headwinds offset by LNG expansion opportunity and nuclear energy transition positioning.",
-            "key_themes": [
-              "oil oversupply",
-              "LNG exposure",
-              "energy transition"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Rationale cites 'LNG expansion opportunity' but source articles [1-6] do not mention TotalEnergies LNG expansion. Article [3] discusses U.S. LNG constraints, not TotalEnergies opportunities. Nuclear transition reference to Article [2] is about France/China, not TotalEnergies positioning.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "COP",
-            "company": "ConocoPhillips",
-            "sentiment": "bearish",
-            "conviction": 71,
-            "rationale": "Forecasted 2027 crude surplus and ongoing Hormuz constraints create mixed directional pressures.",
-            "key_themes": [
-              "oil oversupply",
-              "geopolitical offset",
-              "price risk"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "SLB",
-            "company": "Schlumberger Limited",
-            "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "Oil market glut and lower crude prices reduce upstream capex spending by majors affecting services demand.",
-            "key_themes": [
-              "capex pressure",
-              "oilfield services slowdown",
-              "demand risk"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": "Rationale is logically sound (oil glut \u2192 lower prices \u2192 reduced capex \u2192 less service demand) but this causal chain is inferred reasoning, not explicitly stated in Article [1]. The article discusses oversupply forecasts but does not directly address oilfield services demand or capex impacts.",
-            "supporting_article": 1
+            "supporting_article": 3
           }
         ],
-        "summary": "Oil and gas majors face significant headwinds from anticipated 2027 oversupply forecasts (6.6M bbl/day surplus) and weakening crude prices (Brent down from $136 to $93/bbl), creating earnings pressure across integrated oil companies and oilfield services. Structural shifts toward nuclear expansion and energy infrastructure investments present limited offsetting benefits. Sector outlook remains bearish on fundamentals through 2027.",
+        "summary": "US permitting reform provides medium-term tailwinds for major oil producers (XOM, CVX, COP) through accelerated project development and reduced capex friction amid surging AI-driven energy demand. Conversely, UK regulatory scrutiny on fuel margins pressures European downstream operators (BP, SHEL) in the near term. Venezuelan production recovery and global price weakness offer limited upside offsetting these dynamics.",
         "risks": [
-          "Geopolitical events (Iran escalation, Strait of Hormuz) could tighten supply",
-          "OPEC+ production cuts not reflected in IEA/Rystad forecasts",
-          "Energy demand recovery stronger than consensus expectations",
-          "LNG constraints and higher capex may limit supply additions"
+          "crude price volatility and demand destruction from macro slowdown",
+          "UK regulatory action could extend beyond margins to windfall taxes",
+          "permitting reform implementation delays or political reversal",
+          "Venezuelan crude supply competition",
+          "energy transition uncertainty limiting long-term growth optionality"
         ],
-        "sector_sentiment": "bearish",
+        "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "TTE signal claims LNG expansion opportunity without source support; Article [3] discusses U.S. LNG constraints, not TTE-specific opportunities",
-            "SLB signal applies logical inference about capex/services impact that is not directly addressed in source articles"
-          ],
-          "ungrounded_count": 1
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "XOM": 161.00999450683594,
-        "CVX": 210.0800018310547,
-        "BP": 44.22999954223633,
-        "SHEL": 97.87000274658203,
-        "TTE": 85.81999969482422,
-        "COP": 135.1999969482422,
-        "SLB": 46.58000183105469
+        "XOM": 152.5399932861328,
+        "CVX": 198.47000122070312,
+        "COP": 128.3699951171875,
+        "BP": 41.779998779296875,
+        "SHEL": 92.55000305175781
       },
       "spot_check": {
-        "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
-        "summary": "Brent fell from $136 a barrel on Oct. 8 to about $93 by the time the International Energy Agency published its November oil market report, and the forecasts for 2027 have kept leaning on it since. The agency expects world supply to grow by 6.6 million barrels per day next year, well ahead of demand, and it already sees a surplus in the fourth quarter of this year, the first since the Iran war began. Rystad Energy\u2019s Lin Ye warned of a \u201cbig, big surplus,\u201d, and the U.S. Energy Information Administr",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Five-Oil-Stocks-to-Watch-as-the-2027-Glut-Forecasts-Pile-Up.html",
+        "title": "The Harsh Economics Behind Venezuela\u2019s Oil Comeback",
+        "summary": "Judging by the number of oil deals signed in Caracas lately and the headlines announcing active appetite for Venezuelan heavy crude on the US Gulf Coast, a much-talked-about return to 2 million b/d production might sound within reach for the Latin American producer. The picture at Venezuela\u2019s ports and oil fields is different. While crude production has regained some ground, reaching approximately 1.23 million b/d in November, exports of crude and refined products fell by 22% from their May peak",
+        "url": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
         "source": "Oilprice",
-        "published": "10 Dec 2026",
-        "sentiment_hint": "neutral",
+        "published": "11 Dec 2026",
+        "sentiment_hint": "bullish",
         "related_signal": {
           "ticker": "XOM",
-          "company": "ExxonMobil Corporation",
-          "sentiment": "bearish",
+          "company": "Exxon Mobil Corporation",
+          "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "2027 oil glut forecasts with 6.6M bbl/day oversupply pressure crude prices and downstream margins.",
+          "rationale": "US permitting reform law accelerates energy project development, reducing regulatory delays and capex costs for major operators.",
           "key_themes": [
-            "oil oversupply",
-            "price pressure",
-            "demand-supply imbalance"
+            "permitting reform",
+            "capex efficiency",
+            "AI-driven demand growth"
           ],
           "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 1
+          "supporting_article": 2
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "2027 oil glut forecasts with 6.6M bbl/day oversupply pressure crude prices and downstream margins.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "US permitting reform law accelerates energy project development, reducing regulatory delays and capex costs for major operators.",
         "haiku_themes": [
-          "oil oversupply",
-          "price pressure",
-          "demand-supply imbalance"
+          "permitting reform",
+          "capex efficiency",
+          "AI-driven demand growth"
         ]
       },
       "config": {
@@ -441,15 +385,15 @@
             "company": "Johnson & Johnson",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Parkinson's early-stage treatment trials represent significant pipeline opportunity with large addressable market",
+            "rationale": "Parkinson's early-stage treatment development represents significant pipeline opportunity with potential for first-mover advantage",
             "key_themes": [
-              "neurology innovation",
-              "early disease intervention",
-              "pipeline expansion"
+              "neurology pipeline",
+              "early intervention therapeutics",
+              "unmet medical need"
             ],
             "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
+            "verified": false,
+            "verification_issue": "Article [1] discusses early-stage Parkinson's detection and testing treatment at early stages, but does not mention Johnson & Johnson specifically or confirm any pipeline development by JNJ in this area",
             "supporting_article": 1
           },
           {
@@ -457,86 +401,91 @@
             "company": "Merck & Co.",
             "sentiment": "bullish",
             "conviction": 68,
-            "rationale": "Vaccine portfolio benefits from AAP measles recommendation driving increased pediatric vaccination demand",
+            "rationale": "Measles vaccine recommendation expansion drives near-term demand surge during holiday season travel and gatherings",
             "key_themes": [
-              "vaccine demand",
+              "vaccine demand acceleration",
               "pediatric immunization",
               "public health tailwinds"
             ],
             "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
+            "verified": false,
+            "verification_issue": "Article [3] mentions AAP measles vaccine recommendation expansion, but does not specify which companies manufacture measles vaccines or confirm Merck's portfolio involvement",
             "supporting_article": 3
           },
           {
             "ticker": "PFE",
             "company": "Pfizer Inc.",
             "sentiment": "bullish",
-            "conviction": 70,
-            "rationale": "Strong vaccine franchise positioned to benefit from heightened measles vaccination recommendations and holiday travel",
+            "conviction": 65,
+            "rationale": "Measles vaccine portfolio benefits from AAP early vaccination recommendation for infants, expanding eligible patient population",
             "key_themes": [
-              "vaccine demand acceleration",
+              "vaccine market expansion",
               "pediatric immunization",
-              "seasonal uptick"
+              "preventive care demand"
             ],
             "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
+            "verified": false,
+            "verification_issue": "Article [3] discusses measles vaccine recommendation for early infant vaccination, but does not identify Pfizer as a measles vaccine manufacturer or confirm PFE's involvement in this market",
             "supporting_article": 3
           },
           {
             "ticker": "ABBV",
             "company": "AbbVie Inc.",
             "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Growing cannabis-related psychiatric and neurological complications create treatment opportunities for psychiatric medications",
+            "conviction": 61,
+            "rationale": "Cannabis-induced hyperemesis and psychiatric complications create demand for treatment options in growing patient population",
             "key_themes": [
-              "psychiatric treatment demand",
-              "emerging drug indications",
-              "unmet need"
+              "unmet psychiatric needs",
+              "nausea/vomiting treatment",
+              "adolescent mental health"
             ],
             "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
+            "verified": false,
+            "verification_issue": "Article [2] describes cannabis side effects including vomiting and psychosis in teens, but does not identify AbbVie or suggest demand for their specific treatment options",
             "supporting_article": 2
           },
           {
             "ticker": "LLY",
-            "company": "Eli Lilly",
+            "company": "Eli Lilly & Co.",
             "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Surge in cannabis-induced psychosis and psychiatric complications expands market for psychiatric and neurological therapies",
+            "conviction": 59,
+            "rationale": "Cannabis-related psychosis and psychiatric complications increase addressable market for antipsychotic and psychiatric medications",
             "key_themes": [
-              "psychiatric indications",
-              "emerging patient population",
-              "treatment gap"
+              "psychiatric disorder treatment",
+              "expanding indication potential",
+              "adolescent mental health"
             ],
             "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
+            "verified": false,
+            "verification_issue": "Article [2] mentions cannabis-related psychosis complications, but does not identify Eli Lilly or confirm that their antipsychotic medications represent a beneficial market opportunity from this trend",
             "supporting_article": 2
           }
         ],
-        "summary": "Healthcare sector shows bullish signals across multiple vectors: vaccine manufacturers gain near-term tailwinds from measles resurgence and pediatric recommendations, while neurological and psychiatric specialists benefit from emerging treatment opportunities in Parkinson's early-stage intervention and cannabis-related complications. The convergence of infectious disease resurgence, early-stage neurodegenerative disease treatment innovation, and mental health crisis expansion creates multi-year growth drivers across the pharma space.",
+        "summary": "Healthcare sector shows bullish signals driven by vaccine demand acceleration (measles outbreak response) and emerging treatment opportunities in neurodegenerative and psychiatric conditions. Early intervention in Parkinson's and cannabis-related psychiatric disorders represent substantial unmet medical needs. Vaccine manufacturers face near-term revenue tailwinds, while psychiatry and neurology plays offer longer-term pipeline value.",
         "risks": [
-          "vaccine hesitancy could limit measles recommendation uptake",
-          "Parkinson's early-stage treatment efficacy remains unproven",
-          "regulatory pathway uncertainty for cannabis-related psychiatric indications",
-          "payer reimbursement constraints on novel early-intervention therapies"
+          "vaccine hesitancy momentum may persist despite AAP recommendations",
+          "Parkinson's early-stage therapy development carries high clinical trial failure risk",
+          "reimbursement for cannabis-related mental health treatment remains uncertain",
+          "regulatory pathway for novel psychiatric indications unpredictable"
         ],
         "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "high",
-          "flags": [],
-          "ungrounded_count": 0
+          "overall_reliability": "low",
+          "flags": [
+            "No source articles identify specific pharmaceutical manufacturers or their involvement in products/treatments discussed",
+            "Analyst has inferred company involvement without textual support from source material",
+            "All five signals make implicit company-specific claims not present in the provided articles",
+            "Rationales appear to assume general knowledge about vaccine/drug manufacturers rather than deriving conclusions from the sources provided"
+          ],
+          "ungrounded_count": 5
         }
       },
       "prices_snapshot": {
-        "JNJ": 257.19000244140625,
-        "MRK": 139.47999572753906,
-        "PFE": 28.049999237060547,
-        "ABBV": 293.0400085449219,
-        "LLY": 1369.97998046875
+        "JNJ": 258.4800109863281,
+        "MRK": 139.1699981689453,
+        "PFE": 27.81999969482422,
+        "ABBV": 290.7799987792969,
+        "LLY": 1374.8599853515625
       },
       "spot_check": {
         "title": "Can Parkinson\u2019s Be Stopped When It First Starts?",
@@ -550,23 +499,23 @@
           "company": "Johnson & Johnson",
           "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Parkinson's early-stage treatment trials represent significant pipeline opportunity with large addressable market",
+          "rationale": "Parkinson's early-stage treatment development represents significant pipeline opportunity with potential for first-mover advantage",
           "key_themes": [
-            "neurology innovation",
-            "early disease intervention",
-            "pipeline expansion"
+            "neurology pipeline",
+            "early intervention therapeutics",
+            "unmet medical need"
           ],
           "time_horizon": "long-term",
-          "verified": true,
-          "verification_issue": null,
+          "verified": false,
+          "verification_issue": "Article [1] discusses early-stage Parkinson's detection and testing treatment at early stages, but does not mention Johnson & Johnson specifically or confirm any pipeline development by JNJ in this area",
           "supporting_article": 1
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Parkinson's early-stage treatment trials represent significant pipeline opportunity with large addressable market",
+        "haiku_rationale": "Parkinson's early-stage treatment development represents significant pipeline opportunity with potential for first-mover advantage",
         "haiku_themes": [
-          "neurology innovation",
-          "early disease intervention",
-          "pipeline expansion"
+          "neurology pipeline",
+          "early intervention therapeutics",
+          "unmet medical need"
         ]
       },
       "config": {
@@ -586,28 +535,28 @@
     "Finance": {
       "articles": [
         {
-          "title": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
-          "summary": "The company\u2019s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
-          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+          "title": "Inside the Tumult at New York Public Radio",
+          "summary": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+          "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
           "source": "Rss",
-          "published": "10 Dec 2026",
-          "sentiment_hint": "bullish"
+          "published": "11 Dec 2026",
+          "sentiment_hint": "bearish"
         },
         {
-          "title": "James Cameron Looks Beyond \u2018Avatar\u2019 in Deal With Skydance",
-          "summary": "The filmmaker will direct two big-budget movies for David Ellison\u2019s entertainment empire, raising questions about the future of Disney\u2019s \u201cAvatar\u201d franchise.",
-          "url": "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html",
+          "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+          "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+          "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
           "source": "Rss",
-          "published": "10 Dec 2026",
+          "published": "11 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
-          "summary": "Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.",
-          "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
+          "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+          "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+          "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
           "source": "Rss",
-          "published": "10 Dec 2026",
-          "sentiment_hint": "bearish"
+          "published": "11 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
           "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -641,102 +590,112 @@
             "company": "JPMorgan Chase",
             "sentiment": "neutral",
             "conviction": 45,
-            "rationale": "Broad market volatility from AI sector rout may increase advisory and trading opportunities, but macro uncertainty persists.",
+            "rationale": "Cyberattack on state systems may increase demand for financial cybersecurity services and risk management.",
             "key_themes": [
-              "market volatility",
-              "trading activity",
-              "macro uncertainty"
+              "cybersecurity demand",
+              "financial services"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
             "verified": false,
-            "verification_issue": "Rationale claims broad market volatility from AI sector rout, which is supported by articles [4] and [6]. However, the specific claim about 'advisory and trading opportunities' for JPMorgan Chase is not mentioned in any source article. The connection between market volatility and increased advisory/trading revenue is assumed but not stated.",
-            "supporting_article": null
+            "verification_issue": "Article [2] mentions a cyberattack on unemployment systems affecting 25 states, but provides no evidence this would increase demand for JPMorgan Chase's cybersecurity services or that JPM would benefit financially from this incident.",
+            "supporting_article": 2
           },
           {
-            "ticker": "GS",
-            "company": "Goldman Sachs",
+            "ticker": "BAC",
+            "company": "Bank of America",
             "sentiment": "neutral",
             "conviction": 42,
-            "rationale": "Tech sector turmoil could boost M&A advisory work, but weak equity market sentiment limits immediate upside.",
+            "rationale": "Broad market volatility from AI rout and cyberattacks creates uncertainty; traditional banking remains stable refuge.",
             "key_themes": [
-              "M&A activity",
-              "tech sector disruption",
-              "equity market weakness"
-            ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "While articles [4] and [6] confirm tech sector turmoil and equity market weakness, the specific claim that this 'could boost M&A advisory work' for Goldman Sachs is not supported by any source article. No M&A activity in the tech sector is mentioned except the unrelated Skydance-Disney entertainment deal in [2].",
-            "supporting_article": null
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "neutral",
-            "conviction": 43,
-            "rationale": "Skydance-Disney entertainment deal and broader restructuring activity may support advisory revenue despite market turbulence.",
-            "key_themes": [
-              "M&A activity",
-              "entertainment sector",
-              "market volatility"
+              "market volatility",
+              "risk management"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 2
+            "supporting_article": 4
+          },
+          {
+            "ticker": "V",
+            "company": "Visa Inc.",
+            "sentiment": "bearish",
+            "conviction": 55,
+            "rationale": "Broad equity market selloff and economic uncertainty from cyberattacks may dampen transaction volumes and consumer spending.",
+            "key_themes": [
+              "market volatility",
+              "economic uncertainty"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "While article [4] documents stock market declines, the articles provide no evidence linking the AI rout or cyberattacks to consumer spending patterns or transaction volume impacts that would affect Visa specifically.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard Inc.",
+            "sentiment": "bearish",
+            "conviction": 55,
+            "rationale": "Broad equity market selloff and economic uncertainty from cyberattacks may dampen transaction volumes and consumer spending.",
+            "key_themes": [
+              "market volatility",
+              "economic uncertainty"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "While article [4] documents stock market declines, the articles provide no evidence linking the AI rout or cyberattacks to consumer spending patterns or transaction volume impacts that would affect Mastercard specifically.",
+            "supporting_article": null
           }
         ],
-        "summary": "The articles reveal significant market disruption from China's DeepSeek AI announcement triggering a broad tech sector selloff, with limited direct implications for the core finance sector stocks analyzed. Financial services firms may benefit from increased M&A advisory activity (Skydance-Disney deal, utility sector restructuring) and trading volatility, but macro headwinds from equity market weakness and AI infrastructure concerns create near-term headwinds. Payment processors (V, MA) and Berkshire (BRK-B) show no material exposure in these articles.",
+        "summary": "Financial services stocks face mixed pressures as broad market AI rout and escalating cyberattacks create near-term headwinds. While payment processors face reduced transaction demand amid equity volatility, banks may benefit from increased cybersecurity and risk management service demand. The sector remains defensive with cautious positioning warranted until market stabilizes.",
         "risks": [
-          "Continued AI sector volatility and broader tech contagion",
-          "Potential recession concerns limiting M&A activity",
-          "Regulatory scrutiny and policy uncertainty",
-          "Commodity weakness affecting portfolio holdings"
+          "Continuation of tech selloff reducing overall market liquidity",
+          "Expanding cyberattack impact on financial system stability",
+          "Consumer spending weakness from market volatility reducing payment volumes"
         ],
         "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "low",
           "flags": [
-            "JPM rationale assumes advisory and trading opportunities from market volatility without source support",
-            "GS rationale assumes M&A advisory work will increase due to tech turmoil, but only the unrelated Skydance-Disney deal is mentioned in sources",
-            "All three signals make assumptions about financial services revenue drivers that are not explicitly covered in the source articles"
+            "JPM rationale assumes financial cybersecurity demand from state unemployment cyberattacks without source evidence",
+            "V and MA bearish calls are speculative; no source articles connect market volatility to consumer spending or transaction volume changes",
+            "Analyst conflates broad market volatility with specific impacts on payment processors without empirical support"
           ],
-          "ungrounded_count": 2
+          "ungrounded_count": 3
         }
       },
       "prices_snapshot": {
-        "JPM": 303.17999267578125,
-        "GS": 790.6400146484375,
-        "MS": 162.3699951171875
+        "JPM": 302.8999938964844,
+        "BAC": 45.33000183105469,
+        "V": 429.3999938964844,
+        "MA": 661.3300170898438
       },
       "spot_check": {
-        "title": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
-        "summary": "The company\u2019s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
-        "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+        "title": "Inside the Tumult at New York Public Radio",
+        "summary": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+        "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
         "source": "Rss",
-        "published": "10 Dec 2026",
-        "sentiment_hint": "bullish",
+        "published": "11 Dec 2026",
+        "sentiment_hint": "bearish",
         "related_signal": {
-          "ticker": "JPM",
-          "company": "JPMorgan Chase",
-          "sentiment": "neutral",
-          "conviction": 45,
-          "rationale": "Broad market volatility from AI sector rout may increase advisory and trading opportunities, but macro uncertainty persists.",
+          "ticker": "V",
+          "company": "Visa Inc.",
+          "sentiment": "bearish",
+          "conviction": 55,
+          "rationale": "Broad equity market selloff and economic uncertainty from cyberattacks may dampen transaction volumes and consumer spending.",
           "key_themes": [
             "market volatility",
-            "trading activity",
-            "macro uncertainty"
+            "economic uncertainty"
           ],
           "time_horizon": "short-term",
           "verified": false,
-          "verification_issue": "Rationale claims broad market volatility from AI sector rout, which is supported by articles [4] and [6]. However, the specific claim about 'advisory and trading opportunities' for JPMorgan Chase is not mentioned in any source article. The connection between market volatility and increased advisory/trading revenue is assumed but not stated.",
+          "verification_issue": "While article [4] documents stock market declines, the articles provide no evidence linking the AI rout or cyberattacks to consumer spending patterns or transaction volume impacts that would affect Visa specifically.",
           "supporting_article": null
         },
-        "haiku_sentiment": "neutral",
-        "haiku_rationale": "Broad market volatility from AI sector rout may increase advisory and trading opportunities, but macro uncertainty persists.",
+        "haiku_sentiment": "bearish",
+        "haiku_rationale": "Broad equity market selloff and economic uncertainty from cyberattacks may dampen transaction volumes and consumer spending.",
         "haiku_themes": [
           "market volatility",
-          "trading activity",
-          "macro uncertainty"
+          "economic uncertainty"
         ]
       },
       "config": {
