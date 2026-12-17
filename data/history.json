@@ -1,368 +1,5 @@
 [
   {
-    "run_date": "2026-08-07",
-    "industries": {
-      "Technology": {
-        "signals": [
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Pixel 11 launch event signals continued hardware innovation and AI integration in consumer devices.",
-            "key_themes": [
-              "AI hardware",
-              "consumer device strategy",
-              "market expansion"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "AAPL",
-            "company": "Apple Inc.",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Mixed signals: AirPods Pro discounting suggests demand softness, but Jony Ive's OpenAI partnership indicates future AI hardware opportunities.",
-            "key_themes": [
-              "hardware pricing pressure",
-              "AI partnerships",
-              "innovation pipeline"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              5,
-              6
-            ]
-          },
-          {
-            "ticker": "MSFT",
-            "company": "Microsoft Corporation",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "ChatGPT's dominance in organic AI recommendations validates OpenAI's market position and Microsoft's strategic AI investments.",
-            "key_themes": [
-              "AI market leadership",
-              "content distribution",
-              "OpenAI partnership value"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          }
-        ],
-        "prices_snapshot": {
-          "GOOGL": 357.75,
-          "AAPL": 312.4100036621094,
-          "MSFT": 499.8599853515625
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Petroleum & Energy": {
-        "signals": [
-          {
-            "ticker": "XOM",
-            "company": "Exxon Mobil Corporation",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Geopolitical supply disruptions from Houthi attacks and potential Iran sanctions support higher oil prices and upstream margins.",
-            "key_themes": [
-              "Middle East geopolitical risk",
-              "supply constraints",
-              "refinery margins"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron Corporation",
-            "sentiment": "bullish",
-            "conviction": 70,
-            "rationale": "Houthi attacks on Saudi supply and potential Strait of Hormuz disruptions create upside risk to oil prices benefiting majors.",
-            "key_themes": [
-              "geopolitical supply risk",
-              "crude price upside",
-              "energy security"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "BP",
-            "company": "BP plc",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Offsetting bullish signals from Middle East tensions against bearish signals from renewed U.S.-Iran diplomacy and partial Hormuz corridor agreement.",
-            "key_themes": [
-              "diplomatic resolution risk",
-              "geopolitical volatility",
-              "supply uncertainty"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              3
-            ]
-          },
-          {
-            "ticker": "SHEL",
-            "company": "Shell plc",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Supply-side tightness from Russian refinery attacks and Middle East tensions support refined product and crude prices for integrated majors.",
-            "key_themes": [
-              "refinery constraints",
-              "Middle East tensions",
-              "product margins"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              2
-            ]
-          },
-          {
-            "ticker": "TTE",
-            "company": "TotalEnergies SE",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "European major benefits from Russian refinery disruptions reducing competing supply and elevated geopolitical premium on crude.",
-            "key_themes": [
-              "supply disruption",
-              "refined products scarcity",
-              "energy security premium"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              2
-            ]
-          },
-          {
-            "ticker": "COP",
-            "company": "ConocoPhillips",
-            "sentiment": "bullish",
-            "conviction": 71,
-            "rationale": "Houthi attacks threatening Saudi production and potential Strait of Hormuz disruptions support higher realized crude prices for upstream.",
-            "key_themes": [
-              "geopolitical supply risk",
-              "crude upside",
-              "upstream margins"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          }
-        ],
-        "prices_snapshot": {
-          "XOM": 154.83999633789062,
-          "CVX": 189.22999572753906,
-          "BP": 42.22999954223633,
-          "SHEL": 89.5999984741211,
-          "TTE": 86.2699966430664,
-          "COP": 116.76000213623047
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Healthcare": {
-        "signals": [
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly and Company",
-            "sentiment": "bearish",
-            "conviction": 72,
-            "rationale": "Heart drug failure challenges inflammation-as-disease-cause theory, potentially impacting pipeline assets targeting inflammatory pathways.",
-            "key_themes": [
-              "pipeline risk",
-              "therapeutic hypothesis questioned",
-              "cardiovascular"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "MRK",
-            "company": "Merck & Co.",
-            "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Inflammation-targeting drug failure may invalidate similar mechanisms in Merck's cardiovascular and inflammatory disease programs.",
-            "key_themes": [
-              "pipeline risk",
-              "therapeutic hypothesis questioned",
-              "R&D uncertainty"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "JNJ",
-            "company": "Johnson & Johnson",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Diversified portfolio with limited direct exposure to challenged inflammation hypothesis; cardiovascular segment represents smaller portion of revenue.",
-            "key_themes": [
-              "diversification benefit",
-              "limited direct exposure"
-            ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "Rationale assumes J&J has limited exposure to inflammation-targeting cardiovascular programs, but source article [3] does not identify which companies are affected by the drug failure or specify J&J's pipeline exposure to this therapeutic hypothesis",
-            "supporting_article": null
-          }
-        ],
-        "prices_snapshot": {
-          "LLY": 1191.93994140625,
-          "MRK": 128.3699951171875,
-          "JNJ": 256.9800109863281
-        },
-        "sector_sentiment": "bearish",
-        "reliability": "medium"
-      },
-      "Finance": {
-        "signals": [
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Mixed signals: China export strength supports global trade volumes, but AI sector volatility increases market uncertainty.",
-            "key_themes": [
-              "trade dynamics",
-              "market volatility",
-              "AI sector disruption"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              4
-            ]
-          },
-          {
-            "ticker": "BAC",
-            "company": "Bank of America",
-            "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "Broad market decline from AI rout may pressure trading volumes, though financial intermediation demands remain stable.",
-            "key_themes": [
-              "market volatility",
-              "trading activity",
-              "risk sentiment"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "GS",
-            "company": "Goldman Sachs",
-            "sentiment": "bearish",
-            "conviction": 55,
-            "rationale": "Tech-heavy client base facing significant AI infrastructure selloff; M&A advisory activity may decline amid market uncertainty.",
-            "key_themes": [
-              "tech sector weakness",
-              "M&A slowdown",
-              "client portfolio pressure"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "bearish",
-            "conviction": 58,
-            "rationale": "Wealth management and tech investment banking exposure vulnerable to broad AI sector rout and equity market volatility.",
-            "key_themes": [
-              "tech sector decline",
-              "wealth management pressure",
-              "market volatility"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "V",
-            "company": "Visa Inc.",
-            "sentiment": "neutral",
-            "conviction": 48,
-            "rationale": "China export strength supports international transaction volumes, but market volatility and consumer caution may dampen near-term payments growth.",
-            "key_themes": [
-              "cross-border trade",
-              "market uncertainty",
-              "consumer spending"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              4
-            ]
-          },
-          {
-            "ticker": "MA",
-            "company": "Mastercard Inc.",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Similar to Visa: beneficiary of China export activity, but broad market rout and risk-off sentiment may suppress payment volumes short-term.",
-            "key_themes": [
-              "international transactions",
-              "market volatility",
-              "consumer caution"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              4
-            ]
-          }
-        ],
-        "prices_snapshot": {
-          "JPM": 356.29998779296875,
-          "BAC": 63.0,
-          "GS": 1032.5799560546875,
-          "MS": 213.75,
-          "V": 370.4700012207031,
-          "MA": 575.9500122070312
-        },
-        "sector_sentiment": "bearish",
-        "reliability": "high"
-      }
-    }
-  },
-  {
     "run_date": "2026-08-10",
     "industries": {
       "Technology": {
@@ -28808,6 +28445,353 @@
         },
         "sector_sentiment": "bearish",
         "reliability": "medium"
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-17",
+    "industries": {
+      "Technology": {
+        "signals": [
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's integration into search results signals competitive pressure on Google's core search business and AI monetization opportunity.",
+            "key_themes": [
+              "AI search integration",
+              "organic traffic monetization",
+              "competitive threat"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [2] describes ChatGPT recommending content, but does not establish this as a competitive threat to Google Search or signal monetization opportunity for Google. The rationale misinterprets the source material.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 75,
+            "rationale": "ChatGPT's expanding role in content discovery and financial AI agents demonstrates strong OpenAI partnership ROI and enterprise AI adoption.",
+            "key_themes": [
+              "AI agent deployment",
+              "enterprise adoption",
+              "content discovery"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "META",
+            "company": "Meta Platforms Inc.",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "Record \u20ac1.91B EU fine for addictive design signals increased regulatory scrutiny on platform mechanics and potential compliance costs ahead.",
+            "key_themes": [
+              "regulatory risk",
+              "design accountability",
+              "legal exposure"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "NVDA",
+            "company": "NVIDIA Corporation",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Articles focus on AI application layers and regulatory issues; no direct hardware demand signals evident from content analyzed.",
+            "key_themes": [
+              "AI infrastructure",
+              "indirect exposure"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": "Rationale is accurate but unsupported by sources. The analyst correctly notes no direct hardware demand signals are evident, which is a reasonable neutral assessment given source focus on applications and regulation rather than infrastructure.",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "GOOGL": 266.0,
+          "MSFT": 422.2900085449219,
+          "META": 677.9099731445312,
+          "NVDA": 123.27999877929688
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Petroleum & Energy": {
+        "signals": [
+          {
+            "ticker": "TTE",
+            "company": "TotalEnergies SE",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "European gas price rebound to \u20ac68.14/MWh supports LNG export revenues; storage depletion signals sustained demand.",
+            "key_themes": [
+              "European gas prices rising",
+              "storage depletion",
+              "LNG export opportunity"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "SHEL",
+            "company": "Shell PLC",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Rising European gas prices and depleting storage levels benefit Shell's integrated LNG and gas portfolio.",
+            "key_themes": [
+              "European gas prices rising",
+              "storage depletion",
+              "LNG exposure"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bearish",
+            "conviction": 65,
+            "rationale": "China's first oil demand slump in a decade and peak emissions expected by 2028 signal long-term demand headwinds.",
+            "key_themes": [
+              "China oil demand decline",
+              "emissions peak trajectory",
+              "demand pressure"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "XOM",
+            "company": "Exxon Mobil Corporation",
+            "sentiment": "bearish",
+            "conviction": 62,
+            "rationale": "China's oil consumption slump and renewable energy surge pose structural demand risks for integrated oil majors.",
+            "key_themes": [
+              "China demand weakness",
+              "renewable energy displacement",
+              "long-term headwind"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "CVX",
+            "company": "Chevron Corporation",
+            "sentiment": "bearish",
+            "conviction": 60,
+            "rationale": "Chinese oil demand declining while renewables accelerate; battery storage projects (Arevon $566m) indicate energy transition.",
+            "key_themes": [
+              "China demand decline",
+              "renewable competition",
+              "energy transition"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Rationale conflates Arevon battery storage project (a third-party financing event) with Chevron's business exposure. Arevon is not identified as a Chevron asset or joint venture in the source material. While China demand decline and renewables growth are supported by Article 3, the Arevon battery project is not established as a direct competitive threat to Chevron specifically.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "BP",
+            "company": "BP PLC",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Mixed signals: near-term European gas support offset by long-term oil demand concerns from China and renewables growth.",
+            "key_themes": [
+              "gas price support",
+              "oil demand pressure",
+              "renewable competition"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          }
+        ],
+        "prices_snapshot": {
+          "TTE": 79.05000305175781,
+          "SHEL": 89.38999938964844,
+          "COP": 123.54000091552734,
+          "XOM": 146.89999389648438,
+          "CVX": 192.80999755859375,
+          "BP": 40.34000015258789
+        },
+        "sector_sentiment": "bearish",
+        "reliability": "medium"
+      },
+      "Healthcare": {
+        "signals": [
+          {
+            "ticker": "TMO",
+            "company": "Thermo Fisher Scientific",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Galleri blood test FDA approval expands multi-cancer screening market, benefiting diagnostic platform providers.",
+            "key_themes": [
+              "cancer diagnostics expansion",
+              "regulatory validation",
+              "precision medicine adoption"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [1] discusses Galleri blood test FDA approval but does not mention Thermo Fisher Scientific or identify any specific diagnostic platform provider. The rationale assumes TMO benefits from this approval without evidence in source material linking the company to Galleri.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Galleri approval has limited immediate impact; cancer specialists question clinical benefit despite regulatory clearance.",
+            "key_themes": [
+              "clinical evidence gaps",
+              "regulatory approval mixed signals"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          }
+        ],
+        "prices_snapshot": {
+          "TMO": 698.4500122070312,
+          "JNJ": 253.5
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Finance": {
+        "signals": [
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Rising ECB rates support higher net interest margins and trading revenue in fixed income.",
+            "key_themes": [
+              "rate hikes",
+              "net interest margin expansion",
+              "fixed income trading"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "BAC",
+            "company": "Bank of America",
+            "sentiment": "bullish",
+            "conviction": 70,
+            "rationale": "ECB rate increases benefit net interest margins; potential margin expansion supports profitability.",
+            "key_themes": [
+              "rate hikes",
+              "net interest margin",
+              "deposit spread expansion"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "GS",
+            "company": "Goldman Sachs",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Rate hikes support investment banking but AI sector volatility creates uncertainty for trading desks.",
+            "key_themes": [
+              "rate environment",
+              "market volatility",
+              "investment banking"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Benefits from higher rates offset by AI sector rout impacting wealth management and trading activity.",
+            "key_themes": [
+              "rate environment",
+              "AI volatility",
+              "market uncertainty"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
+          },
+          {
+            "ticker": "V",
+            "company": "Visa Inc.",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "Broad market AI rout and risk-off sentiment could suppress payment volumes and transaction growth.",
+            "key_themes": [
+              "market volatility",
+              "risk-off sentiment",
+              "consumer spending uncertainty"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "Market AI selloff creates risk-off environment potentially reducing consumer spending and payment volumes.",
+            "key_themes": [
+              "market volatility",
+              "risk-off sentiment",
+              "transaction decline risk"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          }
+        ],
+        "prices_snapshot": {
+          "JPM": 292.010009765625,
+          "BAC": 44.779998779296875,
+          "GS": 792.9400024414062,
+          "MS": 161.36000061035156,
+          "V": 418.9599914550781,
+          "MA": 642.6400146484375
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "high"
       }
     }
   }

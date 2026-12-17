@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-16",
-  "run_time": "2026-12-16T17:46:50.465157Z",
+  "run_date": "2026-12-17",
+  "run_time": "2026-12-17T13:58:51.444044Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,42 +29,58 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-          "summary": "With Christmas around the corner and Black Friday behind us, you might think you\u2019ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that\u2019s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+          "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+          "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
           "source": "Theverge",
-          "published": "16 Dec 2026",
-          "sentiment_hint": "bearish"
-        },
-        {
-          "title": "OpenAI thinks AI agents need to get simpler",
-          "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-          "source": "Theverge",
-          "published": "16 Dec 2026",
+          "published": "17 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "8BitDo\u2019s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-          "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-sublimated PBT keycaps with a shiny metallic finish. Although the [&#8230;]",
-          "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+          "title": "TikTok hit with record $1.6 billion EU fine over \u2018addictive\u2019 design",
+          "summary": "TikTok has been fined &#8364;1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the [&#8230;]",
+          "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
           "source": "Theverge",
-          "published": "16 Dec 2026",
+          "published": "17 Dec 2026",
+          "sentiment_hint": "bullish"
+        },
+        {
+          "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+          "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized [&#8230;]",
+          "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+          "source": "Theverge",
+          "published": "17 Dec 2026",
           "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's integration into search results signals competitive pressure on Google's core search business and AI monetization opportunity.",
+            "key_themes": [
+              "AI search integration",
+              "organic traffic monetization",
+              "competitive threat"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [2] describes ChatGPT recommending content, but does not establish this as a competitive threat to Google Search or signal monetization opportunity for Google. The rationale misinterprets the source material.",
+            "supporting_article": null
+          },
+          {
             "ticker": "MSFT",
             "company": "Microsoft Corporation",
             "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "ChatGPT's integration into organic search and content discovery demonstrates strong AI monetization and user engagement growth.",
+            "conviction": 75,
+            "rationale": "ChatGPT's expanding role in content discovery and financial AI agents demonstrates strong OpenAI partnership ROI and enterprise AI adoption.",
             "key_themes": [
-              "AI search integration",
-              "ChatGPT adoption",
-              "organic traffic generation"
+              "AI agent deployment",
+              "enterprise adoption",
+              "content discovery"
             ],
             "time_horizon": "medium-term",
             "verified": true,
@@ -72,58 +88,58 @@
             "supporting_article": 2
           },
           {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
+            "ticker": "META",
+            "company": "Meta Platforms Inc.",
             "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "ChatGPT's emerging role in organic search and content discovery threatens Google's traditional search monetization model.",
+            "conviction": 68,
+            "rationale": "Record \u20ac1.91B EU fine for addictive design signals increased regulatory scrutiny on platform mechanics and potential compliance costs ahead.",
             "key_themes": [
-              "AI search disruption",
-              "competitive threat",
-              "ad revenue risk"
+              "regulatory risk",
+              "design accountability",
+              "legal exposure"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 2
+            "supporting_article": 5
           },
           {
             "ticker": "NVDA",
             "company": "NVIDIA Corporation",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Proliferation of AI tools and agents requires significant GPU compute infrastructure for training and inference workloads.",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Articles focus on AI application layers and regulatory issues; no direct hardware demand signals evident from content analyzed.",
             "key_themes": [
-              "AI infrastructure demand",
-              "compute scaling",
-              "agent deployment"
+              "AI infrastructure",
+              "indirect exposure"
             ],
             "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Article [3] lists 'top 10 AI tools' but provides no detail on infrastructure requirements, GPU compute demands, or deployment specifics. Article [5] mentions AI agents becoming capable of real-world tasks but contains no information about GPU infrastructure or compute scaling. The rationale makes unsupported inferences about hardware demand from general AI tool proliferation.",
+            "verified": true,
+            "verification_issue": "Rationale is accurate but unsupported by sources. The analyst correctly notes no direct hardware demand signals are evident, which is a reasonable neutral assessment given source focus on applications and regulation rather than infrastructure.",
             "supporting_article": null
           }
         ],
-        "summary": "Articles reveal a pivotal shift toward AI agents and simplified AI tools becoming mainstream in 2025-2026, with ChatGPT demonstrating tangible commercial impact on search and content discovery. MSFT benefits from OpenAI's integration into user workflows, while GOOGL faces disruption to its search-centric business model. The underlying infrastructure demand favors NVDA as AI deployment accelerates.",
+        "summary": "AI integration into mainstream applications is accelerating, particularly in search and financial services, benefiting MSFT and pressuring GOOGL's traditional search model. However, regulatory scrutiny on platform design and AI governance is intensifying, creating headwinds for META and broader tech sector compliance costs. The trend favors AI-infrastructure enablers over consumer-facing platforms.",
         "risks": [
-          "AI agent simplification may reduce differentiation and pricing power",
-          "regulatory scrutiny on AI tools and data usage",
-          "ChatGPT's organic search integration could face technical or adoption limitations"
+          "Regulatory escalation on AI agents and financial services liability frameworks",
+          "Antitrust scrutiny on AI-driven search and competitive practices",
+          "Security vulnerabilities in emerging IoT and AI-connected devices damaging consumer trust"
         ],
-        "sector_sentiment": "bullish",
+        "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "NVDA bullish signal relies on inference rather than explicit sourcing - no article discusses GPU compute infrastructure, training/inference workloads, or hardware requirements",
-            "While AI tool proliferation is mentioned in source articles, the connection to NVIDIA's compute infrastructure needs is not established in the sources provided"
+            "GOOGL signal conflates ChatGPT's content discovery capability with competitive threat to Google Search\u2014the article shows AI recommendation working, not evidence of market share loss",
+            "GOOGL signal attributes 'AI monetization opportunity' to Google based on ChatGPT behavior, which is speculative and not supported by sources"
           ],
           "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "MSFT": 425.9049987792969,
-        "GOOGL": 263.7550048828125,
-        "NVDA": 120.2300033569336
+        "GOOGL": 266.0,
+        "MSFT": 422.2900085449219,
+        "META": 677.9099731445312,
+        "NVDA": 123.27999877929688
       },
       "spot_check": {
         "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
@@ -136,12 +152,12 @@
           "ticker": "MSFT",
           "company": "Microsoft Corporation",
           "sentiment": "bullish",
-          "conviction": 72,
-          "rationale": "ChatGPT's integration into organic search and content discovery demonstrates strong AI monetization and user engagement growth.",
+          "conviction": 75,
+          "rationale": "ChatGPT's expanding role in content discovery and financial AI agents demonstrates strong OpenAI partnership ROI and enterprise AI adoption.",
           "key_themes": [
-            "AI search integration",
-            "ChatGPT adoption",
-            "organic traffic generation"
+            "AI agent deployment",
+            "enterprise adoption",
+            "content discovery"
           ],
           "time_horizon": "medium-term",
           "verified": true,
@@ -149,11 +165,11 @@
           "supporting_article": 2
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "ChatGPT's integration into organic search and content discovery demonstrates strong AI monetization and user engagement growth.",
+        "haiku_rationale": "ChatGPT's expanding role in content discovery and financial AI agents demonstrates strong OpenAI partnership ROI and enterprise AI adoption.",
         "haiku_themes": [
-          "AI search integration",
-          "ChatGPT adoption",
-          "organic traffic generation"
+          "AI agent deployment",
+          "enterprise adoption",
+          "content discovery"
         ]
       },
       "config": {
@@ -173,27 +189,27 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
-          "summary": "Higher oil prices are no longer enough to convince America's oil producers to accelerate expansion, with the latest Dallas Fed Energy Survey pointing to a more selective approach to investment heading into 2027. Nearly three-quarters of oil and gas executives surveyed by the Dallas Fed said sustained crude prices above their budgeting assumptions would not prompt them to alter their existing plans, highlighting the industry's reluctance to chase short-term commodity price gains. That restraint c",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
+          "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
+          "summary": "Europe\u2019s benchmark natural gas prices rose early on Thursday for the first time in days, amid a second day of a rally in oil prices and continuously falling levels of gas remaining in EU\u2019s storage sites. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe\u2019s gas trading, rose by 1.7% to $72.89 (68.14 euros) per megawatt-hour (MWh) early on Thursday Amsterdam time. This week saw a dip in gas prices below the 70-euro threshold for the first time since the end ",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
           "source": "Oilprice",
-          "published": "16 Dec 2026",
+          "published": "17 Dec 2026",
           "sentiment_hint": "bullish"
         },
         {
-          "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
-          "summary": "China is importing more iron ore than it can turn into steel, and the difference is piling up at its ports. Imports ran 3.1% higher through October while steel output fell 2.8%, and Reuters columnist Clyde Russell put stocks at Chinese ports at 157.36 million metric tons in the week to Nov. 20. That is the glut in its simplest form, before a single extra ton arrives from anywhere. S&amp;P Global Energy Horizons expects the seaborne surplus to grow from 12 million metric tons this year to 23 mill",
-          "url": "https://oilprice.com/Metals/Commodities/Iron-Ore-Hits-a-Four-Year-Low-With-a-Bigger-Surplus-Coming-in-2027.html",
+          "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
+          "summary": "China\u2019s eight national AI computing clusters could use workload flexibility for lower-sensitivity tasks to reduce data center and power costs, ease the grid congestion, and lower emissions, a new report by New Energy Nexus (NEX) China has shown. NEX China and Tsinghua University have conducted scenario simulations based on market conditions in 2025 across China\u2019s eight national computing clusters. The results showed that costs and emissions can fall together, allowing data to take 40 millisecond",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
           "source": "Oilprice",
-          "published": "16 Dec 2026",
-          "sentiment_hint": "neutral"
+          "published": "17 Dec 2026",
+          "sentiment_hint": "bearish"
         },
         {
-          "title": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
-          "summary": "For the first time since 2018, Argentina's state-run YPF is considering importing crude oil, because Vaca Muerta's record shale output is light oil and the heavy crude its refineries were built to run is dwindling. YPF is looking at heavy, low-sulfur crude to replace the domestic Escalante grade, whose output has declined faster than expected and recently hit its lowest level in at least 20 years, Bloomberg reported on Wednesday, citing people familiar with the plans. Private refiners could also",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
+          "title": "China\u2019s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
+          "summary": "China\u2019s emissions are expected to drop this year for the first time in a decade, as oil consumption slumps and a surge in renewables offsets a slight increase in coal-related emissions, analysts and researchers say. Even with the expected decline in emissions from China, the world\u2019s biggest polluter, the country has not reached peak emission levels yet, experts say. Most cite 2028 as the year in which Chinese emissions will peak, according to a recent expert survey by the Centre for Research on ",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
           "source": "Oilprice",
-          "published": "16 Dec 2026",
+          "published": "17 Dec 2026",
           "sentiment_hint": "bullish"
         },
         {
@@ -224,33 +240,33 @@
       "analysis": {
         "signals": [
           {
-            "ticker": "XOM",
-            "company": "ExxonMobil Corporation",
-            "sentiment": "bearish",
+            "ticker": "TTE",
+            "company": "TotalEnergies SE",
+            "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Dallas Fed survey shows oil producers unwilling to expand despite higher prices, signaling capex discipline headwinds.",
+            "rationale": "European gas price rebound to \u20ac68.14/MWh supports LNG export revenues; storage depletion signals sustained demand.",
             "key_themes": [
-              "capex restraint",
-              "price insensitivity",
-              "production guidance risk"
+              "European gas prices rising",
+              "storage depletion",
+              "LNG export opportunity"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 1
           },
           {
-            "ticker": "CVX",
-            "company": "Chevron Corporation",
-            "sentiment": "bearish",
-            "conviction": 70,
-            "rationale": "Three-quarters of executives reject price-driven expansion; indicates muted 2027 production growth outlook.",
+            "ticker": "SHEL",
+            "company": "Shell PLC",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Rising European gas prices and depleting storage levels benefit Shell's integrated LNG and gas portfolio.",
             "key_themes": [
-              "capex discipline",
-              "production plateau risk",
-              "shareholder return focus"
+              "European gas prices rising",
+              "storage depletion",
+              "LNG exposure"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 1
@@ -259,84 +275,120 @@
             "ticker": "COP",
             "company": "ConocoPhillips",
             "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Industry-wide capex restraint despite elevated prices suggests limited production growth acceleration in 2027.",
+            "conviction": 65,
+            "rationale": "China's first oil demand slump in a decade and peak emissions expected by 2028 signal long-term demand headwinds.",
             "key_themes": [
-              "capex guidance",
-              "production growth",
-              "commodity price insensitivity"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "TTE",
-            "company": "TotalEnergies SE",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Argentina shale expansion (Vaca Muerta) creates refining mismatch; mixed signal for integrated operations.",
-            "key_themes": [
-              "Argentina exposure",
-              "crude import needs",
-              "refining complexity"
+              "China oil demand decline",
+              "emissions peak trajectory",
+              "demand pressure"
             ],
             "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 3
+          },
+          {
+            "ticker": "XOM",
+            "company": "Exxon Mobil Corporation",
+            "sentiment": "bearish",
+            "conviction": 62,
+            "rationale": "China's oil consumption slump and renewable energy surge pose structural demand risks for integrated oil majors.",
+            "key_themes": [
+              "China demand weakness",
+              "renewable energy displacement",
+              "long-term headwind"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "CVX",
+            "company": "Chevron Corporation",
+            "sentiment": "bearish",
+            "conviction": 60,
+            "rationale": "Chinese oil demand declining while renewables accelerate; battery storage projects (Arevon $566m) indicate energy transition.",
+            "key_themes": [
+              "China demand decline",
+              "renewable competition",
+              "energy transition"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Rationale conflates Arevon battery storage project (a third-party financing event) with Chevron's business exposure. Arevon is not identified as a Chevron asset or joint venture in the source material. While China demand decline and renewables growth are supported by Article 3, the Arevon battery project is not established as a direct competitive threat to Chevron specifically.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "BP",
+            "company": "BP PLC",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Mixed signals: near-term European gas support offset by long-term oil demand concerns from China and renewables growth.",
+            "key_themes": [
+              "gas price support",
+              "oil demand pressure",
+              "renewable competition"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
           }
         ],
-        "summary": "Oil and gas majors face a structural headwind: elevated prices no longer drive capex expansion as producers adopt disciplined, selective investment strategies. The Dallas Fed survey reveals a fundamental shift toward shareholder returns over growth, constraining production growth expectations for 2027. Renewable energy expansion (solar, battery storage) simultaneously accelerates, creating long-term energy mix pressure on traditional oil demand.",
+        "summary": "Energy majors face divergent near and long-term pressures: European gas prices rebounding to \u20ac68.14/MWh support TTE and SHEL in the short-term, but China's first oil demand decline in a decade and renewable energy acceleration (1.3GW+ solar, $566m battery storage) signal structural headwinds for integrated oil companies. Oil majors (XOM, CVX, COP) face elevated long-term demand risks as China's emissions peak around 2028.",
         "risks": [
-          "Oil price collapse below budgeted assumptions could force emergency capex cuts",
-          "Geopolitical disruptions (Middle East, Russia) could rapidly alter supply dynamics",
-          "Renewable energy acceleration outpacing industry transition capability",
-          "Argentina refining mismatch may spread to other shale-heavy regions, complicating economics"
+          "Geopolitical energy supply disruptions reversing European gas tightness",
+          "Renewable capex acceleration faster than anticipated, compressing oil demand timelines",
+          "Chinese economic stimulus reviving energy demand contrary to current trajectory",
+          "Regulatory pressure on fossil fuel investments intensifying transition risk"
         ],
         "sector_sentiment": "bearish",
         "verification": {
-          "overall_reliability": "high",
-          "flags": [],
-          "ungrounded_count": 0
+          "overall_reliability": "medium",
+          "flags": [
+            "CVX signal inappropriately uses Arevon battery storage project as evidence of competitive pressure. While the project demonstrates energy transition activity, it is not documented as a threat to Chevron's operations in the source articles."
+          ],
+          "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "XOM": 147.02999877929688,
-        "CVX": 192.2996063232422,
-        "COP": 123.05999755859375,
-        "TTE": 79.12999725341797
+        "TTE": 79.05000305175781,
+        "SHEL": 89.38999938964844,
+        "COP": 123.54000091552734,
+        "XOM": 146.89999389648438,
+        "CVX": 192.80999755859375,
+        "BP": 40.34000015258789
       },
       "spot_check": {
-        "title": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
-        "summary": "Higher oil prices are no longer enough to convince America's oil producers to accelerate expansion, with the latest Dallas Fed Energy Survey pointing to a more selective approach to investment heading into 2027. Nearly three-quarters of oil and gas executives surveyed by the Dallas Fed said sustained crude prices above their budgeting assumptions would not prompt them to alter their existing plans, highlighting the industry's reluctance to chase short-term commodity price gains. That restraint c",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
-        "source": "Oilprice",
+        "title": "Arevon secures $566m financing for Cormorant Energy Storage Project",
+        "summary": "Arevon has closed approximately $566m in financing for the Cormorant Energy Storage Project, a 250MW/1GWh battery storage facility.",
+        "url": "https://www.energymonitor.ai/news/arevon-secures-financing-cormorant-project/",
+        "source": "Energymonitor",
         "published": "16 Dec 2026",
-        "sentiment_hint": "bullish",
+        "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "XOM",
-          "company": "ExxonMobil Corporation",
-          "sentiment": "bearish",
+          "ticker": "TTE",
+          "company": "TotalEnergies SE",
+          "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Dallas Fed survey shows oil producers unwilling to expand despite higher prices, signaling capex discipline headwinds.",
+          "rationale": "European gas price rebound to \u20ac68.14/MWh supports LNG export revenues; storage depletion signals sustained demand.",
           "key_themes": [
-            "capex restraint",
-            "price insensitivity",
-            "production guidance risk"
+            "European gas prices rising",
+            "storage depletion",
+            "LNG export opportunity"
           ],
-          "time_horizon": "medium-term",
+          "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
           "supporting_article": 1
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "Dallas Fed survey shows oil producers unwilling to expand despite higher prices, signaling capex discipline headwinds.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "European gas price rebound to \u20ac68.14/MWh supports LNG export revenues; storage depletion signals sustained demand.",
         "haiku_themes": [
-          "capex restraint",
-          "price insensitivity",
-          "production guidance risk"
+          "European gas prices rising",
+          "storage depletion",
+          "LNG export opportunity"
         ]
       },
       "config": {
@@ -360,24 +412,24 @@
           "summary": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
           "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
           "source": "Rss",
-          "published": "15 Dec 2026",
+          "published": "16 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
-          "summary": "A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.",
-          "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+          "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
+          "summary": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
+          "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
           "source": "Rss",
-          "published": "15 Dec 2026",
-          "sentiment_hint": "bearish"
+          "published": "16 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
-          "summary": "The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.",
-          "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+          "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
+          "summary": "Diane Rehm, a former NPR talk-show host, still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
+          "url": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
           "source": "Rss",
-          "published": "15 Dec 2026",
-          "sentiment_hint": "bullish"
+          "published": "16 Dec 2026",
+          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
@@ -387,97 +439,82 @@
             "company": "Thermo Fisher Scientific",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Galleri blood test FDA approval expands multi-cancer detection market; TMO supplies diagnostic infrastructure.",
+            "rationale": "Galleri blood test FDA approval expands multi-cancer screening market, benefiting diagnostic platform providers.",
             "key_themes": [
               "cancer diagnostics expansion",
-              "follow-up testing demand"
+              "regulatory validation",
+              "precision medicine adoption"
             ],
             "time_horizon": "medium-term",
             "verified": false,
-            "verification_issue": "Articles confirm Galleri FDA approval and mention follow-up testing demand, but do not identify Thermo Fisher Scientific as a supplier of diagnostic infrastructure for this test or cancer detection market. The claim about TMO's role is not supported by sources.",
+            "verification_issue": "Article [1] discusses Galleri blood test FDA approval but does not mention Thermo Fisher Scientific or identify any specific diagnostic platform provider. The rationale assumes TMO benefits from this approval without evidence in source material linking the company to Galleri.",
             "supporting_article": null
           },
           {
-            "ticker": "UNH",
-            "company": "UnitedHealth Group",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Medicare fraud lawsuit dismissal removes significant legal liability and bilateral risk to Medicare Advantage margins.",
-            "key_themes": [
-              "litigation risk removal",
-              "Medicare Advantage protection"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly",
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
             "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "Potential indirect demand from increased cancer screening follow-ups, but no direct company involvement in articles.",
+            "conviction": 45,
+            "rationale": "Galleri approval has limited immediate impact; cancer specialists question clinical benefit despite regulatory clearance.",
             "key_themes": [
-              "cancer treatment pipeline",
-              "downstream opportunity"
+              "clinical evidence gaps",
+              "regulatory approval mixed signals"
             ],
             "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Articles do not mention Eli Lilly or establish any connection between Galleri approval and downstream cancer treatment demand. The rationale relies on speculative inference rather than facts in the sources.",
-            "supporting_article": null
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
           }
         ],
-        "summary": "FDA approval of Galleri multi-cancer blood test creates near-term demand drivers for diagnostic platforms like TMO, though clinical efficacy concerns may temper enthusiasm. UNH receives substantial litigation relief from Medicare fraud dismissal, reducing balance sheet risk. However, expert warnings about false positives and unnecessary follow-up testing present headwinds to sustainable adoption and reimbursement clarity.",
+        "summary": "The FDA approval of Galleri multi-cancer blood test creates a bullish catalyst for diagnostic platform providers like TMO, though significant clinical validation questions remain. Proposed legislation on prediction market betting poses minimal near-term impact to pharma stocks. Overall healthcare sector faces mixed signals between diagnostic innovation and evidence-based practice scrutiny.",
         "risks": [
-          "unproven clinical benefit dampens real-world adoption",
-          "reimbursement uncertainty for Galleri and follow-up procedures",
-          "potential regulatory scrutiny on false positive rates",
-          "pushback from oncologists on screening efficacy"
+          "Galleri clinical benefit unproven; reimbursement uncertainty",
+          "Regulatory prediction market ban could reduce drug trial transparency",
+          "Clinical adoption slower than anticipated despite FDA approval"
         ],
         "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "low",
+          "overall_reliability": "medium",
           "flags": [
-            "TMO signal claims company supplies diagnostic infrastructure for Galleri without source support",
-            "LLY signal speculates on indirect downstream opportunity with no factual basis in articles",
-            "TMO's actual involvement in multi-cancer detection market infrastructure not established"
+            "TMO signal claims Galleri approval benefits 'diagnostic platform providers' but source article does not name the test's manufacturer or any company beneficiary",
+            "No connection established between Thermo Fisher Scientific and the Galleri blood test in provided sources"
           ],
-          "ungrounded_count": 2
+          "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "TMO": 690.5800170898438,
-        "UNH": 343.4800109863281,
-        "LLY": 1337.5999755859375
+        "TMO": 698.4500122070312,
+        "JNJ": 253.5
       },
       "spot_check": {
         "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
         "summary": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
         "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
         "source": "Rss",
-        "published": "15 Dec 2026",
+        "published": "16 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
           "ticker": "TMO",
           "company": "Thermo Fisher Scientific",
           "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Galleri blood test FDA approval expands multi-cancer detection market; TMO supplies diagnostic infrastructure.",
+          "rationale": "Galleri blood test FDA approval expands multi-cancer screening market, benefiting diagnostic platform providers.",
           "key_themes": [
             "cancer diagnostics expansion",
-            "follow-up testing demand"
+            "regulatory validation",
+            "precision medicine adoption"
           ],
           "time_horizon": "medium-term",
           "verified": false,
-          "verification_issue": "Articles confirm Galleri FDA approval and mention follow-up testing demand, but do not identify Thermo Fisher Scientific as a supplier of diagnostic infrastructure for this test or cancer detection market. The claim about TMO's role is not supported by sources.",
+          "verification_issue": "Article [1] discusses Galleri blood test FDA approval but does not mention Thermo Fisher Scientific or identify any specific diagnostic platform provider. The rationale assumes TMO benefits from this approval without evidence in source material linking the company to Galleri.",
           "supporting_article": null
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Galleri blood test FDA approval expands multi-cancer detection market; TMO supplies diagnostic infrastructure.",
+        "haiku_rationale": "Galleri blood test FDA approval expands multi-cancer screening market, benefiting diagnostic platform providers.",
         "haiku_themes": [
           "cancer diagnostics expansion",
-          "follow-up testing demand"
+          "regulatory validation",
+          "precision medicine adoption"
         ]
       },
       "config": {
@@ -497,28 +534,28 @@
     "Finance": {
       "articles": [
         {
-          "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-          "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-          "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+          "title": "European Central Bank Raises Rates for Third Time This Year",
+          "summary": "The world\u2019s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+          "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
           "source": "Rss",
-          "published": "16 Dec 2026",
-          "sentiment_hint": "bullish"
+          "published": "17 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-          "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
-          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+          "title": "Howard Lutnick in the Hot Seat",
+          "summary": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.",
+          "url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
           "source": "Rss",
-          "published": "16 Dec 2026",
-          "sentiment_hint": "bearish"
+          "published": "17 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
-          "summary": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter\u2019s companies. But his investment conglomerate does not appear to have been sent a similar letter.",
-          "url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
+          "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+          "summary": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
+          "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
           "source": "Rss",
-          "published": "16 Dec 2026",
-          "sentiment_hint": "bearish"
+          "published": "17 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
           "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -550,45 +587,83 @@
           {
             "ticker": "JPM",
             "company": "JPMorgan Chase",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Reduced environmental enforcement may lower compliance costs, but regulatory uncertainty creates headwinds for large banks.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Rising ECB rates support higher net interest margins and trading revenue in fixed income.",
             "key_themes": [
-              "regulatory environment",
-              "compliance costs",
-              "enforcement risk"
+              "rate hikes",
+              "net interest margin expansion",
+              "fixed income trading"
             ],
             "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article 1 discusses reduced environmental enforcement, but provides no evidence this applies to or benefits banks specifically. The rationale assumes banks face environmental compliance costs, which is not established in the sources.",
-            "supporting_article": null
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
           },
           {
             "ticker": "BAC",
             "company": "Bank of America",
-            "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "Relaxed environmental enforcement could reduce compliance burden, but broader market volatility from tech selloff may impact capital markets activity.",
+            "sentiment": "bullish",
+            "conviction": 70,
+            "rationale": "ECB rate increases benefit net interest margins; potential margin expansion supports profitability.",
             "key_themes": [
-              "regulatory relief",
-              "market volatility",
-              "compliance"
+              "rate hikes",
+              "net interest margin",
+              "deposit spread expansion"
             ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "Similar to JPM: Article 1 does not establish that banks benefit from reduced environmental enforcement. Article 4 confirms tech selloff occurred, but the connection between environmental enforcement and bank compliance burden is unsupported.",
-            "supporting_article": null
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
           },
           {
             "ticker": "GS",
             "company": "Goldman Sachs",
-            "sentiment": "bearish",
+            "sentiment": "neutral",
             "conviction": 55,
-            "rationale": "Tech sector AI rout (Article 4) reduces investment banking and advisory activity; broad market selloff depresses trading volumes and capital markets revenue.",
+            "rationale": "Rate hikes support investment banking but AI sector volatility creates uncertainty for trading desks.",
             "key_themes": [
-              "AI sector weakness",
-              "trading volume decline",
-              "M&A slowdown"
+              "rate environment",
+              "market volatility",
+              "investment banking"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Benefits from higher rates offset by AI sector rout impacting wealth management and trading activity.",
+            "key_themes": [
+              "rate environment",
+              "AI volatility",
+              "market uncertainty"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
+          },
+          {
+            "ticker": "V",
+            "company": "Visa Inc.",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "Broad market AI rout and risk-off sentiment could suppress payment volumes and transaction growth.",
+            "key_themes": [
+              "market volatility",
+              "risk-off sentiment",
+              "consumer spending uncertainty"
             ],
             "time_horizon": "short-term",
             "verified": true,
@@ -596,15 +671,15 @@
             "supporting_article": 4
           },
           {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
+            "ticker": "MA",
+            "company": "Mastercard",
             "sentiment": "bearish",
-            "conviction": 58,
-            "rationale": "Tech-heavy AI infrastructure decline directly impacts Morgan Stanley's investment banking and wealth management revenue from tech sector clients.",
+            "conviction": 68,
+            "rationale": "Market AI selloff creates risk-off environment potentially reducing consumer spending and payment volumes.",
             "key_themes": [
-              "tech sector decline",
-              "wealth management pressure",
-              "M&A slowdown"
+              "market volatility",
+              "risk-off sentiment",
+              "transaction decline risk"
             ],
             "time_horizon": "short-term",
             "verified": true,
@@ -612,58 +687,57 @@
             "supporting_article": 4
           }
         ],
-        "summary": "Financial sector faces mixed near-term headwinds from broad tech AI selloff impacting investment banking and trading activity, particularly affecting GS and MS. While relaxed environmental enforcement may modestly reduce compliance costs for JPM and BAC, this benefit is offset by reduced capital markets activity and economic uncertainty from DeepSeek-driven market volatility. Payment processors V and MA are not meaningfully impacted by provided articles.",
+        "summary": "The finance sector faces divergent pressures: European rate hikes support traditional banking profitability and net interest margin expansion for JPM and BAC, but broader AI sector volatility creates near-term headwinds. Payment processors V and MA face downside risk from market-wide selloff sentiment suppressing consumer activity. Mid-tier investment banks GS and MS are caught between rate tailwinds and trading desk uncertainty from tech rout.",
         "risks": [
-          "Continued AI sector volatility and broader tech selloff",
-          "Regulatory policy reversal creating future compliance liabilities",
-          "Reduced M&A and trading volumes dampening investment banking revenue"
+          "AI sector contagion spreading beyond infrastructure stocks",
+          "ECB rate hikes causing demand destruction",
+          "continued market volatility impacting trading volumes",
+          "consumer spending deterioration reducing payment volumes"
         ],
-        "sector_sentiment": "bearish",
+        "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "JPM rationale assumes banks have material environmental compliance costs and would benefit from reduced enforcement\u2014not established in sources",
-            "BAC rationale assumes environmental enforcement affects bank compliance burden\u2014not supported by Article 1 which focuses on industrial/manufacturing polluters",
-            "Both JPM and BAC signals conflate unrelated news (environmental enforcement) with banking sector impacts without clear causal connection"
-          ],
-          "ungrounded_count": 2
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "JPM": 290.70941162109375,
-        "BAC": 44.41999816894531,
-        "GS": 784.0700073242188,
-        "MS": 160.10000610351562
+        "JPM": 292.010009765625,
+        "BAC": 44.779998779296875,
+        "GS": 792.9400024414062,
+        "MS": 161.36000061035156,
+        "V": 418.9599914550781,
+        "MA": 642.6400146484375
       },
       "spot_check": {
-        "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-        "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-        "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+        "title": "European Central Bank Raises Rates for Third Time This Year",
+        "summary": "The world\u2019s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+        "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
         "source": "Rss",
-        "published": "16 Dec 2026",
-        "sentiment_hint": "bullish",
+        "published": "17 Dec 2026",
+        "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "MS",
-          "company": "Morgan Stanley",
-          "sentiment": "bearish",
-          "conviction": 58,
-          "rationale": "Tech-heavy AI infrastructure decline directly impacts Morgan Stanley's investment banking and wealth management revenue from tech sector clients.",
+          "ticker": "JPM",
+          "company": "JPMorgan Chase",
+          "sentiment": "bullish",
+          "conviction": 72,
+          "rationale": "Rising ECB rates support higher net interest margins and trading revenue in fixed income.",
           "key_themes": [
-            "tech sector decline",
-            "wealth management pressure",
-            "M&A slowdown"
+            "rate hikes",
+            "net interest margin expansion",
+            "fixed income trading"
           ],
-          "time_horizon": "short-term",
+          "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 4
+          "supporting_article": 1
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "Tech-heavy AI infrastructure decline directly impacts Morgan Stanley's investment banking and wealth management revenue from tech sector clients.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Rising ECB rates support higher net interest margins and trading revenue in fixed income.",
         "haiku_themes": [
-          "tech sector decline",
-          "wealth management pressure",
-          "M&A slowdown"
+          "rate hikes",
+          "net interest margin expansion",
+          "fixed income trading"
         ]
       },
       "config": {
