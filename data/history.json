@@ -1,283 +1,5 @@
 [
   {
-    "run_date": "2026-08-10",
-    "industries": {
-      "Technology": {
-        "signals": [
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "ChatGPT's AI-driven search displacement highlights competitive threat; validates urgency of Google's AI integration in search products.",
-            "key_themes": [
-              "AI search disruption",
-              "organic traffic redistribution",
-              "AI monetization"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "MSFT",
-            "company": "Microsoft Corporation",
-            "sentiment": "bullish",
-            "conviction": 75,
-            "rationale": "ChatGPT's demonstrated ability to capture user intent and recommendation traffic validates OpenAI partnership value and AI search monetization.",
-            "key_themes": [
-              "ChatGPT utility",
-              "AI recommendation engine",
-              "content discovery shift"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "META",
-            "company": "Meta Platforms Inc.",
-            "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "Zuckerberg's personal distraction (yacht incident) amid critical AI competition period raises governance concerns; Meta losing focus during critical AI race.",
-            "key_themes": [
-              "leadership focus",
-              "AI competition",
-              "strategic priorities"
-            ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "Article [5] describes a yacht rescue incident, not a distraction from AI competition. No evidence the incident affected Zuckerberg's focus on Meta's AI strategy or that it occurred 'amid critical AI competition period' in any meaningful causal sense.",
-            "supporting_article": 5
-          },
-          {
-            "ticker": "TSLA",
-            "company": "Tesla Inc.",
-            "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Autopilot crash by high-profile user raises safety and liability concerns; undermines trust in autonomous driving capability claims.",
-            "key_themes": [
-              "autonomous driving safety",
-              "liability risk",
-              "brand reputation"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
-          }
-        ],
-        "prices_snapshot": {
-          "GOOGL": 354.29998779296875,
-          "MSFT": 499.989990234375,
-          "META": 592.0999755859375,
-          "TSLA": 328.5799865722656
-        },
-        "sector_sentiment": "neutral",
-        "reliability": "medium"
-      },
-      "Petroleum & Energy": {
-        "signals": [
-          {
-            "ticker": "COP",
-            "company": "ConocoPhillips",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Hormuz tensions and Iran's hardened demands support crude prices at $78-84/bbl, benefiting upstream operators",
-            "key_themes": [
-              "geopolitical supply disruption",
-              "elevated oil prices",
-              "Persian Gulf exposure"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "XOM",
-            "company": "ExxonMobil",
-            "sentiment": "bullish",
-            "conviction": 70,
-            "rationale": "Strait of Hormuz tensions and tanker strikes elevate crude prices, supporting downstream and upstream margins",
-            "key_themes": [
-              "geopolitical premium",
-              "oil price support",
-              "energy security concerns"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Middle East supply risks and elevated Brent crude ($84/bbl) benefit integrated oil majors with upstream portfolios",
-            "key_themes": [
-              "geopolitical risk premium",
-              "production value uplift",
-              "crude price recovery"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "BP",
-            "company": "BP",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Hormuz disruption risks and elevated oil prices support integrated major; however, clean energy transition focus may moderate upside",
-            "key_themes": [
-              "supply disruption risk",
-              "oil price support",
-              "transition headwinds"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "SHEL",
-            "company": "Shell",
-            "sentiment": "bullish",
-            "conviction": 66,
-            "rationale": "Persian Gulf tanker attacks and Iran tensions drive crude higher, supporting Shell's integrated upstream-downstream operations",
-            "key_themes": [
-              "geopolitical supply risk",
-              "oil price elevation",
-              "LNG exposure benefits"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          }
-        ],
-        "prices_snapshot": {
-          "COP": 117.61000061035156,
-          "XOM": 153.0399932861328,
-          "CVX": 186.55999755859375,
-          "BP": 41.630001068115234,
-          "SHEL": 88.5
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Healthcare": {
-        "signals": [
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly and Company",
-            "sentiment": "bullish",
-            "conviction": 82,
-            "rationale": "Zepbound maintains physician preference despite oral GLP-1 competition; injected weight-loss drugs dominate market",
-            "key_themes": [
-              "obesity drug market leadership",
-              "Zepbound physician preference",
-              "GLP-1 competitive positioning"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 5
-          },
-          {
-            "ticker": "MRK",
-            "company": "Merck & Co.",
-            "sentiment": "bearish",
-            "conviction": 72,
-            "rationale": "Inflammation-targeted heart drug failure challenges disease theory foundation affecting cardiology pipeline prospects",
-            "key_themes": [
-              "drug development setback",
-              "inflammation hypothesis challenged",
-              "cardiology R&D risk"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [3] discusses a heart drug failure challenging inflammation theory, but does not attribute the drug to Merck. The analyst assumes Merck connection without source support.",
-            "supporting_article": null
-          }
-        ],
-        "prices_snapshot": {
-          "LLY": 1185.7099609375,
-          "MRK": 128.5800018310547
-        },
-        "sector_sentiment": "neutral",
-        "reliability": "medium"
-      },
-      "Finance": {
-        "signals": [
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase & Co.",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Broad market decline from AI rout may pressure financial services, but fundamental banking operations remain stable.",
-            "key_themes": [
-              "market volatility",
-              "AI sector weakness"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "V",
-            "company": "Visa Inc.",
-            "sentiment": "bearish",
-            "conviction": 55,
-            "rationale": "Broad market selloff and economic uncertainty from geopolitical tensions (Iran/Hormuz) may reduce transaction volumes.",
-            "key_themes": [
-              "market volatility",
-              "geopolitical risk"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              4
-            ]
-          },
-          {
-            "ticker": "MA",
-            "company": "Mastercard Inc.",
-            "sentiment": "bearish",
-            "conviction": 55,
-            "rationale": "Similar payment processing headwinds as Visa amid market downturn and potential consumer spending slowdown.",
-            "key_themes": [
-              "market volatility",
-              "geopolitical risk"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              2,
-              4
-            ]
-          }
-        ],
-        "prices_snapshot": {
-          "JPM": 357.5199890136719,
-          "V": 362.5,
-          "MA": 562.9500122070312
-        },
-        "sector_sentiment": "bearish",
-        "reliability": "high"
-      }
-    }
-  },
-  {
     "run_date": "2026-08-11",
     "industries": {
       "Technology": {
@@ -28792,6 +28514,346 @@
         },
         "sector_sentiment": "neutral",
         "reliability": "high"
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-18",
+    "industries": {
+      "Technology": {
+        "signals": [
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's dominance in AI-driven search traffic threatens Google's core business model and search monetization.",
+            "key_themes": [
+              "AI search disruption",
+              "organic traffic migration",
+              "competitive threat"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 75,
+            "rationale": "ChatGPT's proven capability to drive organic traffic and content discovery strengthens OpenAI partnership value.",
+            "key_themes": [
+              "AI assistant monetization",
+              "search alternative",
+              "content discovery"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "NVDA",
+            "company": "NVIDIA Corporation",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Anthropic's large-scale Claude AI agent deployments and biology research require significant GPU compute infrastructure.",
+            "key_themes": [
+              "AI inference demand",
+              "enterprise AI deployment",
+              "compute scaling"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Article [4] mentions Anthropic's Claude generating biology discoveries and offering $100M in grants, but provides no evidence of 'large-scale Claude AI agent deployments' requiring 'significant GPU compute infrastructure.' The article does not discuss compute infrastructure, deployment scale, or NVIDIA involvement.",
+            "supporting_article": 4
+          }
+        ],
+        "prices_snapshot": {
+          "GOOGL": 279.9200134277344,
+          "MSFT": 439.20001220703125,
+          "NVDA": 137.77000427246094
+        },
+        "sector_sentiment": "bullish",
+        "reliability": "medium"
+      },
+      "Petroleum & Energy": {
+        "signals": [
+          {
+            "ticker": "XOM",
+            "company": "Exxon Mobil Corporation",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Geopolitical tensions in Red Sea and Iraq boost crude prices; Asian demand resilience despite contract renegotiations",
+            "key_themes": [
+              "geopolitical risk premium",
+              "supply disruption",
+              "Asian crude demand"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "CVX",
+            "company": "Chevron Corporation",
+            "sentiment": "bullish",
+            "conviction": 70,
+            "rationale": "Middle East supply constraints and Red Sea shipping risks support crude valuations and upstream margins",
+            "key_themes": [
+              "supply disruption",
+              "geopolitical premium",
+              "tanker attacks"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "BP",
+            "company": "BP plc",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Iraq tanker attacks and Red Sea conflict threaten regional supply chains; refiners seeking alternative suppliers",
+            "key_themes": [
+              "supply disruption",
+              "geopolitical risk",
+              "trading volatility"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "SHEL",
+            "company": "Shell plc",
+            "sentiment": "bullish",
+            "conviction": 69,
+            "rationale": "Middle East tensions elevate crude prices; tanker attacks increase demand for trading and hedging services",
+            "key_themes": [
+              "supply disruption",
+              "crude price support",
+              "shipping volatility"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "TTE",
+            "company": "TotalEnergies SE",
+            "sentiment": "bullish",
+            "conviction": 71,
+            "rationale": "Asian refiners renegotiating 2027 contracts with Middle East; supply uncertainty benefits crude producers",
+            "key_themes": [
+              "contract renegotiations",
+              "supply uncertainty",
+              "Asian demand"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1
+            ]
+          },
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "Geopolitical disruptions in key oil-producing regions support upstream economics and crude price environment",
+            "key_themes": [
+              "geopolitical premium",
+              "supply constraint",
+              "crude prices"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "SLB",
+            "company": "Schlumberger Limited",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Methane emissions technology focus tangentially relevant; geopolitical disruptions don't directly impact oilfield services demand",
+            "key_themes": [
+              "emissions technology",
+              "operational efficiency"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Rationale claims geopolitical disruptions don't directly impact oilfield services demand, but this is a speculative assertion not grounded in source articles. Article [5] mentions methane emissions technology but does not connect it to geopolitical impacts or SLB's business outlook.",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "XOM": 150.1300048828125,
+          "CVX": 196.74000549316406,
+          "BP": 41.38999938964844,
+          "SHEL": 92.3499984741211,
+          "TTE": 80.87000274658203,
+          "COP": 127.06999969482422,
+          "SLB": 43.40999984741211
+        },
+        "sector_sentiment": "bullish",
+        "reliability": "medium"
+      },
+      "Healthcare": {
+        "signals": [
+          {
+            "ticker": "MRK",
+            "company": "Merck & Co.",
+            "sentiment": "bullish",
+            "conviction": 82,
+            "rationale": "mRNA bladder cancer vaccine shows promise with planned expansion into additional cancer types, strengthening oncology pipeline",
+            "key_themes": [
+              "mRNA innovation",
+              "oncology expansion",
+              "clinical trial success"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "UNH",
+            "company": "UnitedHealth Group",
+            "sentiment": "bearish",
+            "conviction": 75,
+            "rationale": "Arbitration firm bias toward providers and sky-high medical pricing directly increases healthcare costs and insurance claim payouts",
+            "key_themes": [
+              "rising medical costs",
+              "regulatory arbitration concerns",
+              "margin compression"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": "Causal link between arbitration bias and insurance payouts is inferred but not explicitly stated in articles",
+            "supporting_article": 1
+          },
+          {
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Healthcare provider cost inflation from arbitration disputes creates mixed effects for diversified pharma/medical device business",
+            "key_themes": [
+              "healthcare cost inflation",
+              "regulatory uncertainty"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Articles do not mention Johnson & Johnson or establish connection between arbitration disputes and device/pharma business outcomes",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "MRK": 137.88999938964844,
+          "UNH": 349.1600036621094,
+          "JNJ": 252.9199981689453
+        },
+        "sector_sentiment": "bearish",
+        "reliability": "medium"
+      },
+      "Finance": {
+        "signals": [
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Banking sector faces uncertainty from political instability and AI market volatility affecting client confidence.",
+            "key_themes": [
+              "political risk",
+              "market volatility",
+              "client sentiment"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Rationale mentions 'political instability' and 'AI market volatility' but sources show Commerce Secretary testimony (political) and AI selloff (volatility) separately. No source directly links these factors to JPMorgan Chase specifically or demonstrates client confidence impact.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "BAC",
+            "company": "Bank of America",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Broad market selloff and tech rout may pressure trading volumes and investment banking activity near-term.",
+            "key_themes": [
+              "market volatility",
+              "trading revenue pressure"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "GS",
+            "company": "Goldman Sachs",
+            "sentiment": "neutral",
+            "conviction": 48,
+            "rationale": "Commerce Secretary testimony signals political turmoil that could impact M&A activity and capital markets.",
+            "key_themes": [
+              "political uncertainty",
+              "M&A activity risk"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "neutral",
+            "conviction": 46,
+            "rationale": "Market turmoil from DeepSeek concerns may reduce trading activity, though wealth management remains resilient.",
+            "key_themes": [
+              "market volatility",
+              "trading revenue",
+              "tech selloff"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          }
+        ],
+        "prices_snapshot": {
+          "JPM": 300.8999938964844,
+          "BAC": 46.11000061035156,
+          "GS": 814.510009765625,
+          "MS": 167.8000030517578
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
       }
     }
   }
