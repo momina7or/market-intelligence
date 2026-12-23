@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-22",
-  "run_time": "2026-12-22T14:47:50.004801Z",
+  "run_date": "2026-12-23",
+  "run_time": "2026-12-23T14:39:32.015517Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,131 +29,133 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Cheap stuff that doesn\u2019t suck, take 4",
-          "summary": "We live in a world where there\u2019s no shortage of inexpensive goods. Much of it is bad, but some of it isn\u2019t. In fact, some of it is just fantastic. While we don\u2019t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+          "title": "Friend\u2019s AI pendant is now $999 per month",
+          "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
           "source": "Theverge",
-          "published": "22 Dec 2026",
+          "published": "23 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-          "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]",
-          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+          "title": "I tested five of the latest MacBook Neo competitors \u2014 they\u2019re surprisingly good",
+          "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. [&#8230;]",
+          "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
           "source": "Theverge",
-          "published": "22 Dec 2026",
-          "sentiment_hint": "neutral"
+          "published": "23 Dec 2026",
+          "sentiment_hint": "bearish"
         },
         {
-          "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
-          "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
-          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "title": "The year wearables got creepy",
+          "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and [&#8230;]",
+          "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
           "source": "Theverge",
-          "published": "22 Dec 2026",
+          "published": "23 Dec 2026",
           "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bearish",
-            "conviction": 72,
-            "rationale": "AI search features actively reducing publisher traffic, undermining core ad network value and creator monetization",
-            "key_themes": [
-              "AI search cannibalization",
-              "publisher relationship risk",
-              "traffic displacement"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
-          },
-          {
             "ticker": "MSFT",
             "company": "Microsoft Corporation",
             "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "ChatGPT demonstrating strong organic recommendation power, validating AI assistant monetization and content discovery moat",
+            "conviction": 72,
+            "rationale": "ChatGPT's integration into organic search and content discovery creates new revenue opportunities and reinforces AI platform dominance.",
             "key_themes": [
-              "AI recommendation dominance",
-              "organic traffic generation",
-              "ChatGPT utility"
+              "AI search integration",
+              "content discovery monetization",
+              "ChatGPT adoption"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [2] discusses ChatGPT recommending content organically, but does not establish this as a Microsoft revenue opportunity or platform dominance strategy. The article is about individual creator traffic, not Microsoft's business model or earnings potential.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "AAPL",
+            "company": "Apple Inc.",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "MacBook Neo faces intensifying Windows laptop competition in 2026, though premium positioning and ecosystem remain strengths.",
+            "key_themes": [
+              "competitive pressure",
+              "MacBook portfolio",
+              "hardware differentiation"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 2
+            "supporting_article": 5
           },
           {
             "ticker": "META",
             "company": "Meta Platforms Inc.",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "No direct mention, but competitive pressure from AI search tools may impact content creator reliance on Meta platforms",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "Ray-Ban smart glasses momentum stalled due to facial recognition privacy concerns, signaling potential regulatory and consumer backlash risks.",
             "key_themes": [
-              "AI competition",
-              "creator ecosystem shift"
+              "privacy concerns",
+              "wearables momentum decline",
+              "regulatory risk"
             ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Rationale speculates about competitive pressure from AI search tools impacting Meta's creator ecosystem, but source articles provide no evidence of Meta being affected or any direct competition between AI search and Meta platforms",
-            "supporting_article": null
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 6
           }
         ],
-        "summary": "AI tools are reshaping digital traffic patterns, creating winners and losers in the tech ecosystem. Microsoft's ChatGPT is emerging as a powerful organic discovery engine, while Google faces headwinds as AI search cannibilizes publisher traffic and reduces click-through rates. The trend signals a fundamental shift in how users access information, favoring AI-native platforms over traditional web destinations.",
+        "summary": "AI continues reshaping enterprise and consumer tech landscapes, with ChatGPT's organic search integration benefiting platform providers like Microsoft, while AI tool proliferation indicates strong developer and creator adoption. However, emerging wearable technologies face significant privacy and regulatory headwinds, particularly impacting Meta's smart glasses expansion. Hardware competition is intensifying across computing, challenging traditional premium players.",
         "risks": [
-          "Regulatory backlash against AI search practices",
-          "Publisher legal action against Google",
-          "Advertisers reducing spend as AI recommendations displace traditional search",
-          "Rapid competitive parity in AI recommendation systems"
+          "Regulatory scrutiny on AI facial recognition and data privacy in wearables",
+          "Accelerating Windows laptop competition eroding Apple's premium market share",
+          "Consumer backlash against always-on AI wearables and privacy concerns",
+          "AI content moderation liability and accuracy issues in search integration"
         ],
         "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "META signal lacks grounding in source material - represents speculative analysis rather than fact-based reasoning",
-            "MSFT signal is grounded but slightly overstates the evidence; Article 2 shows one anecdotal case of ChatGPT recommending content, not comprehensive proof of 'strong organic recommendation power' or established 'monetization moat'"
+            "MSFT signal conflates ChatGPT organic reach with Microsoft revenue opportunities without evidence from sources",
+            "MSFT rationale overstates the connection between user content discovery and 'AI platform dominance' business model",
+            "No source articles discuss Microsoft's business strategy or financial implications related to ChatGPT search integration"
           ],
           "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "GOOGL": 287.69000244140625,
-        "MSFT": 459.8006896972656,
-        "META": 726.25
+        "MSFT": 457.2757873535156,
+        "AAPL": 341.4700012207031,
+        "META": 729.5051879882812
       },
       "spot_check": {
-        "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
-        "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
-        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "source": "Theverge",
-        "published": "22 Dec 2026",
+        "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
+        "summary": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? \n\n You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever clipboard trick, or a mechanic in an old game. Until recently, finding out meant months of learning disassemblers and reading assembly code. A new open-source project called REA changes that. It has earned more than 430,000 stars on GitHub, and in this guide ",
+        "url": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
+        "source": "Feedburner",
+        "published": "05 Nov 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "GOOGL",
-          "company": "Alphabet Inc.",
-          "sentiment": "bearish",
+          "ticker": "MSFT",
+          "company": "Microsoft Corporation",
+          "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "AI search features actively reducing publisher traffic, undermining core ad network value and creator monetization",
+          "rationale": "ChatGPT's integration into organic search and content discovery creates new revenue opportunities and reinforces AI platform dominance.",
           "key_themes": [
-            "AI search cannibalization",
-            "publisher relationship risk",
-            "traffic displacement"
+            "AI search integration",
+            "content discovery monetization",
+            "ChatGPT adoption"
           ],
           "time_horizon": "medium-term",
-          "verified": true,
-          "verification_issue": null,
-          "supporting_article": 6
+          "verified": false,
+          "verification_issue": "Article [2] discusses ChatGPT recommending content organically, but does not establish this as a Microsoft revenue opportunity or platform dominance strategy. The article is about individual creator traffic, not Microsoft's business model or earnings potential.",
+          "supporting_article": null
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "AI search features actively reducing publisher traffic, undermining core ad network value and creator monetization",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "ChatGPT's integration into organic search and content discovery creates new revenue opportunities and reinforces AI platform dominance.",
         "haiku_themes": [
-          "AI search cannibalization",
-          "publisher relationship risk",
-          "traffic displacement"
+          "AI search integration",
+          "content discovery monetization",
+          "ChatGPT adoption"
         ]
       },
       "config": {
@@ -173,27 +175,35 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles",
-          "summary": "Japan will revise next summer the timeline for complete decommissioning of the damaged Fukushima nuclear power plant amid delays to the plan for removing the melted debris, the most difficult and demanding part of the decommissioning process.\u00a0 The government will revise the road map to decommissioning as it has emerged that the plant\u2019s operator Tokyo Electric Power Company (TEPCO) and the Japanese authorities may not meet their goal to complete all decommissioning work by 2051, Kyodo news agency",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Redraws-Fukushima-Cleanup-Plan-as-2051-Deadline-Wobbles.html",
+          "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+          "summary": "The current stalemate of \u201cno peace, no war\u201d in the Middle East could escalate if Iran\u2019s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unofficial channels not needing the Strait of Hormuz, bypassing the U.S. blockade in the Gulf of Oman. While the U.S. blockade prevents Iran from exporting its crude oil on large tankers through Hormuz, the Islamic Republic is still slipping fuels and petrochemicals via land and sea ro",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
           "source": "Oilprice",
-          "published": "22 Dec 2026",
-          "sentiment_hint": "bearish"
-        },
-        {
-          "title": "Russia Launches Production at Giant Arctic Gas Field",
-          "summary": "Russia has just launched production from a massive gas field in the Arctic, but output that was previously expected to feed a new pipeline to China will now be used for domestic Russian consumption amid still unresolved disagreements with Beijing over the Power of Siberia 2 pipeline. Russian gas giant Gazprom launched production at the Kharasavey gas field on the Yamal Peninsula in northern Russia in a video link with Russian President Vladimir Putin, who gave the official go-ahead to the projec",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Launches-Production-at-Giant-Arctic-Gas-Field.html",
-          "source": "Oilprice",
-          "published": "22 Dec 2026",
+          "published": "23 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "QatarEnergy Signs LNG Supply Deal with South Korea\u2019s KOGAS",
-          "summary": "QatarEnergy will supply South Korea\u2019s KOGAS with up to 2 million tons per annum (Mtpa) of LNG for three years, starting in 2028, Qatar\u2019s state energy giant said on Tuesday as it looks to boost future sales despite the Hormuz crisis.\u00a0 The LNG volumes to be delivered to KOGAS will be sourced from QatarEnergy Trading\u2019s global LNG portfolio, said the Qatari firm, which has become the single biggest buyer of U.S. LNG volumes this year.\u00a0\u00a0\u00a0 In an extraordinary turn of events, Qatar, the world\u2019s second-",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
+          "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+          "summary": "Oil exports from the Gulf countries were about 22 million barrels per day (bpd) in the middle of December despite a drop in tanker traffic through the Strait of Hormuz, according to Goldman Sachs.\u00a0 The mid-December estimate of oil exports from the entire Middle East region is below the estimated 25 million bpd flows earlier in the month, but flows are still holding up, the investment bank says, as carried by Investinglive. The total estimated Gulf exports are much higher than the observed Hormuz",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
           "source": "Oilprice",
-          "published": "22 Dec 2026",
+          "published": "23 Dec 2026",
+          "sentiment_hint": "bearish"
+        },
+        {
+          "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+          "summary": "Europe\u2019s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe\u2019s gas trading, jumped by 1.7% to top 70 euros per megawatt-hour (MWh) again.\u00a0 At $76.15 (71.295 euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the ",
+          "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
+          "source": "Oilprice",
+          "published": "23 Dec 2026",
+          "sentiment_hint": "bullish"
+        },
+        {
+          "title": "Apollo to buy Shell\u2019s stake in Silicon Ranch for $1.46bn",
+          "summary": "Apollo-managed funds have agreed to purchase Shell's entire equity interest in Silicon Ranch, a US-based developer, for $1.46bn.",
+          "url": "https://www.energymonitor.ai/?p=159469",
+          "source": "Energymonitor",
+          "published": "23 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
@@ -211,14 +221,6 @@
           "source": "Energymonitor",
           "published": "22 Dec 2026",
           "sentiment_hint": "neutral"
-        },
-        {
-          "title": "2026: the year that rewrote the energy security rulebook",
-          "summary": "The Hormuz crisis has changed how governments, companies and households buy and use energy. Many of those changes will stay after the strait reopens, writes Sverre Alvik.",
-          "url": "https://www.energymonitor.ai/features/2026-the-year-that-rewrote-the-energy-security-rulebook/",
-          "source": "Energymonitor",
-          "published": "21 Dec 2026",
-          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
@@ -228,142 +230,169 @@
             "company": "ExxonMobil Corporation",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Hormuz crisis elevates geopolitical energy security concerns, strengthening demand for diversified US LNG exports",
+            "rationale": "Geopolitical tensions in Middle East supporting higher oil prices; supply constraints elevating margins for majors.",
             "key_themes": [
-              "energy security",
-              "LNG demand",
-              "geopolitical risk premium"
+              "Hormuz disruptions",
+              "oil price support",
+              "supply constraints"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 6
+            "supporting_article": [
+              1,
+              3
+            ]
           },
           {
             "ticker": "CVX",
             "company": "Chevron Corporation",
             "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Hormuz disruptions increase strategic value of non-Middle East energy supplies; US LNG positioned to gain share",
+            "conviction": 70,
+            "rationale": "Middle East supply uncertainties and LNG price spikes (\u20ac70/MWh) benefit diversified energy majors with oil/gas portfolios.",
             "key_themes": [
-              "supply diversification",
-              "LNG market share",
-              "energy security"
+              "LNG price strength",
+              "supply disruptions",
+              "portfolio diversification"
             ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
-          },
-          {
-            "ticker": "SHEL",
-            "company": "Shell plc",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Hormuz crisis creates LNG upside but exposure to Arctic gas disruptions and Middle East operations presents offsetting risks",
-            "key_themes": [
-              "LNG opportunity",
-              "geopolitical exposure",
-              "diversification"
-            ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": [
-              2,
-              6
+              3
+            ]
+          },
+          {
+            "ticker": "BP",
+            "company": "BP PLC",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Hormuz tensions and LNG carrier attacks drive energy prices higher, benefiting integrated majors with downstream exposure.",
+            "key_themes": [
+              "LNG volatility",
+              "geopolitical premium",
+              "energy security"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              3
             ]
           },
           {
             "ticker": "TTE",
             "company": "TotalEnergies SE",
-            "sentiment": "neutral",
-            "conviction": 52,
-            "rationale": "Hormuz crisis benefits LNG but limited direct exposure to articles; Fukushima delays may suppress long-term energy demand",
+            "sentiment": "bullish",
+            "conviction": 74,
+            "rationale": "European gas prices surging to \u20ac70+/MWh on LNG supply concerns; TTE's gas operations and European exposure highly favorable.",
             "key_themes": [
-              "LNG tailwinds",
-              "nuclear delays",
-              "energy transition"
+              "European gas crisis",
+              "LNG supply risk",
+              "pricing power"
             ],
-            "time_horizon": "long-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": [
-              1,
-              6
+              3
             ]
           },
           {
-            "ticker": "BP",
-            "company": "BP plc",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Hormuz crisis supports energy security narrative but BP's energy transition focus limits direct LNG upside capture",
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bullish",
+            "conviction": 69,
+            "rationale": "Oil export resilience (22M bpd from Gulf) and elevated LNG prices support strong upstream cash flows and valuations.",
             "key_themes": [
-              "energy security",
-              "energy transition tension",
-              "LNG exposure"
+              "oil price support",
+              "LNG strength",
+              "cash generation"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "SHEL",
+            "company": "Shell PLC",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Divesting Silicon Ranch solar stake signals reduced renewable commitment, while LNG operations benefit from price spikes\u2014offsetting effects.",
+            "key_themes": [
+              "renewable exit",
+              "LNG upside",
+              "portfolio shift"
             ],
             "time_horizon": "medium-term",
             "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
+            "verification_issue": "Rationale partially grounded: Article [4] confirms Silicon Ranch divestment, and [3] supports LNG price spike benefit. However, the claim about 'reduced renewable commitment' is somewhat overstated\u2014the divestment is a single asset sale, not necessarily a strategic renewable exit.",
+            "supporting_article": [
+              4,
+              3
+            ]
           }
         ],
-        "summary": "The Hormuz crisis has fundamentally reshaped energy security priorities globally, creating significant tailwinds for US and non-Middle East LNG producers like XOM and CVX through 2027+. Russia's Arctic production pivot and Japanese nuclear decommissioning delays underscore long-term structural shifts away from nuclear toward hydrocarbons as energy security hedge. Renewable growth (articles 4-5) reflects parallel diversification but does not meaningfully impact near-term oil/gas valuations.",
+        "summary": "Geopolitical escalation in the Middle East, including Iran sanctions, LNG tanker attacks near Hormuz, and reduced traffic through the Strait, is creating a supportive environment for oil and gas majors through supply constraints and elevated commodity prices. European natural gas prices have surged to \u20ac70+/MWh, particularly benefiting European-focused players like TotalEnergies. However, Shell's divestiture from renewables suggests potential strategic hesitation amid energy transition pressures.",
         "risks": [
-          "Hormuz strait resolution could rapidly deflate geopolitical risk premium and energy security-driven LNG demand",
-          "Accelerating renewable energy deployment and AI-driven efficiency reduce long-term hydrocarbon demand trajectory",
-          "Russian Arctic gas domestic redirect limits global LNG supply growth, reducing market share gains for Western producers",
-          "Extended nuclear decommissioning timelines in developed markets could eventually strengthen nuclear renaissance sentiment"
+          "Escalation could trigger broader regional conflict disrupting supplies",
+          "Iran finding alternative export channels reduces blockade impact",
+          "Renewable energy investments outcompeted by depressed clean energy valuations",
+          "Geopolitical risk premium could reverse quickly on ceasefire developments"
         ],
         "sector_sentiment": "bullish",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "XOM and CVX signals cite US LNG export benefits but source articles do not specifically identify ExxonMobil or Chevron as beneficiaries; Article 3 mentions Qatar becoming 'single biggest buyer of U.S. LNG volumes this year' but does not identify which US companies supply this volume",
-            "SHELL signal references 'Arctic gas disruptions' but Article 2 discusses Russia's Arctic gas field launch for domestic use, not Shell's Arctic operations or disruptions",
-            "TTE signal links Fukushima delays to 'suppressing long-term energy demand' but Article 1 only discusses cleanup timeline delays, not energy demand impacts"
+            "SHEL rationale characterizes a single Silicon Ranch divestment as a broader 'reduced renewable commitment' or 'renewable exit'\u2014this is interpretive overreach beyond what the divestment alone demonstrates",
+            "CVX rationale cites LNG price of \u20ac70/MWh but that specific figure is from European gas prices (Article 3), not necessarily reflective of CVX's operational exposure or realized pricing"
           ],
           "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "XOM": 159.02000427246094,
-        "CVX": 208.11000061035156,
-        "SHEL": 97.52999877929688,
-        "TTE": 84.44000244140625,
-        "BP": 43.459999084472656
+        "XOM": 158.31500244140625,
+        "CVX": 208.0800018310547,
+        "BP": 43.20000076293945,
+        "TTE": 84.25,
+        "COP": 135.25999450683594,
+        "SHEL": 97.55000305175781
       },
       "spot_check": {
-        "title": "Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles",
-        "summary": "Japan will revise next summer the timeline for complete decommissioning of the damaged Fukushima nuclear power plant amid delays to the plan for removing the melted debris, the most difficult and demanding part of the decommissioning process.\u00a0 The government will revise the road map to decommissioning as it has emerged that the plant\u2019s operator Tokyo Electric Power Company (TEPCO) and the Japanese authorities may not meet their goal to complete all decommissioning work by 2051, Kyodo news agency",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Redraws-Fukushima-Cleanup-Plan-as-2051-Deadline-Wobbles.html",
+        "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+        "summary": "The current stalemate of \u201cno peace, no war\u201d in the Middle East could escalate if Iran\u2019s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unofficial channels not needing the Strait of Hormuz, bypassing the U.S. blockade in the Gulf of Oman. While the U.S. blockade prevents Iran from exporting its crude oil on large tankers through Hormuz, the Islamic Republic is still slipping fuels and petrochemicals via land and sea ro",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
         "source": "Oilprice",
-        "published": "22 Dec 2026",
-        "sentiment_hint": "bearish",
+        "published": "23 Dec 2026",
+        "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "XOM",
-          "company": "ExxonMobil Corporation",
+          "ticker": "TTE",
+          "company": "TotalEnergies SE",
           "sentiment": "bullish",
-          "conviction": 72,
-          "rationale": "Hormuz crisis elevates geopolitical energy security concerns, strengthening demand for diversified US LNG exports",
+          "conviction": 74,
+          "rationale": "European gas prices surging to \u20ac70+/MWh on LNG supply concerns; TTE's gas operations and European exposure highly favorable.",
           "key_themes": [
-            "energy security",
-            "LNG demand",
-            "geopolitical risk premium"
+            "European gas crisis",
+            "LNG supply risk",
+            "pricing power"
           ],
-          "time_horizon": "medium-term",
+          "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 6
+          "supporting_article": [
+            3
+          ]
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Hormuz crisis elevates geopolitical energy security concerns, strengthening demand for diversified US LNG exports",
+        "haiku_rationale": "European gas prices surging to \u20ac70+/MWh on LNG supply concerns; TTE's gas operations and European exposure highly favorable.",
         "haiku_themes": [
-          "energy security",
-          "LNG demand",
-          "geopolitical risk premium"
+          "European gas crisis",
+          "LNG supply risk",
+          "pricing power"
         ]
       },
       "config": {
@@ -383,44 +412,60 @@
     "Healthcare": {
       "articles": [
         {
-          "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
-          "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-          "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+          "title": "\u2018Tripledemic\u2019 of Flu, Covid and R.S.V. Threatens Americans This Winter",
+          "summary": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.",
+          "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
           "source": "Rss",
           "published": "22 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Senate Confirms Dr. Nicole Saphier as Trump\u2019s Surgeon General",
-          "summary": "As part of a last-minute rush to fill health vacancies, Senate Republicans on Sunday confirmed Dr. Nicole Saphier, a radiologist and former Fox News contributor.",
-          "url": "https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html",
+          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status",
+          "summary": "The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.",
+          "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
           "source": "Rss",
-          "published": "21 Dec 2026",
+          "published": "23 Dec 2026",
           "sentiment_hint": "bullish"
         },
         {
-          "title": "Cancer Research Has Been Disrupted Under Trump",
-          "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration\u2019s push to overhaul science funding.",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+          "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+          "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+          "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
           "source": "Rss",
-          "published": "20 Dec 2026",
+          "published": "22 Dec 2026",
           "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "UNH",
-            "company": "UnitedHealth Group",
-            "sentiment": "bearish",
+            "ticker": "PFE",
+            "company": "Pfizer Inc.",
+            "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Narrowed Medicare/Medicaid eligibility reduces covered lives and revenue from government programs.",
+            "rationale": "Tripledemic scenario drives demand for flu, COVID, and RSV vaccines and treatments",
             "key_themes": [
-              "reduced enrollments",
-              "policy headwinds",
-              "government reimbursement pressure"
+              "vaccine demand",
+              "respiratory disease treatment",
+              "winter season surge"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "MRK",
+            "company": "Merck & Co.",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "RSV vaccine and multiplex respiratory disease portfolio benefit from tripledemic circulation",
+            "key_themes": [
+              "RSV vaccine sales",
+              "respiratory disease management",
+              "vaccine deployment"
+            ],
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 1
@@ -428,119 +473,135 @@
           {
             "ticker": "JNJ",
             "company": "Johnson & Johnson",
-            "sentiment": "bearish",
+            "sentiment": "bullish",
             "conviction": 65,
-            "rationale": "Disrupted cancer research funding threatens pharma pipeline and future oncology revenue growth.",
+            "rationale": "Janssen division benefits from tripledemic demand; consumer health division sees treatment uptick",
             "key_themes": [
-              "research disruption",
-              "funding uncertainty",
-              "oncology pipeline risk"
+              "vaccine portfolio",
+              "diagnostic testing",
+              "consumer health"
             ],
-            "time_horizon": "long-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "LLY",
-            "company": "Eli Lilly",
-            "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Cancer research disruption impacts GLP-1 and oncology programs amid major breakthrough moment.",
-            "key_themes": [
-              "research funding cuts",
-              "pipeline delays",
-              "competitive disadvantage"
-            ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Article [3] discusses cancer research disruption but makes no mention of GLP-1 programs. Analyst conflates cancer research funding pressure with GLP-1 pipeline impact without source support.",
-            "supporting_article": 3
-          },
-          {
-            "ticker": "MRK",
-            "company": "Merck",
-            "sentiment": "bearish",
-            "conviction": 66,
-            "rationale": "Cancer research funding disruption threatens oncology-heavy pipeline and clinical trial continuity.",
-            "key_themes": [
-              "NCI funding pressure",
-              "trial delays",
-              "oncology exposure"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
+            "supporting_article": 1
           },
           {
             "ticker": "TMO",
             "company": "Thermo Fisher Scientific",
-            "sentiment": "bearish",
-            "conviction": 61,
-            "rationale": "Reduced cancer research funding decreases demand for research tools and laboratory services.",
+            "sentiment": "bullish",
+            "conviction": 62,
+            "rationale": "CDC focus on testing and diagnostics elevates demand for molecular and rapid testing platforms",
             "key_themes": [
-              "research tools demand",
-              "funding headwinds",
-              "life sciences exposure"
+              "diagnostic demand",
+              "testing infrastructure",
+              "public health initiatives"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "UNH",
+            "company": "UnitedHealth Group",
+            "sentiment": "bearish",
+            "conviction": 71,
+            "rationale": "Medicaid eligibility restrictions reduce insured population and member base, lowering premium revenue",
+            "key_themes": [
+              "Medicaid membership loss",
+              "reimbursement pressure",
+              "government policy headwind"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 3
+          },
+          {
+            "ticker": "ABBV",
+            "company": "AbbVie Inc.",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "No direct exposure to tripledemic vaccines or Medicaid eligibility changes; limited relevance to articles",
+            "key_themes": [
+              "diversified portfolio",
+              "specialty pharma"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": null
+          },
+          {
+            "ticker": "LLY",
+            "company": "Eli Lilly & Company",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "No significant direct involvement in respiratory vaccines or acute care diagnostics addressed in articles",
+            "key_themes": [
+              "chronic disease focus",
+              "specialty pharma"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": null
           }
         ],
-        "summary": "Healthcare sector faces significant headwinds from policy changes: narrowed Medicare/Medicaid eligibility threatens payer revenues while disrupted cancer research funding creates long-term pipeline risks for major pharma companies. The Trump administration's science funding overhaul presents meaningful near-term uncertainty for research-dependent businesses despite recent oncology breakthroughs.",
+        "summary": "Healthcare sector shows mixed signals: vaccine and diagnostic manufacturers (PFE, MRK, JNJ, TMO) are positioned for near-term gains from the tripledemic scenario and CDC testing initiatives. However, UNH faces material headwinds from Medicaid eligibility restrictions that reduce its insured base. Measles vaccination recovery efforts provide longer-term upside for vaccine manufacturers but require years to implement.",
         "risks": [
-          "Policy reversal or legal challenges to eligibility changes",
-          "Magnitude and duration of research funding cuts unclear",
-          "Surgeon General's regulatory priorities unknown"
+          "Tripledemic severity may fall short of expectations, reducing vaccine/treatment demand",
+          "Medicaid policy changes could face legal challenges or reversals, affecting UNH outlook",
+          "Vaccine production capacity constraints may limit upside capture for manufacturers",
+          "Political uncertainty around public health spending and insurance coverage",
+          "Diagnostic demand spike may be temporary and normalize quickly post-winter"
         ],
-        "sector_sentiment": "bearish",
+        "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "LLY rationale incorrectly links GLP-1 programs to cancer research disruption; source article [3] only addresses cancer research and NCI funding, with no mention of GLP-1 drug development"
-          ],
-          "ungrounded_count": 1
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "UNH": 347.4649963378906,
-        "JNJ": 256.9800109863281,
-        "LLY": 1323.699951171875,
-        "MRK": 138.1999969482422,
-        "TMO": 722.0700073242188
+        "PFE": 26.405000686645508,
+        "MRK": 138.25999450683594,
+        "JNJ": 255.99000549316406,
+        "TMO": 721.3200073242188,
+        "UNH": 347.2835998535156,
+        "ABBV": 290.94000244140625,
+        "LLY": 1328.0550537109375
       },
       "spot_check": {
-        "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
-        "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-        "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+        "title": "\u2018Tripledemic\u2019 of Flu, Covid and R.S.V. Threatens Americans This Winter",
+        "summary": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.",
+        "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
         "source": "Rss",
         "published": "22 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "UNH",
-          "company": "UnitedHealth Group",
-          "sentiment": "bearish",
+          "ticker": "PFE",
+          "company": "Pfizer Inc.",
+          "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Narrowed Medicare/Medicaid eligibility reduces covered lives and revenue from government programs.",
+          "rationale": "Tripledemic scenario drives demand for flu, COVID, and RSV vaccines and treatments",
           "key_themes": [
-            "reduced enrollments",
-            "policy headwinds",
-            "government reimbursement pressure"
+            "vaccine demand",
+            "respiratory disease treatment",
+            "winter season surge"
           ],
-          "time_horizon": "medium-term",
+          "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
           "supporting_article": 1
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "Narrowed Medicare/Medicaid eligibility reduces covered lives and revenue from government programs.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Tripledemic scenario drives demand for flu, COVID, and RSV vaccines and treatments",
         "haiku_themes": [
-          "reduced enrollments",
-          "policy headwinds",
-          "government reimbursement pressure"
+          "vaccine demand",
+          "respiratory disease treatment",
+          "winter season surge"
         ]
       },
       "config": {
@@ -560,28 +621,28 @@
     "Finance": {
       "articles": [
         {
-          "title": "Americans Splurged While Holiday Shopping, Despite Economic Pressures",
-          "summary": "Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.",
-          "url": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
+          "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
+          "summary": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
           "source": "Rss",
-          "published": "22 Dec 2026",
-          "sentiment_hint": "neutral"
+          "published": "23 Dec 2026",
+          "sentiment_hint": "bearish"
         },
         {
-          "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
-          "summary": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
-          "url": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
+          "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
+          "summary": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
+          "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
           "source": "Rss",
-          "published": "22 Dec 2026",
-          "sentiment_hint": "bullish"
+          "published": "23 Dec 2026",
+          "sentiment_hint": "bearish"
         },
         {
-          "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-          "summary": "Legislation awaiting President Trump\u2019s approval would make it harder for countries to buy advanced American technology.",
-          "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+          "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
+          "summary": "What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration\u2019s retribution campaign?",
+          "url": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
           "source": "Rss",
-          "published": "22 Dec 2026",
-          "sentiment_hint": "neutral"
+          "published": "23 Dec 2026",
+          "sentiment_hint": "bearish"
         },
         {
           "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -611,124 +672,162 @@
       "analysis": {
         "signals": [
           {
-            "ticker": "MA",
-            "company": "Mastercard Inc.",
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
             "sentiment": "bullish",
-            "conviction": 82,
-            "rationale": "U.S. retail sales grew 5.7% YoY during holiday season, exceeding Mastercard's expectations, signaling strong consumer spending.",
+            "conviction": 72,
+            "rationale": "Elevated inflation (3.8% PCE) supports net interest margins and lending spreads for large banks.",
             "key_themes": [
-              "consumer spending",
-              "holiday retail strength",
-              "payment volume growth"
+              "inflation persistence",
+              "net interest margin expansion",
+              "wealth management"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 1
           },
           {
-            "ticker": "V",
-            "company": "Visa Inc.",
+            "ticker": "BAC",
+            "company": "Bank of America",
             "sentiment": "bullish",
-            "conviction": 80,
-            "rationale": "Strong holiday retail sales growth of 5.7% benefits payment processors through increased transaction volumes and consumer spending.",
+            "conviction": 68,
+            "rationale": "Higher inflation supports NIM expansion; market volatility from AI sell-off may drive advisory fees.",
             "key_themes": [
-              "consumer spending",
-              "holiday retail strength",
-              "payment volume growth"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": "Rationale is logically sound based on Article 1, but Visa is not mentioned in source articles. The inference about payment processors benefiting from retail growth is reasonable but not explicitly stated.",
-            "supporting_article": 1
-          },
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase & Co.",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Record corporate profits and strong consumer spending support financial services, but tech selloff and AI uncertainty create headwinds.",
-            "key_themes": [
-              "corporate profits",
-              "consumer spending",
-              "AI sector volatility"
+              "inflation support",
+              "trading revenue opportunity",
+              "wealth management"
             ],
             "time_horizon": "medium-term",
             "verified": true,
-            "verification_issue": "Article 2 mentions 'record corporate profits' and Articles 4-6 cover AI sector volatility. However, no source article explicitly connects these factors to JPMorgan Chase specifically.",
-            "supporting_article": 2
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
           },
           {
-            "ticker": "BRK-B",
-            "company": "Berkshire Hathaway Inc.",
+            "ticker": "GS",
+            "company": "Goldman Sachs",
             "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Mixed signals from strong consumer spending offset by broad market selloff in tech/AI infrastructure sector causing portfolio uncertainty.",
+            "conviction": 55,
+            "rationale": "Mixed signals: inflation supports lending but market disruption from AI rout may reduce M&A and capital markets activity.",
             "key_themes": [
+              "inflation headwind",
               "market volatility",
-              "consumer spending",
-              "AI sector weakness"
+              "capital markets uncertainty"
             ],
             "time_horizon": "short-term",
             "verified": true,
-            "verification_issue": "Articles support consumer spending (Article 1) and AI sector weakness (Articles 4-6), but Berkshire Hathaway is not mentioned in any source article, making the specific application speculative.",
-            "supporting_article": 2
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "neutral",
+            "conviction": 54,
+            "rationale": "Wealth management benefits from inflation but equity market turmoil from AI sell-off pressures trading and advisory revenues.",
+            "key_themes": [
+              "inflation support",
+              "market volatility",
+              "wealth management"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
+          },
+          {
+            "ticker": "V",
+            "company": "Visa",
+            "sentiment": "bearish",
+            "conviction": 65,
+            "rationale": "Market rout and potential economic slowdown from AI disruption may reduce transaction volumes and payment growth.",
+            "key_themes": [
+              "market volatility",
+              "economic uncertainty",
+              "transaction volume risk"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard",
+            "sentiment": "bearish",
+            "conviction": 63,
+            "rationale": "Broad equity sell-off and market uncertainty may suppress consumer spending and cross-border transaction growth.",
+            "key_themes": [
+              "market volatility",
+              "consumer spending risk",
+              "economic slowdown"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
           }
         ],
-        "summary": "Payment processors (Visa, Mastercard) show strong bullish signals from robust holiday retail sales growth exceeding expectations, benefiting from resilient consumer spending despite economic pressures. Financial institutions face mixed signals as record corporate profits are offset by significant AI sector volatility triggered by DeepSeek concerns, creating near-term uncertainty. The finance sector outlook remains cautiously constructive for payment-focused businesses but guarded for broader financial services exposed to tech sector volatility.",
+        "summary": "Financial services face mixed signals amid elevated inflation (3.8% PCE) supporting banking margins, offset by significant market disruption from the DeepSeek AI rout. Large-cap banks (JPM, BAC) benefit from NIM expansion and trading opportunities, but payment processors (V, MA) face near-term headwinds from equity volatility and reduced consumer activity. Market uncertainty and potential economic slowdown present near-term risks to cyclical financial sectors.",
         "risks": [
-          "AI sector selloff contagion spreading to broader financial markets and investor sentiment",
-          "Economic pressure on consumer spending may not sustain beyond holiday season",
-          "U.S. AI chip restrictions could impact global financial flows and market dynamics",
-          "Market panic from DeepSeek disruption may persist and deepen"
+          "Persistent market volatility from AI sector repricing could extend equity selloff and reduce transaction volumes",
+          "If inflation moderates faster than expected, NIM expansion benefits for banks may reverse",
+          "Economic slowdown triggered by tech disruption could reduce lending demand and M&A activity",
+          "Risk-off sentiment may drive capital away from equities into fixed income, pressuring trading revenues"
         ],
         "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "MA signal is well-grounded in Article 1 with direct data support",
-            "V signal lacks explicit mention in sources; benefit to payment processors is inferred rather than stated",
-            "JPM signal combines data from multiple articles but does not establish clear connection to JPMorgan Chase specifically",
-            "BRK-B signal uses general market themes without company-specific evidence from source materials"
-          ],
+          "overall_reliability": "high",
+          "flags": [],
           "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "MA": 667.1649780273438,
-        "V": 438.0950012207031,
-        "JPM": 305.3599853515625,
-        "BRK-B": 582.625
+        "JPM": 307.6600036621094,
+        "BAC": 46.60499954223633,
+        "GS": 810.4500122070312,
+        "MS": 166.92999267578125,
+        "V": 440.864990234375,
+        "MA": 671.9749755859375
       },
       "spot_check": {
-        "title": "Americans Splurged While Holiday Shopping, Despite Economic Pressures",
-        "summary": "Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.",
-        "url": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
+        "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
+        "summary": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+        "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
         "source": "Rss",
-        "published": "22 Dec 2026",
-        "sentiment_hint": "neutral",
+        "published": "23 Dec 2026",
+        "sentiment_hint": "bearish",
         "related_signal": {
-          "ticker": "MA",
-          "company": "Mastercard Inc.",
+          "ticker": "JPM",
+          "company": "JPMorgan Chase",
           "sentiment": "bullish",
-          "conviction": 82,
-          "rationale": "U.S. retail sales grew 5.7% YoY during holiday season, exceeding Mastercard's expectations, signaling strong consumer spending.",
+          "conviction": 72,
+          "rationale": "Elevated inflation (3.8% PCE) supports net interest margins and lending spreads for large banks.",
           "key_themes": [
-            "consumer spending",
-            "holiday retail strength",
-            "payment volume growth"
+            "inflation persistence",
+            "net interest margin expansion",
+            "wealth management"
           ],
-          "time_horizon": "short-term",
+          "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
           "supporting_article": 1
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "U.S. retail sales grew 5.7% YoY during holiday season, exceeding Mastercard's expectations, signaling strong consumer spending.",
+        "haiku_rationale": "Elevated inflation (3.8% PCE) supports net interest margins and lending spreads for large banks.",
         "haiku_themes": [
-          "consumer spending",
-          "holiday retail strength",
-          "payment volume growth"
+          "inflation persistence",
+          "net interest margin expansion",
+          "wealth management"
         ]
       },
       "config": {
