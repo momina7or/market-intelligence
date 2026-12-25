@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-24",
-  "run_time": "2026-12-24T14:38:40.426725Z",
+  "run_date": "2026-12-25",
+  "run_time": "2026-12-25T14:31:06.664697Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,141 +29,143 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
-          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
+          "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
+          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
           "source": "Theverge",
-          "published": "24 Dec 2026",
+          "published": "25 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "source": "Theverge",
+          "published": "25 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
+          "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
+          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "source": "Theverge",
+          "published": "25 Dec 2026",
           "sentiment_hint": "bearish"
-        },
-        {
-          "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-          "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]",
-          "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-          "source": "Theverge",
-          "published": "24 Dec 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-          "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses [&#8230;]",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-          "source": "Theverge",
-          "published": "24 Dec 2026",
-          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
-            "ticker": "META",
-            "company": "Meta Platforms Inc.",
-            "sentiment": "bearish",
-            "conviction": 82,
-            "rationale": "Legal headwinds mounting: copyright lawsuit over AI training data and Dutch court ban on smart glasses sales due to GDPR violations.",
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's organic traffic generation capability threatens Google Search; accelerates AI monetization urgency for Google's LLM products.",
             "key_themes": [
-              "regulatory risk",
-              "copyright litigation",
-              "privacy violations",
-              "hardware sales halt"
+              "AI search disruption",
+              "organic traffic displacement",
+              "AI monetization"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": [
-              4,
-              6
-            ]
-          },
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "ChatGPT's dominance in AI recommendations (Article 2) positions Google's Search and AI products as competitive alternatives with significant market opportunity.",
-            "key_themes": [
-              "AI search integration",
-              "organic traffic monetization",
-              "competitive positioning"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article 2 describes ChatGPT (OpenAI product) recommending content, not Google Search or Google's AI products. The rationale misinterprets this as evidence of competitive opportunity for Google when the article actually demonstrates ChatGPT's effectiveness as a traffic driver.",
             "supporting_article": 2
           },
           {
             "ticker": "MSFT",
             "company": "Microsoft Corporation",
             "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "ChatGPT's expanding role as traffic driver and content recommendation engine strengthens OpenAI partnership value and enterprise AI adoption momentum.",
+            "conviction": 68,
+            "rationale": "ChatGPT demonstrating strong organic reach and user trust; validates Microsoft's OpenAI investment thesis and competitive moat.",
             "key_themes": [
-              "AI productivity tools",
-              "enterprise integration",
-              "market adoption"
+              "AI adoption acceleration",
+              "ChatGPT utility validation",
+              "enterprise AI demand"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 2
+          },
+          {
+            "ticker": "META",
+            "company": "Meta Platforms Inc.",
+            "sentiment": "neutral",
+            "conviction": 35,
+            "rationale": "Article on Instagram head's personal content is not material to business fundamentals; no meaningful investment signal generated.",
+            "key_themes": [
+              "leadership profile"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "NVDA",
+            "company": "NVIDIA Corporation",
+            "sentiment": "neutral",
+            "conviction": 25,
+            "rationale": "Article focuses on CEO governance issues rather than product demand or AI infrastructure growth; limited direct financial impact.",
+            "key_themes": [
+              "corporate governance",
+              "leadership"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
           }
         ],
-        "summary": "AI tools are reshaping digital ecosystems with ChatGPT emerging as a primary traffic source (Articles 2-3), benefiting Microsoft and Google's AI-integrated products. However, Meta faces significant regulatory and legal risks from copyright litigation and GDPR enforcement (Articles 4,6), which could impair its AI monetization strategy. The sector shows strong AI momentum offset by intensifying privacy/IP compliance pressures.",
+        "summary": "AI infrastructure and applications are becoming increasingly central to competitive positioning, with ChatGPT's organic reach demonstrating real user value and threatening traditional search monetization models. Microsoft and OpenAI's partnership is validating at scale, while Alphabet faces pressure to accelerate AI search product integration. The broader Tech sector remains bullish on AI adoption, though near-term volatility around individual company governance and execution risk persists.",
         "risks": [
-          "regulatory crackdown on AI training data practices",
-          "copyright litigation expanding to other AI developers",
-          "GDPR enforcement setting precedent for hardware privacy requirements",
-          "shifting traffic patterns away from traditional search to AI assistants"
+          "ChatGPT/OpenAI competition may intensify faster than anticipated",
+          "AI regulation could limit monetization opportunities",
+          "Semiconductor supply constraints amid AI demand surge",
+          "Execution risk on AI product launches"
         ],
         "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "GOOGL signal misrepresents Article 2: The article shows ChatGPT driving traffic, not Google products gaining competitive advantage. This is actually evidence of competitive pressure on Google, not opportunity.",
-            "GOOGL rationale confuses cause and effect: ChatGPT's dominance as described in Article 2 suggests OpenAI/MSFT strength, not Google positioning."
-          ],
-          "ungrounded_count": 1
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "META": 738.8300170898438,
-        "GOOGL": 291.864990234375,
-        "MSFT": 463.875
+        "GOOGL": 292.9100036621094,
+        "MSFT": 466.6300048828125,
+        "META": 736.8900146484375,
+        "NVDA": 141.8300018310547
       },
       "spot_check": {
-        "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
-        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-        "source": "Theverge",
-        "published": "24 Dec 2026",
-        "sentiment_hint": "bearish",
+        "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
+        "summary": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? \n\n You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever clipboard trick, or a mechanic in an old game. Until recently, finding out meant months of learning disassemblers and reading assembly code. A new open-source project called REA changes that. It has earned more than 430,000 stars on GitHub, and in this guide ",
+        "url": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
+        "source": "Feedburner",
+        "published": "05 Nov 2026",
+        "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "META",
-          "company": "Meta Platforms Inc.",
-          "sentiment": "bearish",
-          "conviction": 82,
-          "rationale": "Legal headwinds mounting: copyright lawsuit over AI training data and Dutch court ban on smart glasses sales due to GDPR violations.",
+          "ticker": "GOOGL",
+          "company": "Alphabet Inc.",
+          "sentiment": "bullish",
+          "conviction": 72,
+          "rationale": "ChatGPT's organic traffic generation capability threatens Google Search; accelerates AI monetization urgency for Google's LLM products.",
           "key_themes": [
-            "regulatory risk",
-            "copyright litigation",
-            "privacy violations",
-            "hardware sales halt"
+            "AI search disruption",
+            "organic traffic displacement",
+            "AI monetization"
           ],
           "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": [
-            4,
-            6
-          ]
+          "supporting_article": 2
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "Legal headwinds mounting: copyright lawsuit over AI training data and Dutch court ban on smart glasses sales due to GDPR violations.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "ChatGPT's organic traffic generation capability threatens Google Search; accelerates AI monetization urgency for Google's LLM products.",
         "haiku_themes": [
-          "regulatory risk",
-          "copyright litigation",
-          "privacy violations",
-          "hardware sales halt"
+          "AI search disruption",
+          "organic traffic displacement",
+          "AI monetization"
         ]
       },
       "config": {
@@ -183,27 +185,27 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-          "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Morningstar counts as including SpaceX, will spend about $900 billion on capex this year, and 2026 is \"the first year in aggregate that operating cash flow doesn't fund all the capex,\" Janus Henderson's Jonathan Cofsky told Morningstar.\u00a0 Cloud backlogs at Amazon, Microsoft, Alphabet and Oracle have reached nea",
-          "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+          "title": "Japan\u2019s Nuclear Comeback Is Running Out of Time",
+          "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government\u2019s plans for broader decarbonisation. However, several challenges could prevent Japan from reaching its green transition targets unless it doubles down on its efforts to accelerate the shift.\u00a0 In its Seventh Strategic Energy Plan from 2025, Japan set a goal for renewable energy to account for 40 to 50 per cent of electricity generation and fo",
+          "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
           "source": "Oilprice",
           "published": "24 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
-          "summary": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping prices. In late October, the price of a ton of LNG in Asia surged past $30 per mmBtu for the first time since the end of 2022 amid reports about LNG carriers becoming targets of attacks in the Strait of Hormuz and the Red Sea. This price level dampened demand for liquefied gas in th",
-          "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+          "title": "These Zombie Energy Projects Are Rising From the Dead",
+          "summary": "Over the course of the global clean energy transition, we\u2019ve been promised many silver-bullet solutions that were supposed to save the world and the climate, from nuclear fusion to algal biofuels to green hydrogen. As of today, none of those panaceas have materialized. Some are still in the pipeline, inching ever closer to scientific and economic viability, while others have been lost to the sands of time. Many megaprojects are somewhere in between: projects that were once supposed to serve as o",
+          "url": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
           "source": "Oilprice",
-          "published": "23 Dec 2026",
-          "sentiment_hint": "bullish"
+          "published": "24 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "LNG Glut Pushed Back as Qatar\u2019s Export Disruptions Drag Into 2027",
-          "summary": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a year of a tight global LNG market, with European and Asian prices doubling from last year. While crude oil flows through the Strait of Hormuz have recovered since September to nearly pre-war levels, LN",
-          "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+          "title": "Syria\u2019s Energy Comeback Threatens Russia\u2019s Middle Eastern Ambitions",
+          "summary": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria\u2019s oil, gas, and power infrastructure following the removal of Bashar al-Assad in December 2025 that was catalysed by the West. Rather than filling the resultant power vacuum with another Iraq-style occupation or any approximation of that, the West has instead opted for a reconstruction model fronted by powerful Arab states,",
+          "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
           "source": "Oilprice",
-          "published": "23 Dec 2026",
+          "published": "24 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
@@ -235,171 +237,105 @@
         "signals": [
           {
             "ticker": "TTE",
-            "company": "TotalEnergies",
+            "company": "TotalEnergies SE",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Qatar's LNG export disruptions extending into 2027 support tight market dynamics and pricing strength for major LNG producers.",
+            "rationale": "EDF partnership with Petrobras on Brazilian wind farm expands TTE's renewable energy portfolio in high-growth markets.",
             "key_themes": [
-              "LNG supply constraints",
-              "geopolitical disruption",
-              "pricing support"
+              "renewable energy expansion",
+              "Brazil growth",
+              "clean energy transition"
             ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "SHEL",
-            "company": "Shell",
-            "sentiment": "bullish",
-            "conviction": 70,
-            "rationale": "Strait of Hormuz shipping threats and LNG supply disruptions benefit incumbent LNG exporters with established infrastructure.",
-            "key_themes": [
-              "LNG premium pricing",
-              "supply disruption",
-              "geopolitical risk premium"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Article [5] describes a partnership between Petrobras and EDF (not TotalEnergies/TTE). The rationale incorrectly attributes this wind farm partnership to TTE's portfolio expansion. EDF is a separate French energy company.",
+            "supporting_article": null
           },
           {
             "ticker": "COP",
             "company": "ConocoPhillips",
             "sentiment": "neutral",
             "conviction": 45,
-            "rationale": "LNG supply tightness supportive, but $320B new LNG capex investments pose medium-term oversupply risk post-2027.",
+            "rationale": "Syria reconstruction creates potential upstream opportunities, but geopolitical risks and timeframe uncertainty limit conviction.",
             "key_themes": [
-              "LNG supply/demand balance",
-              "future capacity growth",
-              "pricing pressure risk"
+              "Middle East geopolitical shift",
+              "infrastructure rebuilding",
+              "upstream opportunities"
             ],
             "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron",
-            "sentiment": "neutral",
-            "conviction": 48,
-            "rationale": "Current LNG market tightness provides near-term support, but massive $320B investment boom threatens profitability via oversupply.",
-            "key_themes": [
-              "LNG glut fears",
-              "capex cycle risk",
-              "medium-term headwinds"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "XOM",
-            "company": "ExxonMobil",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "AI data center capex uncertainty (Article 1) creates gas demand volatility; offsetting tight LNG market supports near-term prices.",
-            "key_themes": [
-              "AI energy demand uncertainty",
-              "gas market dynamics",
-              "long-term demand risk"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "BP",
-            "company": "BP",
-            "sentiment": "neutral",
-            "conviction": 52,
-            "rationale": "Competing LNG projects amid oversupply investment boom limit upside; near-term tight market provides temporary relief.",
-            "key_themes": [
-              "LNG competition",
-              "capex discipline needed",
-              "margin pressure ahead"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
+            "supporting_article": 3
           },
           {
             "ticker": "SLB",
-            "company": "Schlumberger",
-            "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "Energy transition acceleration (Articles 4-6 show major renewable capacity buildout) reduces long-term E&P services demand.",
+            "company": "Schlumberger Limited",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Syria energy infrastructure rebuilding may eventually drive oilfield services demand, but timing and execution remain unclear.",
             "key_themes": [
-              "renewable energy growth",
-              "energy transition",
-              "structural demand decline"
+              "Middle East reconstruction",
+              "oilfield services potential",
+              "long-term opportunity"
             ],
             "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 4
+            "supporting_article": 3
           }
         ],
-        "summary": "Oil & gas majors face a bifurcated outlook: near-term LNG market tightness from geopolitical disruptions supports TTE and SHEL pricing power through 2027, but a $320B investment boom threatens a glut post-2027. Simultaneously, AI data center energy demand remains uncertain while renewable energy capacity is rapidly scaling (2+ GW projects announced), creating long-term structural headwinds for traditional E&P. Oilfield services faces secular decline as the energy transition accelerates.",
+        "summary": "The energy sector faces accelerating clean energy transition headwinds, with renewables and wind projects gaining commercial momentum globally while nuclear ambitions face implementation challenges. Integrated energy majors show limited direct exposure to these articles; only TotalEnergies' renewable partnerships offer meaningful bullish signals. Geopolitical shifts in Syria present speculative upstream opportunities for oil & gas companies, but execution risks remain substantial.",
         "risks": [
-          "LNG oversupply materializing faster than expected",
-          "AI capex disappointing, reducing future gas demand",
-          "accelerating energy transition eroding hydrocarbon demand",
-          "geopolitical disruptions reversing faster than anticipated",
-          "new LNG projects delivering ahead of schedule",
-          "renewable energy cost curves improving faster than consensus"
+          "Accelerating renewable energy displacement of traditional oil & gas demand",
+          "Syria geopolitical instability and execution risks on infrastructure projects",
+          "Clean energy projects' commercial viability challenges despite investment momentum",
+          "Long timeframes for new upstream opportunities to generate meaningful returns",
+          "Energy transition policy risks affecting traditional hydrocarbon investments"
         ],
         "sector_sentiment": "bearish",
         "verification": {
-          "overall_reliability": "high",
-          "flags": [],
-          "ungrounded_count": 0
+          "overall_reliability": "medium",
+          "flags": [
+            "TTE signal contains a factual error: EDF-Petrobras wind farm partnership is not a TotalEnergies project. EDF is an independent French utility company.",
+            "The rationale conflates two different companies (EDF and TotalEnergies) that happen to both be European energy firms but have distinct operations."
+          ],
+          "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "TTE": 84.4220962524414,
-        "SHEL": 97.93000030517578,
-        "COP": 136.43490600585938,
-        "CVX": 209.5,
-        "XOM": 159.72000122070312,
-        "BP": 43.290000915527344,
-        "SLB": 46.53499984741211
+        "TTE": 84.91999816894531,
+        "COP": 136.24000549316406,
+        "SLB": 47.029998779296875
       },
       "spot_check": {
-        "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-        "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Morningstar counts as including SpaceX, will spend about $900 billion on capex this year, and 2026 is \"the first year in aggregate that operating cash flow doesn't fund all the capex,\" Janus Henderson's Jonathan Cofsky told Morningstar.\u00a0 Cloud backlogs at Amazon, Microsoft, Alphabet and Oracle have reached nea",
-        "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+        "title": "Japan\u2019s Nuclear Comeback Is Running Out of Time",
+        "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government\u2019s plans for broader decarbonisation. However, several challenges could prevent Japan from reaching its green transition targets unless it doubles down on its efforts to accelerate the shift.\u00a0 In its Seventh Strategic Energy Plan from 2025, Japan set a goal for renewable energy to account for 40 to 50 per cent of electricity generation and fo",
+        "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
         "source": "Oilprice",
         "published": "24 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
           "ticker": "TTE",
-          "company": "TotalEnergies",
+          "company": "TotalEnergies SE",
           "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Qatar's LNG export disruptions extending into 2027 support tight market dynamics and pricing strength for major LNG producers.",
+          "rationale": "EDF partnership with Petrobras on Brazilian wind farm expands TTE's renewable energy portfolio in high-growth markets.",
           "key_themes": [
-            "LNG supply constraints",
-            "geopolitical disruption",
-            "pricing support"
+            "renewable energy expansion",
+            "Brazil growth",
+            "clean energy transition"
           ],
-          "time_horizon": "medium-term",
-          "verified": true,
-          "verification_issue": null,
-          "supporting_article": 3
+          "time_horizon": "long-term",
+          "verified": false,
+          "verification_issue": "Article [5] describes a partnership between Petrobras and EDF (not TotalEnergies/TTE). The rationale incorrectly attributes this wind farm partnership to TTE's portfolio expansion. EDF is a separate French energy company.",
+          "supporting_article": null
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Qatar's LNG export disruptions extending into 2027 support tight market dynamics and pricing strength for major LNG producers.",
+        "haiku_rationale": "EDF partnership with Petrobras on Brazilian wind farm expands TTE's renewable energy portfolio in high-growth markets.",
         "haiku_themes": [
-          "LNG supply constraints",
-          "geopolitical disruption",
-          "pricing support"
+          "renewable energy expansion",
+          "Brazil growth",
+          "clean energy transition"
         ]
       },
       "config": {
@@ -450,11 +386,11 @@
             "company": "Pfizer Inc.",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Tripledemic threat increases demand for flu, COVID, and RSV vaccines and treatments",
+            "rationale": "Tripledemic scenario drives near-term demand for flu, COVID, and RSV vaccines and treatments.",
             "key_themes": [
               "vaccine demand",
-              "respiratory disease treatment",
-              "winter season"
+              "respiratory illness treatment",
+              "winter seasonality"
             ],
             "time_horizon": "short-term",
             "verified": true,
@@ -466,43 +402,46 @@
             "company": "Merck & Co.",
             "sentiment": "bullish",
             "conviction": 68,
-            "rationale": "RSV vaccine and measles immunization initiatives create near-term revenue opportunities",
+            "rationale": "RSV vaccine portfolio positioned to benefit from tripledemic awareness and CDC focus on testing/treatment.",
             "key_themes": [
               "RSV vaccine sales",
-              "measles elimination strategy",
-              "vaccination programs"
+              "respiratory illness vaccines",
+              "preventive care"
             ],
             "time_horizon": "short-term",
             "verified": true,
-            "verification_issue": "Partial support: Article [2] mentions measles elimination strategy, but Article [1] does not specifically identify Merck as RSV vaccine provider or quantify RSV revenue opportunity",
-            "supporting_article": 2
+            "verification_issue": null,
+            "supporting_article": 1
           },
           {
             "ticker": "JNJ",
             "company": "Johnson & Johnson",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Janssen division benefits from tripledemic demand; broader vaccine and treatment portfolio expansion",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Diversified portfolio benefits modestly from vaccine demand but Medicaid eligibility cuts offset gains.",
             "key_themes": [
-              "vaccine demand",
-              "respiratory treatments",
-              "public health initiatives"
+              "vaccine exposure",
+              "Medicaid coverage reduction",
+              "mixed signals"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
             "verified": true,
-            "verification_issue": "Partial support: Tripledemic demand is established in Article [1], but no specific mention of Janssen division or JNJ's vaccine/treatment portfolio in provided articles",
-            "supporting_article": 1
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              3
+            ]
           },
           {
             "ticker": "UNH",
             "company": "UnitedHealth Group",
             "sentiment": "bearish",
             "conviction": 74,
-            "rationale": "Medicare/Medicaid eligibility restrictions reduce insured population and medical services demand significantly",
+            "rationale": "Medicaid eligibility narrowing reduces covered lives and revenue; legal immigrant disenrollment pressures margins.",
             "key_themes": [
-              "insurance eligibility cuts",
-              "reduced patient base",
-              "policy headwind"
+              "Medicaid coverage contraction",
+              "member losses",
+              "revenue headwinds"
             ],
             "time_horizon": "medium-term",
             "verified": true,
@@ -510,15 +449,29 @@
             "supporting_article": 3
           },
           {
+            "ticker": "ABBV",
+            "company": "AbbVie Inc.",
+            "sentiment": "neutral",
+            "conviction": 48,
+            "rationale": "Limited direct exposure to tripledemic or Medicaid policy changes; monitoring for indirect healthcare access impacts.",
+            "key_themes": [
+              "healthcare policy uncertainty"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale claims 'limited direct exposure' but provides no substantive connection to source articles; the claim is non-falsifiable and not grounded in evidence",
+            "supporting_article": null
+          },
+          {
             "ticker": "TMO",
             "company": "Thermo Fisher Scientific",
             "sentiment": "bullish",
-            "conviction": 61,
-            "rationale": "Tripledemic drives testing demand for flu, COVID, and RSV diagnostics and lab services",
+            "conviction": 65,
+            "rationale": "CDC emphasis on testing and diagnostics for tripledemic drives demand for lab/diagnostic products and supplies.",
             "key_themes": [
-              "diagnostic testing",
-              "tripledemic impact",
-              "lab volume increase"
+              "diagnostic testing demand",
+              "tripledemic response",
+              "testing infrastructure"
             ],
             "time_horizon": "short-term",
             "verified": true,
@@ -526,29 +479,30 @@
             "supporting_article": 1
           }
         ],
-        "summary": "Healthcare sector shows mixed signals: vaccine and diagnostic manufacturers (PFE, MRK, JNJ, TMO) face tailwinds from respiratory disease threats and public health initiatives, but insurers like UNH face significant headwinds from policy-driven Medicare/Medicaid eligibility restrictions. The tripledemic creates near-term revenue opportunities while healthcare access policy shifts present medium-term structural concerns.",
+        "summary": "Healthcare sector faces mixed signals: tripledemic (flu, COVID, RSV) creates near-term tailwinds for vaccine and diagnostic companies (PFE, MRK, TMO), while Medicaid eligibility restrictions pose structural headwinds for payers and healthcare access (UNH). The CDC's focus on testing over vaccination campaigns benefits diagnostics players but raises questions about vaccination uptake.",
         "risks": [
-          "Policy uncertainty around Medicare/Medicaid could affect broader sector",
-          "Vaccine hesitancy trends may limit adoption despite CDC campaigns",
-          "Healthcare reimbursement pressures could compress margins"
+          "Medicaid policy reversal could reduce beneficiary cuts",
+          "vaccine uptake lower than expected if CDC campaign ineffective",
+          "economic recession reduces healthcare spending",
+          "political uncertainty on healthcare eligibility rules continues"
         ],
         "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "MRK signal attributes RSV vaccine sales opportunity to Merck, but no article confirms Merck manufactures/markets RSV vaccines",
-            "JNJ signal references 'Janssen division' benefits and 'broader vaccine and treatment portfolio expansion' without supporting evidence in provided articles",
-            "Articles do not contain company-specific revenue opportunity quantifications for any signals"
+            "ABBV signal lacks substantive grounding\u2014rationale is a placeholder claim about 'monitoring' without connecting to specific article evidence",
+            "TMO rationale accurately reflects Article 1's statement that 'CDC public service campaigns are focusing on testing and treatment,' supporting the diagnostic testing demand thesis"
           ],
-          "ungrounded_count": 0
+          "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "PFE": 26.514999389648438,
-        "MRK": 138.3300018310547,
-        "JNJ": 257.239990234375,
-        "UNH": 348.5,
-        "TMO": 722.6699829101562
+        "PFE": 26.709999084472656,
+        "MRK": 138.86000061035156,
+        "JNJ": 257.760009765625,
+        "UNH": 350.3500061035156,
+        "ABBV": 292.6199951171875,
+        "TMO": 728.27001953125
       },
       "spot_check": {
         "title": "\u2018Tripledemic\u2019 of Flu, Covid and R.S.V. Threatens Americans This Winter",
@@ -562,11 +516,11 @@
           "company": "UnitedHealth Group",
           "sentiment": "bearish",
           "conviction": 74,
-          "rationale": "Medicare/Medicaid eligibility restrictions reduce insured population and medical services demand significantly",
+          "rationale": "Medicaid eligibility narrowing reduces covered lives and revenue; legal immigrant disenrollment pressures margins.",
           "key_themes": [
-            "insurance eligibility cuts",
-            "reduced patient base",
-            "policy headwind"
+            "Medicaid coverage contraction",
+            "member losses",
+            "revenue headwinds"
           ],
           "time_horizon": "medium-term",
           "verified": true,
@@ -574,11 +528,11 @@
           "supporting_article": 3
         },
         "haiku_sentiment": "bearish",
-        "haiku_rationale": "Medicare/Medicaid eligibility restrictions reduce insured population and medical services demand significantly",
+        "haiku_rationale": "Medicaid eligibility narrowing reduces covered lives and revenue; legal immigrant disenrollment pressures margins.",
         "haiku_themes": [
-          "insurance eligibility cuts",
-          "reduced patient base",
-          "policy headwind"
+          "Medicaid coverage contraction",
+          "member losses",
+          "revenue headwinds"
         ]
       },
       "config": {
@@ -598,27 +552,27 @@
     "Finance": {
       "articles": [
         {
-          "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-          "summary": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
-          "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+          "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+          "summary": "McCain Foods, the world\u2019s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+          "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
           "source": "Rss",
-          "published": "24 Dec 2026",
-          "sentiment_hint": "bullish"
+          "published": "25 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "Have You Found These Features in Your Phone\u2019s Web Browser?",
-          "summary": "Google Chrome and Apple\u2019s Safari have gained new skills in recent updates, but you need to know where to look for them.",
-          "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+          "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+          "summary": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+          "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
           "source": "Rss",
-          "published": "24 Dec 2026",
-          "sentiment_hint": "bullish"
+          "published": "25 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-          "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+          "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+          "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+          "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
           "source": "Rss",
-          "published": "24 Dec 2026",
+          "published": "25 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
@@ -652,45 +606,61 @@
             "ticker": "JPM",
             "company": "JPMorgan Chase",
             "sentiment": "bullish",
-            "conviction": 62,
-            "rationale": "Financial services benefit from market volatility and potential M&A activity amid tech sector turbulence.",
+            "conviction": 72,
+            "rationale": "Geopolitical tensions in Europe and energy infrastructure concerns drive M&A and advisory opportunities for major investment banks.",
             "key_themes": [
-              "market volatility",
-              "advisory opportunities",
-              "risk management"
+              "geopolitical risk",
+              "M&A activity",
+              "defense spending"
             ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "Rationale claims 'financial services benefit from market volatility and M&A activity amid tech sector turbulence.' While articles [3], [4], and [6] discuss tech sector disruption, none explicitly connect this to M&A advisory opportunities or increased deal flow for JPMorgan Chase. The logic is speculative inference, not grounded in source material.",
-            "supporting_article": null
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
           },
           {
             "ticker": "GS",
             "company": "Goldman Sachs",
             "sentiment": "bullish",
-            "conviction": 58,
-            "rationale": "Increased deal advisory and restructuring demand likely from tech sector investigations and dislocation.",
+            "conviction": 68,
+            "rationale": "Rising defense, energy, and infrastructure concerns across Europe and Middle East create advisory mandates for top-tier investment banks.",
             "key_themes": [
-              "M&A advisory",
-              "tech sector disruption",
-              "regulatory work"
+              "geopolitical tensions",
+              "infrastructure defense",
+              "energy transition"
             ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "Rationale claims 'increased deal advisory and restructuring demand likely from tech sector investigations.' Articles [1] and [3] mention investigations/criminal charges, and [4] mentions market decline, but no source material discusses or implies M&A advisory demand, restructuring needs, or increased regulatory work opportunities for Goldman Sachs.",
-            "supporting_article": null
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "Elevated geopolitical risk and energy market volatility generate increased M&A, restructuring, and risk management advisory demand.",
+            "key_themes": [
+              "geopolitical risk",
+              "energy volatility",
+              "M&A pipeline"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
           },
           {
             "ticker": "V",
             "company": "Visa",
             "sentiment": "neutral",
             "conviction": 45,
-            "rationale": "No direct exposure to AI rout or chip smuggling issues; market-wide selloff creates headwinds but fundamentals intact.",
+            "rationale": "Market-wide tech selloff creates temporary headwind; no direct positive/negative catalysts in articles specific to payment networks.",
             "key_themes": [
-              "payment processing resilience",
-              "macro uncertainty"
+              "AI sector volatility spillover",
+              "market sentiment"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 4
@@ -700,69 +670,66 @@
             "company": "Mastercard",
             "sentiment": "neutral",
             "conviction": 45,
-            "rationale": "Payment networks insulated from AI infrastructure collapse; broad market selloff poses near-term pressure.",
+            "rationale": "Broad AI-driven tech rout creates near-term pressure; fundamentals unaffected but sentiment risks remain from broader sector decline.",
             "key_themes": [
-              "payment processing resilience",
-              "macro uncertainty"
+              "AI sector contagion",
+              "market technicals"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 4
           }
         ],
-        "summary": "Financial services stocks present tactical opportunities amid tech sector turbulence driven by DeepSeek concerns and chip smuggling investigations affecting Nvidia and Super Micro. JPM and GS are well-positioned for advisory mandates from disrupted tech companies, while payment processors V and MA remain defensive but face broad equity market headwinds. The sector faces uncertainty regarding regulatory escalation and China trade tensions.",
+        "summary": "Investment banks (JPM, GS, MS) face tailwinds from escalating geopolitical tensions in Europe and Middle East, creating advisory and M&A opportunities. Payment processors (V, MA) face short-term headwinds from AI sector volatility spillover but lack direct negative catalysts. BAC and BRK-B not meaningfully impacted by articles provided.",
         "risks": [
-          "Broader market contagion if tech selloff accelerates beyond current levels",
-          "Escalating geopolitical tensions and U.S.-China trade restrictions affecting financial services clients",
-          "Potential systemic concerns if investigations expand beyond isolated players to broader supply chains"
+          "Market-wide AI panic may persist and weigh on financial sector multiples",
+          "Geopolitical concerns could dampen M&A activity if economic growth slows",
+          "Commodity price weakness (gold/silver) may signal broader deflationary concerns"
         ],
         "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "low",
-          "flags": [
-            "JPM bullish signal extrapolates M&A opportunities from tech disruption without evidence in sources",
-            "GS bullish signal assumes restructuring/advisory demand from investigations without source support",
-            "Both JPM and GS signals appear to be analytical inference rather than claims grounded in provided articles"
-          ],
-          "ungrounded_count": 2
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "JPM": 310.44000244140625,
-        "GS": 818.3383178710938,
-        "V": 444.67498779296875,
-        "MA": 678.6699829101562
+        "JPM": 311.5,
+        "GS": 819.1900024414062,
+        "MS": 168.66000366210938,
+        "V": 447.4100036621094,
+        "MA": 685.489990234375
       },
       "spot_check": {
-        "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-        "summary": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
-        "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+        "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+        "summary": "McCain Foods, the world\u2019s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+        "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
         "source": "Rss",
-        "published": "24 Dec 2026",
-        "sentiment_hint": "bullish",
+        "published": "25 Dec 2026",
+        "sentiment_hint": "neutral",
         "related_signal": {
           "ticker": "JPM",
           "company": "JPMorgan Chase",
           "sentiment": "bullish",
-          "conviction": 62,
-          "rationale": "Financial services benefit from market volatility and potential M&A activity amid tech sector turbulence.",
+          "conviction": 72,
+          "rationale": "Geopolitical tensions in Europe and energy infrastructure concerns drive M&A and advisory opportunities for major investment banks.",
           "key_themes": [
-            "market volatility",
-            "advisory opportunities",
-            "risk management"
+            "geopolitical risk",
+            "M&A activity",
+            "defense spending"
           ],
-          "time_horizon": "short-term",
-          "verified": false,
-          "verification_issue": "Rationale claims 'financial services benefit from market volatility and M&A activity amid tech sector turbulence.' While articles [3], [4], and [6] discuss tech sector disruption, none explicitly connect this to M&A advisory opportunities or increased deal flow for JPMorgan Chase. The logic is speculative inference, not grounded in source material.",
-          "supporting_article": null
+          "time_horizon": "medium-term",
+          "verified": true,
+          "verification_issue": null,
+          "supporting_article": 2
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Financial services benefit from market volatility and potential M&A activity amid tech sector turbulence.",
+        "haiku_rationale": "Geopolitical tensions in Europe and energy infrastructure concerns drive M&A and advisory opportunities for major investment banks.",
         "haiku_themes": [
-          "market volatility",
-          "advisory opportunities",
-          "risk management"
+          "geopolitical risk",
+          "M&A activity",
+          "defense spending"
         ]
       },
       "config": {
