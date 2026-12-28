@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-25",
-  "run_time": "2026-12-25T14:31:06.664697Z",
+  "run_date": "2026-12-28",
+  "run_time": "2026-12-28T17:29:38.804424Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,28 +29,28 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
-          "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
-          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "title": "Springer Nature\u2019s websites have been offline for days after a cyberattack",
+          "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
           "source": "Theverge",
-          "published": "25 Dec 2026",
+          "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Jensen Huang and the dark side of the founder myth",
-          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
           "source": "Theverge",
-          "published": "25 Dec 2026",
+          "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
-          "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
-          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But [&#8230;]",
+          "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
           "source": "Theverge",
-          "published": "25 Dec 2026",
-          "sentiment_hint": "bearish"
+          "published": "28 Dec 2026",
+          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
@@ -60,11 +60,11 @@
             "company": "Alphabet Inc.",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "ChatGPT's organic traffic generation capability threatens Google Search; accelerates AI monetization urgency for Google's LLM products.",
+            "rationale": "ChatGPT's integration into search results demonstrates AI-driven traffic redirection; Google's search dominance faces direct competitive pressure.",
             "key_themes": [
-              "AI search disruption",
-              "organic traffic displacement",
-              "AI monetization"
+              "AI search competition",
+              "organic traffic monetization risk",
+              "LLM integration strategy"
             ],
             "time_horizon": "medium-term",
             "verified": true,
@@ -75,12 +75,12 @@
             "ticker": "MSFT",
             "company": "Microsoft Corporation",
             "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "ChatGPT demonstrating strong organic reach and user trust; validates Microsoft's OpenAI investment thesis and competitive moat.",
+            "conviction": 75,
+            "rationale": "ChatGPT's growing influence in content discovery and information retrieval validates OpenAI partnership value and enterprise AI adoption.",
             "key_themes": [
-              "AI adoption acceleration",
-              "ChatGPT utility validation",
-              "enterprise AI demand"
+              "ChatGPT monetization",
+              "AI integration",
+              "enterprise software"
             ],
             "time_horizon": "medium-term",
             "verified": true,
@@ -88,43 +88,63 @@
             "supporting_article": 2
           },
           {
-            "ticker": "META",
-            "company": "Meta Platforms Inc.",
-            "sentiment": "neutral",
-            "conviction": 35,
-            "rationale": "Article on Instagram head's personal content is not material to business fundamentals; no meaningful investment signal generated.",
-            "key_themes": [
-              "leadership profile"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
             "ticker": "NVDA",
             "company": "NVIDIA Corporation",
-            "sentiment": "neutral",
-            "conviction": 25,
-            "rationale": "Article focuses on CEO governance issues rather than product demand or AI infrastructure growth; limited direct financial impact.",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "Trump's refusal to sign AI chip export controls signals weakened restrictions on China access, potentially reducing premium pricing power.",
             "key_themes": [
-              "corporate governance",
-              "leadership"
+              "export control relaxation",
+              "China competition",
+              "chip supply dynamics"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "TSM",
+            "company": "Taiwan Semiconductor Manufacturing Company",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Export control bill becoming law without Trump signature creates ambiguous regulatory environment; impact on advanced chip manufacturing unclear.",
+            "key_themes": [
+              "geopolitical uncertainty",
+              "export regulations",
+              "China access"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "AMD",
+            "company": "Advanced Micro Devices",
+            "sentiment": "bearish",
+            "conviction": 65,
+            "rationale": "Relaxed AI chip export controls to China intensify competitive pressure on premium pricing for advanced processors.",
+            "key_themes": [
+              "China competition",
+              "export policy",
+              "pricing pressure"
+            ],
+            "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 5
           }
         ],
-        "summary": "AI infrastructure and applications are becoming increasingly central to competitive positioning, with ChatGPT's organic reach demonstrating real user value and threatening traditional search monetization models. Microsoft and OpenAI's partnership is validating at scale, while Alphabet faces pressure to accelerate AI search product integration. The broader Tech sector remains bullish on AI adoption, though near-term volatility around individual company governance and execution risk persists.",
+        "summary": "AI integration into search and content discovery (ChatGPT evidence) strengthens MSFT's competitive positioning while creating search headwinds for GOOGL. Conversely, Trump's refusal to enforce strict AI chip export controls significantly undermines NVDA and AMD's pricing power in premium segments by enabling greater China competition. Geopolitical regulatory uncertainty dominates longer-term risk outlook for semiconductor suppliers.",
         "risks": [
-          "ChatGPT/OpenAI competition may intensify faster than anticipated",
-          "AI regulation could limit monetization opportunities",
-          "Semiconductor supply constraints amid AI demand surge",
-          "Execution risk on AI product launches"
+          "export control policy reversal",
+          "accelerated China chip capabilities",
+          "ChatGPT market share expansion in search",
+          "regulatory uncertainty on AI chip supply",
+          "geopolitical US-China relations escalation"
         ],
-        "sector_sentiment": "bullish",
+        "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "high",
           "flags": [],
@@ -132,10 +152,11 @@
         }
       },
       "prices_snapshot": {
-        "GOOGL": 292.9100036621094,
-        "MSFT": 466.6300048828125,
-        "META": 736.8900146484375,
-        "NVDA": 141.8300018310547
+        "GOOGL": 289.56500244140625,
+        "MSFT": 465.29998779296875,
+        "NVDA": 140.1199951171875,
+        "TSM": 343.8999938964844,
+        "AMD": 470.6549987792969
       },
       "spot_check": {
         "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
@@ -145,15 +166,15 @@
         "published": "05 Nov 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "GOOGL",
-          "company": "Alphabet Inc.",
+          "ticker": "MSFT",
+          "company": "Microsoft Corporation",
           "sentiment": "bullish",
-          "conviction": 72,
-          "rationale": "ChatGPT's organic traffic generation capability threatens Google Search; accelerates AI monetization urgency for Google's LLM products.",
+          "conviction": 75,
+          "rationale": "ChatGPT's growing influence in content discovery and information retrieval validates OpenAI partnership value and enterprise AI adoption.",
           "key_themes": [
-            "AI search disruption",
-            "organic traffic displacement",
-            "AI monetization"
+            "ChatGPT monetization",
+            "AI integration",
+            "enterprise software"
           ],
           "time_horizon": "medium-term",
           "verified": true,
@@ -161,11 +182,11 @@
           "supporting_article": 2
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "ChatGPT's organic traffic generation capability threatens Google Search; accelerates AI monetization urgency for Google's LLM products.",
+        "haiku_rationale": "ChatGPT's growing influence in content discovery and information retrieval validates OpenAI partnership value and enterprise AI adoption.",
         "haiku_themes": [
-          "AI search disruption",
-          "organic traffic displacement",
-          "AI monetization"
+          "ChatGPT monetization",
+          "AI integration",
+          "enterprise software"
         ]
       },
       "config": {
@@ -185,27 +206,35 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "Japan\u2019s Nuclear Comeback Is Running Out of Time",
-          "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government\u2019s plans for broader decarbonisation. However, several challenges could prevent Japan from reaching its green transition targets unless it doubles down on its efforts to accelerate the shift.\u00a0 In its Seventh Strategic Energy Plan from 2025, Japan set a goal for renewable energy to account for 40 to 50 per cent of electricity generation and fo",
-          "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+          "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+          "summary": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially recognize the Taliban government, which retook power in August 2021, but its diplomatic exchanges with the hard-line regime have increased over the past year and intensified further since the United States and Israel launched air strikes on Iran in February. Waves of international sa",
+          "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
           "source": "Oilprice",
-          "published": "24 Dec 2026",
+          "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "These Zombie Energy Projects Are Rising From the Dead",
-          "summary": "Over the course of the global clean energy transition, we\u2019ve been promised many silver-bullet solutions that were supposed to save the world and the climate, from nuclear fusion to algal biofuels to green hydrogen. As of today, none of those panaceas have materialized. Some are still in the pipeline, inching ever closer to scientific and economic viability, while others have been lost to the sands of time. Many megaprojects are somewhere in between: projects that were once supposed to serve as o",
-          "url": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
+          "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+          "summary": "The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion. NNPC of Nigeria and Algeria\u2019s Sonatrach are pushing ahead with early construction work, while Niger, whose territory the pipeline will also cross, has accelerated technical preparations for works on the proposed pipeline, Businessfront reports. Construction works in Niger could begin in early 2027. The Trans-S",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
           "source": "Oilprice",
-          "published": "24 Dec 2026",
+          "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Syria\u2019s Energy Comeback Threatens Russia\u2019s Middle Eastern Ambitions",
-          "summary": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria\u2019s oil, gas, and power infrastructure following the removal of Bashar al-Assad in December 2025 that was catalysed by the West. Rather than filling the resultant power vacuum with another Iraq-style occupation or any approximation of that, the West has instead opted for a reconstruction model fronted by powerful Arab states,",
-          "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+          "title": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+          "summary": "Shares of Western miners are moving higher in premarket trading in New York after President Trump signaled Sunday that he would allow the Export Controls Modernization Act (ECMA), otherwise known as the Nvidia chip bill, to become law without signing it. The White House began posturing on several fronts Sunday, including laying the groundwork to blame Congress, which unanimously passed the ECMA, for what could come next, including a potential acceleration of Beijing's timetable for reunification",
+          "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
           "source": "Oilprice",
-          "published": "24 Dec 2026",
+          "published": "28 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Masdar and SOCAR Green open 445MW Bilasuvar PV plant in Azerbaijan",
+          "summary": "Masdar and SOCAR Green have inaugurated the 445MW Bilasuvar solar photovoltaic (PV) plant located in Azerbaijan.",
+          "url": "https://www.energymonitor.ai/news/masdar-socar-open-bilasuvar-plant/",
+          "source": "Energymonitor",
+          "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
@@ -215,14 +244,6 @@
           "source": "Energymonitor",
           "published": "24 Dec 2026",
           "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
-          "summary": "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
-          "url": "https://www.energymonitor.ai/news/petrobras-edf-167-4mw-wind-farm-bahia/",
-          "source": "Energymonitor",
-          "published": "24 Dec 2026",
-          "sentiment_hint": "bearish"
         },
         {
           "title": "Scout\u2019s 144MW Gonzaga Ridge wind farm begins commercial operations",
@@ -240,102 +261,84 @@
             "company": "TotalEnergies SE",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "EDF partnership with Petrobras on Brazilian wind farm expands TTE's renewable energy portfolio in high-growth markets.",
+            "rationale": "Trans-Saharan Gas Pipeline project advancement positions TTE to lead African gas infrastructure development with potential FID in 2027.",
             "key_themes": [
-              "renewable energy expansion",
-              "Brazil growth",
-              "clean energy transition"
+              "African gas expansion",
+              "pipeline infrastructure",
+              "long-term supply growth"
             ],
             "time_horizon": "long-term",
             "verified": false,
-            "verification_issue": "Article [5] describes a partnership between Petrobras and EDF (not TotalEnergies/TTE). The rationale incorrectly attributes this wind farm partnership to TTE's portfolio expansion. EDF is a separate French energy company.",
+            "verification_issue": "Article [2] discusses the Trans-Saharan Gas Pipeline project but does not mention TotalEnergies (TTE) as a participant. The article only names NNPC (Nigeria), Sonatrach (Algeria), and Niger as parties involved. No evidence supports TTE's involvement or leadership role.",
             "supporting_article": null
           },
           {
-            "ticker": "COP",
-            "company": "ConocoPhillips",
+            "ticker": "BP",
+            "company": "BP plc",
             "sentiment": "neutral",
             "conviction": 45,
-            "rationale": "Syria reconstruction creates potential upstream opportunities, but geopolitical risks and timeframe uncertainty limit conviction.",
+            "rationale": "Indirect exposure to African energy infrastructure development through potential partnerships, but no direct project involvement mentioned.",
             "key_themes": [
-              "Middle East geopolitical shift",
-              "infrastructure rebuilding",
-              "upstream opportunities"
+              "African energy",
+              "strategic positioning"
             ],
             "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "SLB",
-            "company": "Schlumberger Limited",
-            "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "Syria energy infrastructure rebuilding may eventually drive oilfield services demand, but timing and execution remain unclear.",
-            "key_themes": [
-              "Middle East reconstruction",
-              "oilfield services potential",
-              "long-term opportunity"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
+            "verified": false,
+            "verification_issue": "Article [2] covers African energy infrastructure but does not mention BP or any potential BP partnerships. The rationale claims 'indirect exposure' and 'potential partnerships' but neither are substantiated by the source material.",
+            "supporting_article": null
           }
         ],
-        "summary": "The energy sector faces accelerating clean energy transition headwinds, with renewables and wind projects gaining commercial momentum globally while nuclear ambitions face implementation challenges. Integrated energy majors show limited direct exposure to these articles; only TotalEnergies' renewable partnerships offer meaningful bullish signals. Geopolitical shifts in Syria present speculative upstream opportunities for oil & gas companies, but execution risks remain substantial.",
+        "summary": "Petroleum majors face mixed signals as the sector pivots between traditional energy infrastructure and renewable energy displacement. The Trans-Saharan Gas Pipeline advancement presents medium-term upside for integrated European players, while accelerating global renewable capacity (445MW solar in Azerbaijan, 2GW in Australia, 144MW wind in California) signals structural headwinds for long-term oil & gas demand. Geopolitical fragmentation (Iran-Taliban ties, U.S.-China tensions) creates supply uncertainties that could support energy prices near-term.",
         "risks": [
-          "Accelerating renewable energy displacement of traditional oil & gas demand",
-          "Syria geopolitical instability and execution risks on infrastructure projects",
-          "Clean energy projects' commercial viability challenges despite investment momentum",
-          "Long timeframes for new upstream opportunities to generate meaningful returns",
-          "Energy transition policy risks affecting traditional hydrocarbon investments"
+          "Energy transition acceleration reducing long-term fossil fuel demand",
+          "Geopolitical instability in key regions delaying infrastructure projects",
+          "Renewable energy cost deflation pressuring conventional energy economics",
+          "Regulatory and sanctions risks affecting project financing and execution"
         ],
-        "sector_sentiment": "bearish",
+        "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "medium",
+          "overall_reliability": "low",
           "flags": [
-            "TTE signal contains a factual error: EDF-Petrobras wind farm partnership is not a TotalEnergies project. EDF is an independent French utility company.",
-            "The rationale conflates two different companies (EDF and TotalEnergies) that happen to both be European energy firms but have distinct operations."
+            "TTE analyst signal assumes company involvement in Trans-Saharan Gas Pipeline without any source evidence",
+            "BP analyst signal speculates about 'potential partnerships' in African energy infrastructure with no supporting documentation",
+            "Both signals appear to be inferences rather than grounded in article content"
           ],
-          "ungrounded_count": 1
+          "ungrounded_count": 2
         }
       },
       "prices_snapshot": {
-        "TTE": 84.91999816894531,
-        "COP": 136.24000549316406,
-        "SLB": 47.029998779296875
+        "TTE": 85.03500366210938,
+        "BP": 43.5713005065918
       },
       "spot_check": {
-        "title": "Japan\u2019s Nuclear Comeback Is Running Out of Time",
-        "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government\u2019s plans for broader decarbonisation. However, several challenges could prevent Japan from reaching its green transition targets unless it doubles down on its efforts to accelerate the shift.\u00a0 In its Seventh Strategic Energy Plan from 2025, Japan set a goal for renewable energy to account for 40 to 50 per cent of electricity generation and fo",
-        "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+        "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+        "summary": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially recognize the Taliban government, which retook power in August 2021, but its diplomatic exchanges with the hard-line regime have increased over the past year and intensified further since the United States and Israel launched air strikes on Iran in February. Waves of international sa",
+        "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
         "source": "Oilprice",
-        "published": "24 Dec 2026",
+        "published": "28 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
           "ticker": "TTE",
           "company": "TotalEnergies SE",
           "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "EDF partnership with Petrobras on Brazilian wind farm expands TTE's renewable energy portfolio in high-growth markets.",
+          "rationale": "Trans-Saharan Gas Pipeline project advancement positions TTE to lead African gas infrastructure development with potential FID in 2027.",
           "key_themes": [
-            "renewable energy expansion",
-            "Brazil growth",
-            "clean energy transition"
+            "African gas expansion",
+            "pipeline infrastructure",
+            "long-term supply growth"
           ],
           "time_horizon": "long-term",
           "verified": false,
-          "verification_issue": "Article [5] describes a partnership between Petrobras and EDF (not TotalEnergies/TTE). The rationale incorrectly attributes this wind farm partnership to TTE's portfolio expansion. EDF is a separate French energy company.",
+          "verification_issue": "Article [2] discusses the Trans-Saharan Gas Pipeline project but does not mention TotalEnergies (TTE) as a participant. The article only names NNPC (Nigeria), Sonatrach (Algeria), and Niger as parties involved. No evidence supports TTE's involvement or leadership role.",
           "supporting_article": null
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "EDF partnership with Petrobras on Brazilian wind farm expands TTE's renewable energy portfolio in high-growth markets.",
+        "haiku_rationale": "Trans-Saharan Gas Pipeline project advancement positions TTE to lead African gas infrastructure development with potential FID in 2027.",
         "haiku_themes": [
-          "renewable energy expansion",
-          "Brazil growth",
-          "clean energy transition"
+          "African gas expansion",
+          "pipeline infrastructure",
+          "long-term supply growth"
         ]
       },
       "config": {
@@ -355,25 +358,25 @@
     "Healthcare": {
       "articles": [
         {
-          "title": "\u2018Tripledemic\u2019 of Flu, Covid and R.S.V. Threatens Americans This Winter",
-          "summary": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.",
-          "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
+          "title": "Can Diet Weaken, or Strengthen, Mental Health?",
+          "summary": "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.",
+          "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
           "source": "Rss",
-          "published": "22 Dec 2026",
+          "published": "26 Dec 2026",
+          "sentiment_hint": "bearish"
+        },
+        {
+          "title": "How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits",
+          "summary": "Yates French tried his wife\u2019s yogurt with \u201czero sugar\u201d on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
+          "url": "https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html",
+          "source": "Rss",
+          "published": "23 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status",
-          "summary": "The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.",
-          "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
-          "source": "Rss",
-          "published": "23 Dec 2026",
-          "sentiment_hint": "bullish"
-        },
-        {
-          "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-          "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-          "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+          "title": "\u2018Tripledemic\u2019 of Flu, Covid and R.S.V. Threatens Americans This Winter",
+          "summary": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.",
+          "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
           "source": "Rss",
           "published": "22 Dec 2026",
           "sentiment_hint": "neutral"
@@ -386,153 +389,113 @@
             "company": "Pfizer Inc.",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Tripledemic scenario drives near-term demand for flu, COVID, and RSV vaccines and treatments.",
+            "rationale": "Tripledemic of flu, COVID, and RSV creates near-term demand for vaccines and antiviral treatments.",
             "key_themes": [
               "vaccine demand",
-              "respiratory illness treatment",
-              "winter seasonality"
+              "respiratory illness seasonality",
+              "treatment uptake"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 1
+            "supporting_article": 3
           },
           {
             "ticker": "MRK",
             "company": "Merck & Co.",
             "sentiment": "bullish",
             "conviction": 68,
-            "rationale": "RSV vaccine portfolio positioned to benefit from tripledemic awareness and CDC focus on testing/treatment.",
+            "rationale": "RSV vaccine and respiratory illness treatments positioned to benefit from simultaneous circulation of three pathogens.",
             "key_themes": [
               "RSV vaccine sales",
-              "respiratory illness vaccines",
-              "preventive care"
+              "respiratory therapeutics",
+              "seasonal demand spike"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "JNJ",
-            "company": "Johnson & Johnson",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Diversified portfolio benefits modestly from vaccine demand but Medicaid eligibility cuts offset gains.",
-            "key_themes": [
-              "vaccine exposure",
-              "Medicaid coverage reduction",
-              "mixed signals"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": [
-              1,
-              3
-            ]
-          },
-          {
-            "ticker": "UNH",
-            "company": "UnitedHealth Group",
-            "sentiment": "bearish",
-            "conviction": 74,
-            "rationale": "Medicaid eligibility narrowing reduces covered lives and revenue; legal immigrant disenrollment pressures margins.",
-            "key_themes": [
-              "Medicaid coverage contraction",
-              "member losses",
-              "revenue headwinds"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
             "supporting_article": 3
-          },
-          {
-            "ticker": "ABBV",
-            "company": "AbbVie Inc.",
-            "sentiment": "neutral",
-            "conviction": 48,
-            "rationale": "Limited direct exposure to tripledemic or Medicaid policy changes; monitoring for indirect healthcare access impacts.",
-            "key_themes": [
-              "healthcare policy uncertainty"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Rationale claims 'limited direct exposure' but provides no substantive connection to source articles; the claim is non-falsifiable and not grounded in evidence",
-            "supporting_article": null
           },
           {
             "ticker": "TMO",
             "company": "Thermo Fisher Scientific",
             "sentiment": "bullish",
             "conviction": 65,
-            "rationale": "CDC emphasis on testing and diagnostics for tripledemic drives demand for lab/diagnostic products and supplies.",
+            "rationale": "Tripledemic drives increased testing demand across flu, COVID, and RSV diagnostic platforms.",
             "key_themes": [
-              "diagnostic testing demand",
-              "tripledemic response",
-              "testing infrastructure"
+              "diagnostic testing volume",
+              "pandemic preparedness",
+              "clinical laboratory services"
             ],
             "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "LLY",
+            "company": "Eli Lilly & Co.",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Article on diet and mental health too speculative and lacking conclusive evidence for near-term revenue impact.",
+            "key_themes": [
+              "mental health research",
+              "long-term pipeline consideration"
+            ],
+            "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
             "supporting_article": 1
           }
         ],
-        "summary": "Healthcare sector faces mixed signals: tripledemic (flu, COVID, RSV) creates near-term tailwinds for vaccine and diagnostic companies (PFE, MRK, TMO), while Medicaid eligibility restrictions pose structural headwinds for payers and healthcare access (UNH). The CDC's focus on testing over vaccination campaigns benefits diagnostics players but raises questions about vaccination uptake.",
+        "summary": "The tripledemic of flu, COVID-19, and RSV presents a near-term bullish catalyst for vaccine and diagnostic companies, particularly PFE and MRK. Diagnostic testing demand benefits TMO. The mental health/nutrition angle and yogurt labeling controversy lack material relevance to major healthcare players. Seasonal respiratory illness seasonality supports short-term upside for respiratory vaccine and treatment providers.",
         "risks": [
-          "Medicaid policy reversal could reduce beneficiary cuts",
-          "vaccine uptake lower than expected if CDC campaign ineffective",
-          "economic recession reduces healthcare spending",
-          "political uncertainty on healthcare eligibility rules continues"
+          "CDC's de-emphasis of vaccines in public messaging may suppress vaccination rates and demand",
+          "Competitive pricing pressure if tripledemic triggers government negotiation on respiratory treatments",
+          "Diagnostic demand upside may be transient if tripledemic peaks earlier than expected"
         ],
-        "sector_sentiment": "neutral",
+        "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "ABBV signal lacks substantive grounding\u2014rationale is a placeholder claim about 'monitoring' without connecting to specific article evidence",
-            "TMO rationale accurately reflects Article 1's statement that 'CDC public service campaigns are focusing on testing and treatment,' supporting the diagnostic testing demand thesis"
-          ],
-          "ungrounded_count": 1
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "PFE": 26.709999084472656,
-        "MRK": 138.86000061035156,
-        "JNJ": 257.760009765625,
-        "UNH": 350.3500061035156,
-        "ABBV": 292.6199951171875,
-        "TMO": 728.27001953125
+        "PFE": 26.75,
+        "MRK": 138.33999633789062,
+        "TMO": 727.5549926757812,
+        "LLY": 1349.8399658203125
       },
       "spot_check": {
-        "title": "\u2018Tripledemic\u2019 of Flu, Covid and R.S.V. Threatens Americans This Winter",
-        "summary": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.",
-        "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
+        "title": "Can Diet Weaken, or Strengthen, Mental Health?",
+        "summary": "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.",
+        "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
         "source": "Rss",
-        "published": "22 Dec 2026",
-        "sentiment_hint": "neutral",
+        "published": "26 Dec 2026",
+        "sentiment_hint": "bearish",
         "related_signal": {
-          "ticker": "UNH",
-          "company": "UnitedHealth Group",
-          "sentiment": "bearish",
-          "conviction": 74,
-          "rationale": "Medicaid eligibility narrowing reduces covered lives and revenue; legal immigrant disenrollment pressures margins.",
+          "ticker": "PFE",
+          "company": "Pfizer Inc.",
+          "sentiment": "bullish",
+          "conviction": 72,
+          "rationale": "Tripledemic of flu, COVID, and RSV creates near-term demand for vaccines and antiviral treatments.",
           "key_themes": [
-            "Medicaid coverage contraction",
-            "member losses",
-            "revenue headwinds"
+            "vaccine demand",
+            "respiratory illness seasonality",
+            "treatment uptake"
           ],
-          "time_horizon": "medium-term",
+          "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
           "supporting_article": 3
         },
-        "haiku_sentiment": "bearish",
-        "haiku_rationale": "Medicaid eligibility narrowing reduces covered lives and revenue; legal immigrant disenrollment pressures margins.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Tripledemic of flu, COVID, and RSV creates near-term demand for vaccines and antiviral treatments.",
         "haiku_themes": [
-          "Medicaid coverage contraction",
-          "member losses",
-          "revenue headwinds"
+          "vaccine demand",
+          "respiratory illness seasonality",
+          "treatment uptake"
         ]
       },
       "config": {
@@ -552,27 +515,27 @@
     "Finance": {
       "articles": [
         {
-          "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-          "summary": "McCain Foods, the world\u2019s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-          "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+          "title": "Lutnick\u2019s Department Was Used to Move TikTok Funds to Trump\u2019s Projects",
+          "summary": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump\u2019s Washington makeover without congressional approval.",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
           "source": "Rss",
-          "published": "25 Dec 2026",
+          "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-          "summary": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-          "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+          "title": "Kansas City\u2019s Taylor Swift Era Has Been Good for Business",
+          "summary": "The pop princess pledged her loyalty to Travis Kelce\u2019s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+          "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
           "source": "Rss",
-          "published": "25 Dec 2026",
+          "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-          "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
-          "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+          "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+          "summary": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
+          "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
           "source": "Rss",
-          "published": "25 Dec 2026",
+          "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
@@ -605,131 +568,119 @@
           {
             "ticker": "JPM",
             "company": "JPMorgan Chase",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Geopolitical tensions in Europe and energy infrastructure concerns drive M&A and advisory opportunities for major investment banks.",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Potential regulatory scrutiny from TikTok settlement routing concerns may impact banking operations and compliance costs.",
             "key_themes": [
-              "geopolitical risk",
-              "M&A activity",
-              "defense spending"
+              "regulatory risk",
+              "political scrutiny"
             ],
             "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
+            "verified": false,
+            "verification_issue": "Article [1] discusses TikTok settlement routing but does not mention JPMorgan Chase or indicate banking regulatory scrutiny. No connection established between the settlement and JPM's compliance costs or operations.",
+            "supporting_article": null
           },
           {
-            "ticker": "GS",
-            "company": "Goldman Sachs",
+            "ticker": "BRK-B",
+            "company": "Berkshire Hathaway",
             "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Rising defense, energy, and infrastructure concerns across Europe and Middle East create advisory mandates for top-tier investment banks.",
+            "conviction": 62,
+            "rationale": "Public power movement creates utility sector consolidation opportunities; Berkshire's utility holdings may benefit from regulatory tailwinds.",
             "key_themes": [
-              "geopolitical tensions",
-              "infrastructure defense",
-              "energy transition"
+              "utility consolidation",
+              "infrastructure transition"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Elevated geopolitical risk and energy market volatility generate increased M&A, restructuring, and risk management advisory demand.",
-            "key_themes": [
-              "geopolitical risk",
-              "energy volatility",
-              "M&A pipeline"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
+            "supporting_article": 3
           },
           {
             "ticker": "V",
             "company": "Visa",
             "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Market-wide tech selloff creates temporary headwind; no direct positive/negative catalysts in articles specific to payment networks.",
+            "conviction": 50,
+            "rationale": "Taylor Swift-driven Kansas City commerce boost provides minor tailwind; broader market volatility from AI rout creates near-term headwinds.",
             "key_themes": [
-              "AI sector volatility spillover",
-              "market sentiment"
+              "consumer spending",
+              "market volatility"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 4
+            "supporting_article": [
+              2,
+              4
+            ]
           },
           {
             "ticker": "MA",
             "company": "Mastercard",
             "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Broad AI-driven tech rout creates near-term pressure; fundamentals unaffected but sentiment risks remain from broader sector decline.",
+            "conviction": 50,
+            "rationale": "Local commerce stimulus from cultural events offers modest support; tech sector selloff creates broader market uncertainty.",
             "key_themes": [
-              "AI sector contagion",
-              "market technicals"
+              "consumer activity",
+              "market volatility"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 4
+            "supporting_article": [
+              2,
+              4
+            ]
           }
         ],
-        "summary": "Investment banks (JPM, GS, MS) face tailwinds from escalating geopolitical tensions in Europe and Middle East, creating advisory and M&A opportunities. Payment processors (V, MA) face short-term headwinds from AI sector volatility spillover but lack direct negative catalysts. BAC and BRK-B not meaningfully impacted by articles provided.",
+        "summary": "Financial sector faces mixed signals as AI-driven market volatility pressures near-term sentiment, while emerging regulatory and infrastructure trends create longer-term opportunities. Payment networks show modest resilience from localized consumer strength, but broader tech rout creates headwinds. Utilities sector consolidation wave may benefit large diversified players with infrastructure exposure.",
         "risks": [
-          "Market-wide AI panic may persist and weigh on financial sector multiples",
-          "Geopolitical concerns could dampen M&A activity if economic growth slows",
-          "Commodity price weakness (gold/silver) may signal broader deflationary concerns"
+          "Political and regulatory uncertainty surrounding TikTok settlement precedent",
+          "Continued tech sector volatility and AI-related market dislocations",
+          "Utility sector disruption accelerating faster than anticipated"
         ],
         "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "high",
-          "flags": [],
-          "ungrounded_count": 0
+          "overall_reliability": "medium",
+          "flags": [
+            "JPM signal lacks grounding: Article [1] mentions TikTok settlement routing concerns but provides no evidence JPMorgan Chase was involved or faces regulatory scrutiny from this matter",
+            "JPM signal appears to assume banking sector exposure without factual support in source material"
+          ],
+          "ungrounded_count": 1
         }
       },
       "prices_snapshot": {
-        "JPM": 311.5,
-        "GS": 819.1900024414062,
-        "MS": 168.66000366210938,
-        "V": 447.4100036621094,
-        "MA": 685.489990234375
+        "JPM": 311.3399963378906,
+        "BRK-B": 590.344970703125,
+        "V": 448.06500244140625,
+        "MA": 684.4299926757812
       },
       "spot_check": {
-        "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-        "summary": "McCain Foods, the world\u2019s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-        "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+        "title": "Lutnick\u2019s Department Was Used to Move TikTok Funds to Trump\u2019s Projects",
+        "summary": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump\u2019s Washington makeover without congressional approval.",
+        "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
         "source": "Rss",
-        "published": "25 Dec 2026",
+        "published": "28 Dec 2026",
         "sentiment_hint": "neutral",
         "related_signal": {
-          "ticker": "JPM",
-          "company": "JPMorgan Chase",
+          "ticker": "BRK-B",
+          "company": "Berkshire Hathaway",
           "sentiment": "bullish",
-          "conviction": 72,
-          "rationale": "Geopolitical tensions in Europe and energy infrastructure concerns drive M&A and advisory opportunities for major investment banks.",
+          "conviction": 62,
+          "rationale": "Public power movement creates utility sector consolidation opportunities; Berkshire's utility holdings may benefit from regulatory tailwinds.",
           "key_themes": [
-            "geopolitical risk",
-            "M&A activity",
-            "defense spending"
+            "utility consolidation",
+            "infrastructure transition"
           ],
-          "time_horizon": "medium-term",
+          "time_horizon": "long-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 2
+          "supporting_article": 3
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Geopolitical tensions in Europe and energy infrastructure concerns drive M&A and advisory opportunities for major investment banks.",
+        "haiku_rationale": "Public power movement creates utility sector consolidation opportunities; Berkshire's utility holdings may benefit from regulatory tailwinds.",
         "haiku_themes": [
-          "geopolitical risk",
-          "M&A activity",
-          "defense spending"
+          "utility consolidation",
+          "infrastructure transition"
         ]
       },
       "config": {
