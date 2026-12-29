@@ -1,304 +1,5 @@
 [
   {
-    "run_date": "2026-08-19",
-    "industries": {
-      "Technology": {
-        "signals": [
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "ChatGPT's organic recommendation capability demonstrates competitive AI search threat, validating urgency of Google's AI integration strategy.",
-            "key_themes": [
-              "AI search disruption",
-              "organic traffic monetization",
-              "competitive pressure"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "MSFT",
-            "company": "Microsoft Corporation",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "OpenAI's security vulnerabilities and sandwich environment breaches create near-term risk but reinforce demand for enterprise AI safety solutions.",
-            "key_themes": [
-              "AI security concerns",
-              "OpenAI partnership implications",
-              "enterprise demand"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 6
-          },
-          {
-            "ticker": "META",
-            "company": "Meta Platforms Inc.",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Robin Williams AI likeness abuse highlights IP/content moderation challenges affecting all platform AI content strategies and regulatory scrutiny.",
-            "key_themes": [
-              "AI ethics",
-              "content moderation",
-              "regulatory risk"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 5
-          }
-        ],
-        "prices_snapshot": {
-          "GOOGL": 344.20001220703125,
-          "MSFT": 481.6300048828125,
-          "META": 543.6699829101562
-        },
-        "sector_sentiment": "neutral",
-        "reliability": "high"
-      },
-      "Petroleum & Energy": {
-        "signals": [
-          {
-            "ticker": "SLB",
-            "company": "Schlumberger Limited",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Secured major integrated reservoir services framework deal with Venezuela, diversifying oilfield services revenue streams.",
-            "key_themes": [
-              "Venezuela operations expansion",
-              "integrated services contracts"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "XOM",
-            "company": "ExxonMobil Corporation",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Geopolitical tensions at Strait of Hormuz supporting crude prices at $91.53/bbl, benefiting integrated oil majors' upstream margins.",
-            "key_themes": [
-              "crude price support",
-              "supply disruption premium"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron Corporation",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Geopolitical tensions at Strait of Hormuz supporting crude prices at $91.53/bbl, benefiting integrated oil majors' upstream margins.",
-            "key_themes": [
-              "crude price support",
-              "supply disruption premium"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "BP",
-            "company": "BP plc",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Sustained refining margins driven by global refinery undersupply (5M bpd below year-earlier levels) amid Middle East constraints.",
-            "key_themes": [
-              "refining margin expansion",
-              "supply shortage"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "SHEL",
-            "company": "Shell plc",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Sustained refining margins driven by global refinery undersupply (5M bpd below year-earlier levels) amid Middle East constraints.",
-            "key_themes": [
-              "refining margin expansion",
-              "supply shortage"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          }
-        ],
-        "prices_snapshot": {
-          "SLB": 53.209999084472656,
-          "XOM": 165.55999755859375,
-          "CVX": 205.74000549316406,
-          "BP": 43.40999984741211,
-          "SHEL": 92.01000213623047
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Healthcare": {
-        "signals": [
-          {
-            "ticker": "JNJ",
-            "company": "Johnson & Johnson",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Rare disease clinical trial success demonstrates pipeline strength in underserved patient populations with high unmet needs.",
-            "key_themes": [
-              "rare disease innovation",
-              "clinical trial success",
-              "patient outcomes"
-            ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Article [1] describes a rare disease clinical trial but does not identify Johnson & Johnson as the company involved. The article does not mention JNJ at all.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "PFE",
-            "company": "Pfizer",
-            "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Vaccine safety questioning by influential public health officials undermines confidence in immunization portfolio and government relationships.",
-            "key_themes": [
-              "vaccine hesitancy",
-              "public health headwinds",
-              "regulatory uncertainty"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "MRK",
-            "company": "Merck",
-            "sentiment": "bearish",
-            "conviction": 65,
-            "rationale": "Food safety system failures and government oversight erosion create reputational and regulatory risks for vaccine and public health divisions.",
-            "key_themes": [
-              "regulatory erosion",
-              "public health concerns",
-              "food safety failures"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [3] discusses food safety system failures related to Cyclospora contamination, not vaccine divisions. Merck is not mentioned in the article. The rationale incorrectly connects food safety failures to vaccine/public health divisions.",
-            "supporting_article": null
-          },
-          {
-            "ticker": "TMO",
-            "company": "Thermo Fisher Scientific",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Food safety contamination incident may increase demand for diagnostic and testing services, but regulatory environment remains uncertain.",
-            "key_themes": [
-              "diagnostic opportunity",
-              "regulatory uncertainty"
-            ],
-            "time_horizon": "short-term",
-            "verified": false,
-            "verification_issue": "While article [3] covers food safety contamination, Thermo Fisher Scientific is not mentioned. The rationale speculates about diagnostic opportunity but this is not substantiated by the source material.",
-            "supporting_article": null
-          }
-        ],
-        "prices_snapshot": {
-          "JNJ": 271.1099853515625,
-          "PFE": 27.25,
-          "MRK": 135.1699981689453,
-          "TMO": 589.0399780273438
-        },
-        "sector_sentiment": "bearish",
-        "reliability": "low"
-      },
-      "Finance": {
-        "signals": [
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Tariff uncertainty and trade negotiation volatility create mixed near-term outlook for banking sector",
-            "key_themes": [
-              "trade policy",
-              "economic uncertainty"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "BAC",
-            "company": "Bank of America",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "Tariff negotiations with Canada on hold; financial sector faces macro headwinds from trade tensions",
-            "key_themes": [
-              "trade policy",
-              "macro volatility"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "GS",
-            "company": "Goldman Sachs",
-            "sentiment": "neutral",
-            "conviction": 40,
-            "rationale": "Tech sector volatility from AI concerns may reduce M&A and capital markets activity near-term",
-            "key_themes": [
-              "tech volatility",
-              "capital markets"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "neutral",
-            "conviction": 40,
-            "rationale": "AI sector rout creates uncertainty for wealth management and capital markets fee generation",
-            "key_themes": [
-              "tech volatility",
-              "market uncertainty"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          }
-        ],
-        "prices_snapshot": {
-          "JPM": 363.25,
-          "BAC": 64.2300033569336,
-          "GS": 1040.469970703125,
-          "MS": 217.5500030517578
-        },
-        "sector_sentiment": "neutral",
-        "reliability": "high"
-      }
-    }
-  },
-  {
     "run_date": "2026-08-20",
     "industries": {
       "Technology": {
@@ -29016,6 +28717,313 @@
           "MA": 684.4299926757812
         },
         "sector_sentiment": "neutral",
+        "reliability": "medium"
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-29",
+    "industries": {
+      "Technology": {
+        "signals": [
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's organic traffic generation capability threatens Google Search dominance; urgent competitive pressure to monetize AI search integration.",
+            "key_themes": [
+              "AI search disruption",
+              "organic traffic displacement",
+              "competitive threat"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "ChatGPT demonstrating strong organic traffic acquisition and content recommendation capabilities validates OpenAI partnership value proposition.",
+            "key_themes": [
+              "AI monetization",
+              "ChatGPT adoption",
+              "search alternative"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "META",
+            "company": "Meta Platforms Inc.",
+            "sentiment": "bearish",
+            "conviction": 65,
+            "rationale": "Article 6 reveals Sony using personal data for AI training without explicit consent; regulatory scrutiny on data-driven AI training threatens Meta's data-centric business model.",
+            "key_themes": [
+              "data privacy regulation",
+              "AI training liability",
+              "regulatory risk"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article 6 discusses Sony/PlayStation data practices, not Meta. The rationale misapplies Sony's specific privacy issue to Meta's business model without evidence that Meta engaged in similar undisclosed data collection for AI training.",
+            "supporting_article": 6
+          }
+        ],
+        "prices_snapshot": {
+          "GOOGL": 287.260009765625,
+          "MSFT": 462.135009765625,
+          "META": 727.219970703125
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Petroleum & Energy": {
+        "signals": [
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "UAE economy surge driven by oil output jump supports upstream production valuations and cash flow",
+            "key_themes": [
+              "OPEC production expansion",
+              "emerging market growth",
+              "upstream demand"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "XOM",
+            "company": "Exxon Mobil",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "UAE's 9.4% 2027 GDP growth tied to rising oil production creates favorable commodity demand backdrop",
+            "key_themes": [
+              "oil demand growth",
+              "OPEC production ramp",
+              "emerging market activity"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "SLB",
+            "company": "Schlumberger",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "UAE oil production expansion signals increased oilfield services demand for drilling and completion work",
+            "key_themes": [
+              "capex cycle acceleration",
+              "production growth support",
+              "services demand"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [1] confirms UAE oil production is rising in 2027, but does not specify whether this expansion will require increased oilfield services, drilling, or completion work. The claim about 'capex cycle acceleration' and 'oilfield services demand' is inferred rather than directly stated.",
+            "supporting_article": 1
+          }
+        ],
+        "prices_snapshot": {
+          "COP": 139.09500122070312,
+          "XOM": 162.8000030517578,
+          "SLB": 47.275001525878906
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Healthcare": {
+        "signals": [
+          {
+            "ticker": "PFE",
+            "company": "Pfizer Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Tripledemic threat increases demand for flu, COVID, and RSV vaccines and treatments.",
+            "key_themes": [
+              "vaccine demand",
+              "respiratory illness surge",
+              "winter seasonality"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "MRK",
+            "company": "Merck & Co.",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "RSV vaccine portfolio positioned to capture market share from concurrent respiratory illness outbreak.",
+            "key_themes": [
+              "RSV market opportunity",
+              "vaccine competition",
+              "winter demand"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "TMO",
+            "company": "Thermo Fisher Scientific",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "Tripledemic drives increased testing demand; CDC emphasizes testing and treatment over vaccines.",
+            "key_themes": [
+              "diagnostic testing surge",
+              "COVID/flu/RSV detection kits",
+              "healthcare utilization"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "RSV vaccine presence may benefit but limited direct exposure compared to pure-play vaccine manufacturers.",
+            "key_themes": [
+              "RSV vaccine",
+              "diversified portfolio",
+              "moderate exposure"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "LLY",
+            "company": "Eli Lilly",
+            "sentiment": "neutral",
+            "conviction": 35,
+            "rationale": "Article on diet and mental health speculative; insufficient evidence to drive investment signal.",
+            "key_themes": [
+              "mental health research",
+              "early-stage evidence",
+              "uncertain relevance"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          }
+        ],
+        "prices_snapshot": {
+          "PFE": 26.617900848388672,
+          "MRK": 137.7100067138672,
+          "TMO": 726.1099853515625,
+          "JNJ": 258.4100036621094,
+          "LLY": 1342.8399658203125
+        },
+        "sector_sentiment": "bullish",
+        "reliability": "high"
+      },
+      "Finance": {
+        "signals": [
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Banking sector faces uncertainty from AI volatility and market swings; potential advisory fees offset by trading headwinds.",
+            "key_themes": [
+              "market volatility",
+              "AI sector uncertainty",
+              "investment banking"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "GS",
+            "company": "Goldman Sachs",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Tech-heavy trading desk exposure to AI rout; uncertain positioning as market reassesses AI valuations.",
+            "key_themes": [
+              "trading volatility",
+              "AI sector selloff",
+              "tech exposure"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "neutral",
+            "conviction": 43,
+            "rationale": "Significant wealth management and trading revenues impacted by broad market uncertainty and AI sector corrections.",
+            "key_themes": [
+              "market volatility",
+              "AI uncertainty",
+              "wealth management"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "V",
+            "company": "Visa",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Payment volumes may soften if market uncertainty dampens consumer spending; no direct AI exposure benefit or risk.",
+            "key_themes": [
+              "market uncertainty",
+              "consumer spending"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale speculates about consumer spending impacts from market uncertainty, but no source articles contain data or analysis linking the AI sector selloff to consumer spending or payment volume trends",
+            "supporting_article": null
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Similar positioning to Visa; macro uncertainty presents near-term headwind but no sector-specific catalysts.",
+            "key_themes": [
+              "market uncertainty",
+              "consumer spending"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale speculates about consumer spending impacts from market uncertainty, but no source articles contain data or analysis linking the AI sector selloff to consumer spending or payment volume trends",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "JPM": 311.39990234375,
+          "GS": 816.973876953125,
+          "MS": 167.6199951171875,
+          "V": 446.3900146484375,
+          "MA": 682.27001953125
+        },
+        "sector_sentiment": "bearish",
         "reliability": "medium"
       }
     }
