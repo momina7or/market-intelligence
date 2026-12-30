@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-29",
-  "run_time": "2026-12-29T15:37:33.044615Z",
+  "run_date": "2026-12-30",
+  "run_time": "2026-12-30T14:53:10.603640Z",
   "results": {
     "Technology": {
       "articles": [
@@ -29,27 +29,27 @@
           "sentiment_hint": "neutral"
         },
         {
-          "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-          "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there [&#8230;]",
-          "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+          "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+          "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
           "source": "Theverge",
-          "published": "29 Dec 2026",
+          "published": "30 Dec 2026",
+          "sentiment_hint": "bullish"
+        },
+        {
+          "title": "SwitchBot\u2019s new AI Art Frame made me rethink color E Ink",
+          "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the [&#8230;]",
+          "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+          "source": "Theverge",
+          "published": "30 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "A new app tries to redefine your relationship with phone calls",
-          "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously [&#8230;]",
-          "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+          "title": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
+          "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
           "source": "Theverge",
-          "published": "29 Dec 2026",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "title": "PlayStation has been training AI on your personal data for months",
-          "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-          "source": "Theverge",
-          "published": "29 Dec 2026",
+          "published": "30 Dec 2026",
           "sentiment_hint": "neutral"
         }
       ],
@@ -58,104 +58,103 @@
           {
             "ticker": "GOOGL",
             "company": "Alphabet Inc.",
-            "sentiment": "bullish",
+            "sentiment": "bearish",
             "conviction": 72,
-            "rationale": "ChatGPT's organic traffic generation capability threatens Google Search dominance; urgent competitive pressure to monetize AI search integration.",
+            "rationale": "FBI investigating cyberattack on Gemini AI models with stolen code from recent releases poses reputational and security risks.",
             "key_themes": [
-              "AI search disruption",
-              "organic traffic displacement",
-              "competitive threat"
+              "cybersecurity breach",
+              "AI model vulnerability",
+              "regulatory scrutiny"
             ],
             "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 2
+            "supporting_article": 4
+          },
+          {
+            "ticker": "NVDA",
+            "company": "NVIDIA Corporation",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "Neocloud customers funded by NVIDIA face potential abandonment in 2027 as chipmaker may reduce ecosystem support and financing.",
+            "key_themes": [
+              "customer support risk",
+              "AI infrastructure uncertainty",
+              "ecosystem dependency"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": "Article discusses potential challenges in 2027 for neoclouds, but does not explicitly state NVIDIA will 'abandon' or 'reduce support' to funded companies\u2014only notes the industry 'is poised for a tumultuous 2027'",
+            "supporting_article": 6
           },
           {
             "ticker": "MSFT",
             "company": "Microsoft Corporation",
             "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "ChatGPT demonstrating strong organic traffic acquisition and content recommendation capabilities validates OpenAI partnership value proposition.",
-            "key_themes": [
-              "AI monetization",
-              "ChatGPT adoption",
-              "search alternative"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "META",
-            "company": "Meta Platforms Inc.",
-            "sentiment": "bearish",
             "conviction": 65,
-            "rationale": "Article 6 reveals Sony using personal data for AI training without explicit consent; regulatory scrutiny on data-driven AI training threatens Meta's data-centric business model.",
+            "rationale": "ChatGPT gaining organic traffic through AI-generated recommendations positions OpenAI partnership favorably for enterprise adoption growth.",
             "key_themes": [
-              "data privacy regulation",
-              "AI training liability",
-              "regulatory risk"
+              "AI search integration",
+              "organic reach expansion",
+              "competitive advantage"
             ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article 6 discusses Sony/PlayStation data practices, not Meta. The rationale misapplies Sony's specific privacy issue to Meta's business model without evidence that Meta engaged in similar undisclosed data collection for AI training.",
-            "supporting_article": 6
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": "Article demonstrates ChatGPT recommending content organically, but does not explicitly connect this to 'enterprise adoption growth' or quantify competitive advantage claims",
+            "supporting_article": 2
           }
         ],
-        "summary": "AI tools are rapidly transforming content discovery and creation ecosystems, with ChatGPT demonstrating ability to displace traditional search traffic. However, emerging privacy concerns around personal data usage for AI training pose regulatory risks to data-dependent tech platforms. The sector shows mixed signals: AI innovation opportunity offset by compliance and competitive pressures.",
+        "summary": "The AI sector shows mixed signals with security concerns emerging around Google's Gemini models offsetting broader momentum in AI-driven content and search applications. Microsoft benefits from ChatGPT's expanding influence, while NVIDIA faces potential headwinds from reduced support of its neocloud ecosystem partners. Open-source AI tools gaining traction may democratize AI access but could pressure proprietary model valuations.",
         "risks": [
-          "regulatory crackdown on AI training data practices",
-          "search market disruption from AI alternatives",
-          "privacy liability for personal data monetization",
-          "unclear AI tool monetization models"
+          "AI model security breaches and regulatory investigation",
+          "NVIDIA ecosystem fragmentation and customer attrition",
+          "Open-source AI commoditizing high-margin proprietary models",
+          "Concentration risk if major AI providers face compliance issues"
         ],
         "sector_sentiment": "neutral",
         "verification": {
           "overall_reliability": "medium",
           "flags": [
-            "META signal conflates Sony's specific PlayStation privacy violation with Meta's data practices without supporting evidence",
-            "META rationale assumes regulatory scrutiny on Sony's actions will necessarily threaten Meta's model, but no article establishes this causal link",
-            "GOOGL signal describes ChatGPT as threatening Google Search, but Article 2 only shows ChatGPT recommending content\u2014it does not establish this as a systematic threat to Google's search dominance"
+            "NVDA rationale overstates the article's claim\u2014'may reduce ecosystem support and financing' is analyst inference rather than stated in source",
+            "MSFT rationale extrapolates 'enterprise adoption growth' from a single anecdotal example without supporting evidence in articles"
           ],
-          "ungrounded_count": 1
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "GOOGL": 287.260009765625,
-        "MSFT": 462.135009765625,
-        "META": 727.219970703125
+        "GOOGL": 284.1000061035156,
+        "NVDA": 138.03990173339844,
+        "MSFT": 463.625
       },
       "spot_check": {
-        "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
-        "summary": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? \n\n You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever clipboard trick, or a mechanic in an old game. Until recently, finding out meant months of learning disassemblers and reading assembly code. A new open-source project called REA changes that. It has earned more than 430,000 stars on GitHub, and in this guide ",
-        "url": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
-        "source": "Feedburner",
-        "published": "05 Nov 2026",
-        "sentiment_hint": "neutral",
+        "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "source": "Theverge",
+        "published": "30 Dec 2026",
+        "sentiment_hint": "bullish",
         "related_signal": {
           "ticker": "GOOGL",
           "company": "Alphabet Inc.",
-          "sentiment": "bullish",
+          "sentiment": "bearish",
           "conviction": 72,
-          "rationale": "ChatGPT's organic traffic generation capability threatens Google Search dominance; urgent competitive pressure to monetize AI search integration.",
+          "rationale": "FBI investigating cyberattack on Gemini AI models with stolen code from recent releases poses reputational and security risks.",
           "key_themes": [
-            "AI search disruption",
-            "organic traffic displacement",
-            "competitive threat"
+            "cybersecurity breach",
+            "AI model vulnerability",
+            "regulatory scrutiny"
           ],
           "time_horizon": "medium-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 2
+          "supporting_article": 4
         },
-        "haiku_sentiment": "bullish",
-        "haiku_rationale": "ChatGPT's organic traffic generation capability threatens Google Search dominance; urgent competitive pressure to monetize AI search integration.",
+        "haiku_sentiment": "bearish",
+        "haiku_rationale": "FBI investigating cyberattack on Gemini AI models with stolen code from recent releases poses reputational and security risks.",
         "haiku_themes": [
-          "AI search disruption",
-          "organic traffic displacement",
-          "competitive threat"
+          "cybersecurity breach",
+          "AI model vulnerability",
+          "regulatory scrutiny"
         ]
       },
       "config": {
@@ -175,33 +174,41 @@
     "Petroleum & Energy": {
       "articles": [
         {
-          "title": "UAE\u2019s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
-          "summary": "The economy of the United Arab Emirates (UAE) is set to grow by 9.4% in 2027, rebounding from expected real GDP growth of 1.3% in 2026, amid rising oil production and strengthening non-oil activity, the central bank CBUAE said in its Quarterly Economic Review. The stronger 2027 outlook reflects expected higher oil production alongside faster growth in non-hydrocarbon GDP, said the central bank of the UAE, which left OPEC effective May 2026, at the peak of the Hormuz crisis, to pursue expansion o",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
+          "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+          "summary": "Europe\u2019s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to ease supply concerns.\u00a0\u00a0 The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe\u2019s gas trading, fell by 0.35% on Wednesday morning Amsterdam time, falling below $68 (64 euros) per megawatt-hour (MWh) for the first time since Augus",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
           "source": "Oilprice",
-          "published": "29 Dec 2026",
+          "published": "30 Dec 2026",
           "sentiment_hint": "bullish"
         },
         {
-          "title": "Why Trump Is Taking Aim at Cuba\u2019s Drone Arsenal",
-          "summary": "US strikes against Cuba have marked a dramatic escalation in Washington\u2019s campaign against the Caribbean island\u2019s communist government, with the Trump administration signaling that military pressure could continue until Havana makes major political concessions. President Donald Trump said on December 28 that the US military operation had accomplished its objective, describing strikes on a naval facility in Havana as successful while warning Cuba against retaliation. Washington says the operation",
-          "url": "https://oilprice.com/Geopolitics/North-America/Why-Trump-Is-Taking-Aim-at-Cubas-Drone-Arsenal.html",
+          "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+          "summary": "The Iran-backed Houthis in Yemen have claimed attacks on energy facilities in Saudi Arabia and warned that all Saudi ports on the Red Sea could become a \u201ctheatre of military operations\u201d, amid ongoing hostilities and threats to the Middle East\u2019s oil supply.\u00a0 The Houthis have attacked two energy storage facilities at Jazan and Najran in southwestern Saudi Arabia, Houthi military spokesman Yahya Saree said, as carried by Al Jazeera. The Iran-aligned group also claimed responsibility for attacks on ",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
           "source": "Oilprice",
-          "published": "29 Dec 2026",
-          "sentiment_hint": "bullish"
+          "published": "30 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
-          "title": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
-          "summary": "The UK needs to start stockpiling black mass from shredded discarded lithium-ion batteries to help domestic battery recyclers source the critical minerals, an executive at the UK\u2019s Recyclus Group told the Financial Times on Tuesday. Britain exports every year up to 10,000 tons of black mass, the metal-rich powder recovered from end-of-life batteries, according to estimates by industry experts cited by FT. The UK exports continue despite the UK\u2019s ambitious battery strategy to have 20% of total an",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html",
+          "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+          "summary": "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said. One of the tankers exploded near Oman\u2019s Musandam Peninsula east of the Strait of Hormuz, while the other exploded west of the chokepoint, the IRGC Navy said in a statement carried by Iranian media today. The tankers, which were \u201csmuggling oil via unauthorized, fabricated routes south of the Strait of Ho",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
           "source": "Oilprice",
-          "published": "29 Dec 2026",
-          "sentiment_hint": "bearish"
+          "published": "30 Dec 2026",
+          "sentiment_hint": "neutral"
         },
         {
           "title": "Inch Cape offshore wind farm delivers first power to UK grid",
           "summary": "Inch Cape offshore wind farm has delivered electricity to the UK national grid for the first time, marking a key step for the project.",
           "url": "https://www.energymonitor.ai/news/inch-cape-offshore-wind-farm-first-power/",
+          "source": "Energymonitor",
+          "published": "29 Dec 2026",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "title": "Envision Energy, DHL to boost wind O&M supply chain in T\u00fcrkiye",
+          "summary": "Envision Energy has entered a partnership with DHL for strengthening the operations and maintenance (O&amp;M) supply chain for wind farms in T\u00fcrkiye.",
+          "url": "https://www.energymonitor.ai/news/envision-energy-dhl-wind-om-supply-chain-turkiye/",
           "source": "Energymonitor",
           "published": "29 Dec 2026",
           "sentiment_hint": "neutral"
@@ -213,117 +220,181 @@
           "source": "Energymonitor",
           "published": "28 Dec 2026",
           "sentiment_hint": "neutral"
-        },
-        {
-          "title": "Masdar and SOCAR Green open 445MW Bilasuvar PV plant in Azerbaijan",
-          "summary": "Masdar and SOCAR Green have inaugurated the 445MW Bilasuvar solar photovoltaic (PV) plant located in Azerbaijan.",
-          "url": "https://www.energymonitor.ai/news/masdar-socar-open-bilasuvar-plant/",
-          "source": "Energymonitor",
-          "published": "28 Dec 2026",
-          "sentiment_hint": "neutral"
         }
       ],
       "analysis": {
         "signals": [
           {
+            "ticker": "XOM",
+            "company": "Exxon Mobil Corporation",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Geopolitical tensions in Red Sea and Strait of Hormuz elevate oil supply risk premium and support crude prices.",
+            "key_themes": [
+              "supply disruption",
+              "geopolitical risk",
+              "tanker attacks"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "CVX",
+            "company": "Chevron Corporation",
+            "sentiment": "bullish",
+            "conviction": 70,
+            "rationale": "Middle East supply threats from Houthi and Iran incidents create oil price support benefiting integrated majors.",
+            "key_themes": [
+              "supply disruption",
+              "geopolitical risk",
+              "crude upside"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "BP",
+            "company": "BP plc",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Red Sea shipping threats and tanker incidents support oil prices; European gas weakness partially offset by crude gains.",
+            "key_themes": [
+              "supply disruption",
+              "geopolitical risk",
+              "shipping risk"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "SHEL",
+            "company": "Shell plc",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Oil upside from geopolitical tensions offset by European LNG oversupply and collapsing gas prices below $68/MWh.",
+            "key_themes": [
+              "supply disruption",
+              "LNG oversupply",
+              "gas weakness"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "ticker": "TTE",
+            "company": "TotalEnergies SE",
+            "sentiment": "neutral",
+            "conviction": 52,
+            "rationale": "Oil supply risks benefit crude assets, but European gas price collapse to 18-month lows pressures downstream gas operations.",
+            "key_themes": [
+              "supply disruption",
+              "gas oversupply",
+              "LNG weakness"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
             "ticker": "COP",
             "company": "ConocoPhillips",
             "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "UAE economy surge driven by oil output jump supports upstream production valuations and cash flow",
+            "conviction": 71,
+            "rationale": "Houthi attacks on Saudi facilities and Strait of Hormuz incidents create crude supply risk and price support.",
             "key_themes": [
-              "OPEC production expansion",
-              "emerging market growth",
-              "upstream demand"
+              "supply disruption",
+              "geopolitical risk",
+              "oil upside"
             ],
-            "time_horizon": "medium-term",
+            "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "XOM",
-            "company": "Exxon Mobil",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "UAE's 9.4% 2027 GDP growth tied to rising oil production creates favorable commodity demand backdrop",
-            "key_themes": [
-              "oil demand growth",
-              "OPEC production ramp",
-              "emerging market activity"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "SLB",
-            "company": "Schlumberger",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "UAE oil production expansion signals increased oilfield services demand for drilling and completion work",
-            "key_themes": [
-              "capex cycle acceleration",
-              "production growth support",
-              "services demand"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [1] confirms UAE oil production is rising in 2027, but does not specify whether this expansion will require increased oilfield services, drilling, or completion work. The claim about 'capex cycle acceleration' and 'oilfield services demand' is inferred rather than directly stated.",
-            "supporting_article": 1
+            "supporting_article": [
+              2,
+              3
+            ]
           }
         ],
-        "summary": "Oil majors face mixed signals: UAE's oil production surge and 9.4% GDP growth in 2027 supports commodity demand and oilfield services activity, benefiting upstream producers and service companies. However, the broader macro environment shows accelerating renewable energy deployment (Inch Cape wind, Bilasuvar solar, Ares renewable acquisition) and energy transition investment that structurally pressures long-term hydrocarbon demand.",
+        "summary": "Escalating geopolitical tensions in the Middle East\u2014including Houthi attacks on Saudi energy infrastructure and Iranian incidents near the Strait of Hormuz\u2014provide significant upside support for crude oil prices, benefiting integrated oil majors and independents. This positive backdrop for oil is partially offset by European natural gas oversupply driven by warm weather forecasts and strong LNG inflows, creating headwinds for gas-heavy operators. The sector faces a mixed outlook with crude-focused names favored over gas-exposed integrated players in the near term.",
         "risks": [
-          "Energy transition reducing long-term oil demand",
-          "Geopolitical volatility (Cuba military escalation, Hormuz risks)",
-          "Renewable energy cost curves continuing to decline competitively",
-          "OPEC production dynamics uncertain post-2026 Hormuz crisis"
+          "Escalation in Middle East conflicts could trigger supply shocks or strategic reserve releases, destabilizing price gains",
+          "Continued European LNG inflows and warm winter weather could further depress natural gas prices below current levels",
+          "Geopolitical tensions may be resolved quickly, eliminating oil risk premium and reversing short-term price support",
+          "Renewable energy acceleration (offshore wind projects expanding) increases long-term structural headwinds for oil/gas majors"
         ],
-        "sector_sentiment": "neutral",
+        "sector_sentiment": "bullish",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "SLB rationale extrapolates beyond source material: article confirms oil production growth but does not discuss oilfield services demand or capex implications"
-          ],
-          "ungrounded_count": 1
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "COP": 139.09500122070312,
-        "XOM": 162.8000030517578,
-        "SLB": 47.275001525878906
+        "XOM": 161.60499572753906,
+        "CVX": 213.25999450683594,
+        "BP": 43.91999816894531,
+        "SHEL": 98.9800033569336,
+        "TTE": 85.56999969482422,
+        "COP": 138.7449951171875
       },
       "spot_check": {
-        "title": "UAE\u2019s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
-        "summary": "The economy of the United Arab Emirates (UAE) is set to grow by 9.4% in 2027, rebounding from expected real GDP growth of 1.3% in 2026, amid rising oil production and strengthening non-oil activity, the central bank CBUAE said in its Quarterly Economic Review. The stronger 2027 outlook reflects expected higher oil production alongside faster growth in non-hydrocarbon GDP, said the central bank of the UAE, which left OPEC effective May 2026, at the peak of the Hormuz crisis, to pursue expansion o",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
+        "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+        "summary": "Europe\u2019s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to ease supply concerns.\u00a0\u00a0 The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe\u2019s gas trading, fell by 0.35% on Wednesday morning Amsterdam time, falling below $68 (64 euros) per megawatt-hour (MWh) for the first time since Augus",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
         "source": "Oilprice",
-        "published": "29 Dec 2026",
+        "published": "30 Dec 2026",
         "sentiment_hint": "bullish",
         "related_signal": {
-          "ticker": "COP",
-          "company": "ConocoPhillips",
+          "ticker": "XOM",
+          "company": "Exxon Mobil Corporation",
           "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "UAE economy surge driven by oil output jump supports upstream production valuations and cash flow",
+          "rationale": "Geopolitical tensions in Red Sea and Strait of Hormuz elevate oil supply risk premium and support crude prices.",
           "key_themes": [
-            "OPEC production expansion",
-            "emerging market growth",
-            "upstream demand"
+            "supply disruption",
+            "geopolitical risk",
+            "tanker attacks"
           ],
-          "time_horizon": "medium-term",
+          "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 1
+          "supporting_article": [
+            2,
+            3
+          ]
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "UAE economy surge driven by oil output jump supports upstream production valuations and cash flow",
+        "haiku_rationale": "Geopolitical tensions in Red Sea and Strait of Hormuz elevate oil supply risk premium and support crude prices.",
         "haiku_themes": [
-          "OPEC production expansion",
-          "emerging market growth",
-          "upstream demand"
+          "supply disruption",
+          "geopolitical risk",
+          "tanker attacks"
         ]
       },
       "config": {
@@ -374,88 +445,72 @@
             "company": "Pfizer Inc.",
             "sentiment": "bullish",
             "conviction": 72,
-            "rationale": "Tripledemic threat increases demand for flu, COVID, and RSV vaccines and treatments.",
+            "rationale": "Tripledemic respiratory threats create near-term demand for flu, COVID, and RSV vaccines and treatments.",
             "key_themes": [
               "vaccine demand",
-              "respiratory illness surge",
-              "winter seasonality"
+              "respiratory disease treatment",
+              "winter season opportunity"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 3
+            "supporting_article": 2
           },
           {
             "ticker": "MRK",
             "company": "Merck & Co.",
             "sentiment": "bullish",
             "conviction": 68,
-            "rationale": "RSV vaccine portfolio positioned to capture market share from concurrent respiratory illness outbreak.",
+            "rationale": "RSV vaccine and respiratory disease portfolio positioned to benefit from tripledemic outbreak this winter.",
             "key_themes": [
-              "RSV market opportunity",
-              "vaccine competition",
-              "winter demand"
+              "RSV vaccine sales",
+              "respiratory illness treatment",
+              "seasonal demand spike"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 3
+            "supporting_article": 2
           },
           {
             "ticker": "TMO",
             "company": "Thermo Fisher Scientific",
             "sentiment": "bullish",
             "conviction": 65,
-            "rationale": "Tripledemic drives increased testing demand; CDC emphasizes testing and treatment over vaccines.",
+            "rationale": "CDC focus on testing for flu, COVID, and RSV drives demand for diagnostic platforms and testing kits.",
             "key_themes": [
-              "diagnostic testing surge",
-              "COVID/flu/RSV detection kits",
-              "healthcare utilization"
+              "diagnostic testing",
+              "respiratory disease screening",
+              "clinical demand"
             ],
             "time_horizon": "short-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "JNJ",
-            "company": "Johnson & Johnson",
-            "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "RSV vaccine presence may benefit but limited direct exposure compared to pure-play vaccine manufacturers.",
-            "key_themes": [
-              "RSV vaccine",
-              "diversified portfolio",
-              "moderate exposure"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
+            "supporting_article": 2
           },
           {
             "ticker": "LLY",
-            "company": "Eli Lilly",
+            "company": "Eli Lilly & Co.",
             "sentiment": "neutral",
-            "conviction": 35,
-            "rationale": "Article on diet and mental health speculative; insufficient evidence to drive investment signal.",
+            "conviction": 42,
+            "rationale": "Mental health research interest noted but evidence remains inconclusive; long-term opportunity unclear.",
             "key_themes": [
-              "mental health research",
-              "early-stage evidence",
-              "uncertain relevance"
+              "psychiatry research",
+              "mental health nutrition link",
+              "early-stage investigation"
             ],
             "time_horizon": "long-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 1
+            "supporting_article": 0
           }
         ],
-        "summary": "The tripledemic of flu, COVID, and RSV presents near-term bullish signals for vaccine and diagnostic manufacturers, particularly Pfizer, Merck, and Thermo Fisher, as testing and treatment demand accelerates heading into winter. The mental health diet article and yogurt litigation remain too speculative or immaterial to impact healthcare investment theses. Overall sector sentiment remains cautiously bullish driven by seasonal respiratory illness dynamics.",
+        "summary": "The tripledemic of flu, COVID, and RSV creates near-term bullish tailwinds for vaccine and diagnostic manufacturers heading into winter 2026-27. Vaccine-centric players and diagnostics firms are positioned to benefit from increased testing and treatment demand, though CDC de-emphasis of vaccination messaging presents a minor headwind. Longer-term mental health research opportunities remain speculative.",
         "risks": [
-          "Vaccine uptake lower than historical patterns if CDC messaging continues de-emphasizing immunization",
-          "Litigation risks from product liability (yogurt case precedent) could create valuation pressures across consumer health",
-          "Tripledemic severity may underwhelm expectations, reducing actual testing and treatment volumes",
-          "Regulatory scrutiny on vaccine safety or labeling claims amid declining public trust"
+          "CDC vaccine messaging underperformance",
+          "vaccine efficacy concerns if disease severity lower than expected",
+          "regulatory pricing pressure on vaccines",
+          "consumer litigation regarding food labeling unrelated to core healthcare"
         ],
         "sector_sentiment": "bullish",
         "verification": {
@@ -465,11 +520,10 @@
         }
       },
       "prices_snapshot": {
-        "PFE": 26.617900848388672,
-        "MRK": 137.7100067138672,
-        "TMO": 726.1099853515625,
-        "JNJ": 258.4100036621094,
-        "LLY": 1342.8399658203125
+        "PFE": 26.704999923706055,
+        "MRK": 138.2899932861328,
+        "TMO": 728.014404296875,
+        "LLY": 1350.31005859375
       },
       "spot_check": {
         "title": "Can Diet Weaken, or Strengthen, Mental Health?",
@@ -483,23 +537,23 @@
           "company": "Pfizer Inc.",
           "sentiment": "bullish",
           "conviction": 72,
-          "rationale": "Tripledemic threat increases demand for flu, COVID, and RSV vaccines and treatments.",
+          "rationale": "Tripledemic respiratory threats create near-term demand for flu, COVID, and RSV vaccines and treatments.",
           "key_themes": [
             "vaccine demand",
-            "respiratory illness surge",
-            "winter seasonality"
+            "respiratory disease treatment",
+            "winter season opportunity"
           ],
           "time_horizon": "short-term",
           "verified": true,
           "verification_issue": null,
-          "supporting_article": 3
+          "supporting_article": 2
         },
         "haiku_sentiment": "bullish",
-        "haiku_rationale": "Tripledemic threat increases demand for flu, COVID, and RSV vaccines and treatments.",
+        "haiku_rationale": "Tripledemic respiratory threats create near-term demand for flu, COVID, and RSV vaccines and treatments.",
         "haiku_themes": [
           "vaccine demand",
-          "respiratory illness surge",
-          "winter seasonality"
+          "respiratory disease treatment",
+          "winter season opportunity"
         ]
       },
       "config": {
@@ -519,28 +573,28 @@
     "Finance": {
       "articles": [
         {
-          "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-          "summary": "Wall Street\u2019s forecasts largely failed to anticipate the volatile market run in 2026. Here\u2019s what strategists are saying about the year ahead.",
-          "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+          "title": "The Fed, A.I. and Other Big Questions for 2027",
+          "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here\u2019s what DealBook will be watching.",
+          "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
           "source": "Rss",
-          "published": "29 Dec 2026",
-          "sentiment_hint": "bullish"
-        },
-        {
-          "title": "How We\u2019ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
-          "summary": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
-          "url": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
-          "source": "Rss",
-          "published": "29 Dec 2026",
+          "published": "30 Dec 2026",
           "sentiment_hint": "neutral"
         },
         {
-          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-          "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+          "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
+          "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia\u2019s chief was having an affair, setting a spectacular fallout into motion.",
+          "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
           "source": "Rss",
-          "published": "29 Dec 2026",
+          "published": "30 Dec 2026",
           "sentiment_hint": "bearish"
+        },
+        {
+          "title": "America Is Making Drugs Again. Thank GLP-1s.",
+          "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+          "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+          "source": "Rss",
+          "published": "30 Dec 2026",
+          "sentiment_hint": "bullish"
         },
         {
           "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -571,133 +625,142 @@
         "signals": [
           {
             "ticker": "JPM",
-            "company": "JPMorgan Chase",
+            "company": "JPMorgan Chase & Co.",
             "sentiment": "neutral",
             "conviction": 45,
-            "rationale": "Banking sector faces uncertainty from AI volatility and market swings; potential advisory fees offset by trading headwinds.",
+            "rationale": "Banking exposure to tech volatility amid AI uncertainty, but rates remain key driver for investment banking fees.",
             "key_themes": [
-              "market volatility",
-              "AI sector uncertainty",
-              "investment banking"
+              "interest rate outlook",
+              "tech sector volatility",
+              "M&A activity"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 4
+            "supporting_article": [
+              1,
+              4
+            ]
+          },
+          {
+            "ticker": "BAC",
+            "company": "Bank of America",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Similar positioning to JPM; broader market AI selloff creates uncertainty but net interest margin benefits persist.",
+            "key_themes": [
+              "interest rate sensitivity",
+              "market volatility",
+              "deposit dynamics"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
           },
           {
             "ticker": "GS",
             "company": "Goldman Sachs",
             "sentiment": "neutral",
-            "conviction": 42,
-            "rationale": "Tech-heavy trading desk exposure to AI rout; uncertain positioning as market reassesses AI valuations.",
+            "conviction": 48,
+            "rationale": "Investment banking and trading revenues could benefit from M&A activity post-AI panic, but near-term volatility headwind.",
             "key_themes": [
+              "M&A opportunities",
               "trading volatility",
-              "AI sector selloff",
-              "tech exposure"
+              "capital markets"
             ],
-            "time_horizon": "short-term",
+            "time_horizon": "medium-term",
             "verified": true,
             "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "neutral",
-            "conviction": 43,
-            "rationale": "Significant wealth management and trading revenues impacted by broad market uncertainty and AI sector corrections.",
-            "key_themes": [
-              "market volatility",
-              "AI uncertainty",
-              "wealth management"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
+            "supporting_article": [
+              1,
+              4
+            ]
           },
           {
             "ticker": "V",
-            "company": "Visa",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Payment volumes may soften if market uncertainty dampens consumer spending; no direct AI exposure benefit or risk.",
+            "company": "Visa Inc.",
+            "sentiment": "bullish",
+            "conviction": 62,
+            "rationale": "Economic resilience and AI manufacturing boom (GLP-1 factory expansion) supports consumer spending and payment volumes.",
             "key_themes": [
-              "market uncertainty",
+              "economic growth",
+              "domestic manufacturing",
               "consumer spending"
             ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Rationale speculates about consumer spending impacts from market uncertainty, but no source articles contain data or analysis linking the AI sector selloff to consumer spending or payment volume trends",
-            "supporting_article": null
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
           },
           {
             "ticker": "MA",
-            "company": "Mastercard",
-            "sentiment": "neutral",
-            "conviction": 50,
-            "rationale": "Similar positioning to Visa; macro uncertainty presents near-term headwind but no sector-specific catalysts.",
+            "company": "Mastercard Inc.",
+            "sentiment": "bullish",
+            "conviction": 61,
+            "rationale": "Domestic pharmaceutical/biotech factory expansion drives regional economic activity and payment processing growth.",
             "key_themes": [
-              "market uncertainty",
-              "consumer spending"
+              "manufacturing boom",
+              "regional growth",
+              "payment volumes"
             ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Rationale speculates about consumer spending impacts from market uncertainty, but no source articles contain data or analysis linking the AI sector selloff to consumer spending or payment volume trends",
-            "supporting_article": null
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
           }
         ],
-        "summary": "Financial sector faces near-term headwinds from broad AI market volatility and investor uncertainty, particularly impacting tech-exposed trading desks and advisory revenues. Payment processors face potential consumer spending softness amid market turbulence, though long-term fundamentals remain intact. The DeepSeek-triggered correction presents tactical uncertainty but articles suggest panic may be overblown for AI sector leaders.",
+        "summary": "Financial sector faces near-term headwinds from AI-driven market volatility and investor sentiment shifts, with banking revenues pressured but stabilized by persistent rate uncertainty. Payment processors benefit from structural tailwinds of domestic manufacturing resurgence (GLP-1 pharmaceuticals) and underlying consumer spending resilience. Long-term outlook favors capital-light fintech businesses over traditional banks.",
         "risks": [
-          "Continued AI sector volatility and valuation repricing",
-          "Broader market selloff reducing trading volumes and investment banking activity",
-          "Consumer spending deterioration impacting payment volumes",
-          "Regulatory uncertainty around AI chip export controls"
+          "Fed rate trajectory remains uncertain with potential for sharper cuts impacting NIM",
+          "Tech sector contagion spreading to broader equity markets and consumer confidence",
+          "Geopolitical tensions (China AI competition) creating macro uncertainty for global growth"
         ],
-        "sector_sentiment": "bearish",
+        "sector_sentiment": "neutral",
         "verification": {
-          "overall_reliability": "medium",
-          "flags": [
-            "Visa and Mastercard rationales assume a consumer spending transmission mechanism that is not supported by any source articles",
-            "While market volatility from AI sector selloff is documented in articles, the leap to payment volume impacts for V and MA is speculative and lacks evidentiary support"
-          ],
-          "ungrounded_count": 2
+          "overall_reliability": "high",
+          "flags": [],
+          "ungrounded_count": 0
         }
       },
       "prices_snapshot": {
-        "JPM": 311.39990234375,
-        "GS": 816.973876953125,
-        "MS": 167.6199951171875,
-        "V": 446.3900146484375,
-        "MA": 682.27001953125
+        "JPM": 310.4352111816406,
+        "BAC": 46.93000030517578,
+        "GS": 811.4600219726562,
+        "V": 446.6199951171875,
+        "MA": 682.655029296875
       },
       "spot_check": {
-        "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-        "summary": "Wall Street\u2019s forecasts largely failed to anticipate the volatile market run in 2026. Here\u2019s what strategists are saying about the year ahead.",
-        "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+        "title": "A Spy Warning, Trump\u2019s Silence and the Undoing of Nvidia CEO Jensen Huang",
+        "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia\u2019s chief was having an affair, setting a spectacular fallout into motion.",
+        "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
         "source": "Rss",
-        "published": "29 Dec 2026",
-        "sentiment_hint": "bullish",
+        "published": "30 Dec 2026",
+        "sentiment_hint": "bearish",
         "related_signal": {
           "ticker": "V",
-          "company": "Visa",
-          "sentiment": "neutral",
-          "conviction": 50,
-          "rationale": "Payment volumes may soften if market uncertainty dampens consumer spending; no direct AI exposure benefit or risk.",
+          "company": "Visa Inc.",
+          "sentiment": "bullish",
+          "conviction": 62,
+          "rationale": "Economic resilience and AI manufacturing boom (GLP-1 factory expansion) supports consumer spending and payment volumes.",
           "key_themes": [
-            "market uncertainty",
+            "economic growth",
+            "domestic manufacturing",
             "consumer spending"
           ],
-          "time_horizon": "medium-term",
-          "verified": false,
-          "verification_issue": "Rationale speculates about consumer spending impacts from market uncertainty, but no source articles contain data or analysis linking the AI sector selloff to consumer spending or payment volume trends",
-          "supporting_article": null
+          "time_horizon": "long-term",
+          "verified": true,
+          "verification_issue": null,
+          "supporting_article": 3
         },
-        "haiku_sentiment": "neutral",
-        "haiku_rationale": "Payment volumes may soften if market uncertainty dampens consumer spending; no direct AI exposure benefit or risk.",
+        "haiku_sentiment": "bullish",
+        "haiku_rationale": "Economic resilience and AI manufacturing boom (GLP-1 factory expansion) supports consumer spending and payment volumes.",
         "haiku_themes": [
-          "market uncertainty",
+          "economic growth",
+          "domestic manufacturing",
           "consumer spending"
         ]
       },
