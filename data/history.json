@@ -1,295 +1,5 @@
 [
   {
-    "run_date": "2026-08-21",
-    "industries": {
-      "Technology": {
-        "signals": [
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Google Discover AI customization feature demonstrates expanded AI integration across core search/discovery products, enhancing user engagement.",
-            "key_themes": [
-              "AI-powered personalization",
-              "search product enhancement",
-              "user retention"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 5
-          },
-          {
-            "ticker": "MSFT",
-            "company": "Microsoft Corporation",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "ChatGPT's organic traffic generation and integration into search behaviors validates strong enterprise/consumer AI adoption momentum.",
-            "key_themes": [
-              "AI monetization",
-              "search disruption",
-              "ChatGPT adoption"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          }
-        ],
-        "prices_snapshot": {
-          "GOOGL": 340.6700134277344,
-          "MSFT": 481.1499938964844
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Petroleum & Energy": {
-        "signals": [
-          {
-            "ticker": "COP",
-            "company": "ConocoPhillips",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Beetaloo shale basin first gas production imminent; 500 TCF resource could drive LNG export growth for Australian operations.",
-            "key_themes": [
-              "shale gas production",
-              "LNG exports",
-              "resource monetization"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [1] confirms Beetaloo first gas imminent and 500 TCF resource, but does not mention ConocoPhillips specifically or its involvement in the project. The article discusses the basin opportunity generically without naming operators.",
-            "supporting_article": 1
-          },
-          {
-            "ticker": "XOM",
-            "company": "ExxonMobil",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Rising crude prices ($93.50 Brent) from Middle East tensions and Russian refinery disruptions support upstream margins and cash generation.",
-            "key_themes": [
-              "crude price strength",
-              "geopolitical supply risks",
-              "margin expansion"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron",
-            "sentiment": "bullish",
-            "conviction": 70,
-            "rationale": "Oil price rally from Iran sanctions threat and supply disruptions benefits integrated E&P portfolio and downstream refining operations.",
-            "key_themes": [
-              "crude price rally",
-              "supply constraints",
-              "integrated earnings"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "SHEL",
-            "company": "Shell",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Brent crude strength above $93/bbl supports Shell's upstream profitability; geopolitical risks extend price support near-term.",
-            "key_themes": [
-              "Brent price support",
-              "upstream cash flow",
-              "market volatility"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "TTE",
-            "company": "TotalEnergies",
-            "sentiment": "bullish",
-            "conviction": 67,
-            "rationale": "Brazil's Amazon offshore oil discovery validates TTE's pre-salt exploration strategy; new frontier supports long-term production growth.",
-            "key_themes": [
-              "pre-salt exploration",
-              "production growth",
-              "Brazil exposure"
-            ],
-            "time_horizon": "long-term",
-            "verified": false,
-            "verification_issue": "Article [3] describes Brazil's Morpho-1 offshore oil discovery near Amazon but does not mention TotalEnergies specifically or confirm TTE's involvement in this discovery or pre-salt exploration strategy.",
-            "supporting_article": 3
-          },
-          {
-            "ticker": "BP",
-            "company": "BP",
-            "sentiment": "bullish",
-            "conviction": 66,
-            "rationale": "Oil price strength and geopolitical supply risks benefit BP's upstream cash generation amid portfolio optimization efforts.",
-            "key_themes": [
-              "upstream profitability",
-              "supply disruptions",
-              "cash returns"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          }
-        ],
-        "prices_snapshot": {
-          "COP": 134.88999938964844,
-          "XOM": 166.14999389648438,
-          "CVX": 205.77000427246094,
-          "SHEL": 93.6500015258789,
-          "TTE": 90.9000015258789,
-          "BP": 45.13999938964844
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "medium"
-      },
-      "Healthcare": {
-        "signals": [
-          {
-            "ticker": "MRK",
-            "company": "Merck & Co.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Merck's mRNA melanoma vaccine partnership with Moderna shows promising efficacy data, expanding oncology pipeline beyond traditional competencies.",
-            "key_themes": [
-              "oncology expansion",
-              "mRNA technology partnership",
-              "high-risk melanoma indication"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          }
-        ],
-        "prices_snapshot": {
-          "MRK": 148.99000549316406
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      },
-      "Finance": {
-        "signals": [
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase & Co.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "Rising Treasury yields from AI-driven growth expectations support investment banking and trading revenues",
-            "key_themes": [
-              "rising bond yields",
-              "AI investment cycle",
-              "investment banking opportunity"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "GS",
-            "company": "Goldman Sachs Group Inc.",
-            "sentiment": "bullish",
-            "conviction": 70,
-            "rationale": "Elevated Treasury yields and increased capital markets activity benefit trading and advisory divisions",
-            "key_themes": [
-              "rising bond yields",
-              "capital markets activity",
-              "advisory services"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "Higher bond yields strengthen fixed income and equity capital markets revenues across divisions",
-            "key_themes": [
-              "rising bond yields",
-              "trading revenue",
-              "capital markets strength"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "BAC",
-            "company": "Bank of America Corp.",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Elevated yield environment improves net interest margins and investment banking fee generation",
-            "key_themes": [
-              "rising yields",
-              "NIM expansion",
-              "investment banking fees"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "V",
-            "company": "Visa Inc.",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "No direct connection to analyzed news; macro uncertainty from AI volatility creates headwinds",
-            "key_themes": [
-              "macro uncertainty",
-              "market volatility"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "MA",
-            "company": "Mastercard Inc.",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "No direct connection to analyzed news; macro uncertainty from AI volatility creates headwinds",
-            "key_themes": [
-              "macro uncertainty",
-              "market volatility"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          }
-        ],
-        "prices_snapshot": {
-          "JPM": 351.54998779296875,
-          "GS": 1001.9500122070312,
-          "MS": 207.4499969482422,
-          "BAC": 61.86000061035156,
-          "V": 365.7300109863281,
-          "MA": 573.8499755859375
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      }
-    }
-  },
-  {
     "run_date": "2026-08-24",
     "industries": {
       "Technology": {
@@ -29017,6 +28727,427 @@
           "MA": 682.655029296875
         },
         "sector_sentiment": "neutral",
+        "reliability": "high"
+      }
+    }
+  },
+  {
+    "run_date": "2026-12-31",
+    "industries": {
+      "Technology": {
+        "signals": [
+          {
+            "ticker": "AAPL",
+            "company": "Apple Inc.",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Article 4 mentions Apple's 50th anniversary in 2026, but provides no material business impact or forward guidance.",
+            "key_themes": [
+              "brand milestone"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's integration as organic search result generator directly threatens Google's search monetization model and revenue dependency.",
+            "key_themes": [
+              "search disruption",
+              "AI competitive threat",
+              "traffic acquisition shift"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": "Rationale frames as 'bullish' (positive) but the signal describes a threat to Google's business model, which should be bearish for GOOGL, not bullish. Sentiment classification contradicts the rationale logic.",
+            "supporting_article": 2
+          },
+          {
+            "ticker": "META",
+            "company": "Meta Platforms Inc.",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "$27 billion Louisiana AI data center reflects massive infrastructure commitment to compete in AI, signaling confidence in long-term AI ROI potential.",
+            "key_themes": [
+              "AI infrastructure investment",
+              "data center expansion",
+              "energy demands"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "NVDA",
+            "company": "NVIDIA Corporation",
+            "sentiment": "bullish",
+            "conviction": 75,
+            "rationale": "Article 5 references massive AI data center buildout (Meta's $27B project), directly driving demand for GPU and AI computing infrastructure.",
+            "key_themes": [
+              "data center demand",
+              "AI infrastructure",
+              "capex cycle"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "neutral",
+            "conviction": 35,
+            "rationale": "No direct material mention in articles; competitive threat from AI integration shifts (ChatGPT functionality) but insufficient evidence for conviction.",
+            "key_themes": [
+              "AI competition"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Rationale acknowledges 'no direct material mention' but still assigns 35% conviction. While ChatGPT is mentioned in Article 2, ChatGPT is owned by OpenAI (with Microsoft partnership), not Microsoft directly. The connection is too indirect to justify any conviction level.",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "AAPL": 338.5409851074219,
+          "GOOGL": 280.8500061035156,
+          "META": 700.0150146484375,
+          "NVDA": 136.22000122070312,
+          "MSFT": 459.2349853515625
+        },
+        "sector_sentiment": "bullish",
+        "reliability": "medium"
+      },
+      "Petroleum & Energy": {
+        "signals": [
+          {
+            "ticker": "XOM",
+            "company": "Exxon Mobil Corporation",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Geopolitical tensions (Iran military action threat, Houthis, Strait of Hormuz) driving war premium in crude prices.",
+            "key_themes": [
+              "geopolitical risk premium",
+              "Middle East tensions",
+              "crude price support"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "CVX",
+            "company": "Chevron Corporation",
+            "sentiment": "bullish",
+            "conviction": 70,
+            "rationale": "U.S. rig count up 12% year-over-year, signaling increased upstream activity and stronger production outlook.",
+            "key_themes": [
+              "U.S. rig expansion",
+              "domestic production growth",
+              "capex recovery"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Combination of geopolitical war premium and domestic rig count recovery supporting both prices and production volumes.",
+            "key_themes": [
+              "geopolitical premium",
+              "U.S. rig growth",
+              "production momentum"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              3
+            ]
+          },
+          {
+            "ticker": "BP",
+            "company": "BP plc",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Benefits from crude price premiums but limited direct exposure to U.S. rig expansion; European sanctions add operational complexity.",
+            "key_themes": [
+              "crude price support",
+              "Europe Russia exposure",
+              "mixed catalysts"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              2
+            ]
+          },
+          {
+            "ticker": "SHEL",
+            "company": "Shell plc",
+            "sentiment": "neutral",
+            "conviction": 48,
+            "rationale": "Crude price support offset by European Russia sanctions risk; no clear positive catalysts from articles.",
+            "key_themes": [
+              "geopolitical premium",
+              "European sanctions",
+              "energy security concerns"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              2
+            ]
+          },
+          {
+            "ticker": "TTE",
+            "company": "TotalEnergies SE",
+            "sentiment": "neutral",
+            "conviction": 55,
+            "rationale": "Renewable energy expansion in Oman demonstrates energy transition commitment but limited crude/gas upside from current news.",
+            "key_themes": [
+              "renewable diversification",
+              "energy transition",
+              "geographic diversification"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "SLB",
+            "company": "Schlumberger Limited",
+            "sentiment": "bullish",
+            "conviction": 74,
+            "rationale": "U.S. rig count recovery drives oilfield services demand; 12% annual rig growth signals strong capex cycle ahead.",
+            "key_themes": [
+              "rig count recovery",
+              "oilfield services demand",
+              "capex upturn"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          }
+        ],
+        "prices_snapshot": {
+          "XOM": 162.67999267578125,
+          "CVX": 214.22000122070312,
+          "COP": 138.97999572753906,
+          "BP": 44.43000030517578,
+          "SHEL": 99.44499969482422,
+          "TTE": 85.23500061035156,
+          "SLB": 47.08000183105469
+        },
+        "sector_sentiment": "bullish",
+        "reliability": "high"
+      },
+      "Healthcare": {
+        "signals": [
+          {
+            "ticker": "PFE",
+            "company": "Pfizer Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Tripledemic threat creates near-term demand for flu, COVID, and RSV vaccines and treatments.",
+            "key_themes": [
+              "vaccine demand",
+              "respiratory illness surge",
+              "winter seasonality"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "MRK",
+            "company": "Merck & Co.",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "RSV vaccine portfolio positioned to benefit from simultaneous flu, COVID, and RSV circulation this winter.",
+            "key_themes": [
+              "RSV vaccine",
+              "tripledemic opportunity",
+              "preventive care"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "TMO",
+            "company": "Thermo Fisher Scientific",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "CDC focus on testing and treatment drives demand for diagnostic and lab equipment across tripledemic.",
+            "key_themes": [
+              "diagnostic testing",
+              "tripledemic",
+              "testing infrastructure"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 3
+          },
+          {
+            "ticker": "LLY",
+            "company": "Eli Lilly and Company",
+            "sentiment": "neutral",
+            "conviction": 42,
+            "rationale": "Mental health research interest noted but evidence remains inconclusive; no immediate commercial impact visible.",
+            "key_themes": [
+              "mental health research",
+              "early-stage opportunity"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          }
+        ],
+        "prices_snapshot": {
+          "PFE": 26.450000762939453,
+          "MRK": 137.16000366210938,
+          "TMO": 721.0800170898438,
+          "LLY": 1336.053466796875
+        },
+        "sector_sentiment": "bullish",
+        "reliability": "high"
+      },
+      "Finance": {
+        "signals": [
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "Oil price volatility from geopolitical tension increases trading volumes and derivative hedging activity.",
+            "key_themes": [
+              "geopolitical risk",
+              "commodity volatility",
+              "trading revenue"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 1
+          },
+          {
+            "ticker": "BAC",
+            "company": "Bank of America",
+            "sentiment": "bullish",
+            "conviction": 68,
+            "rationale": "Market volatility and AI sector selloff create advisory and trading opportunities for major investment banks.",
+            "key_themes": [
+              "market volatility",
+              "M&A advisory",
+              "trading activity"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "GS",
+            "company": "Goldman Sachs",
+            "sentiment": "bullish",
+            "conviction": 70,
+            "rationale": "Tech sector turmoil and geopolitical tensions increase demand for investment banking and risk management services.",
+            "key_themes": [
+              "tech sector volatility",
+              "advisory services",
+              "volatility premium"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              1,
+              4
+            ]
+          },
+          {
+            "ticker": "MS",
+            "company": "Morgan Stanley",
+            "sentiment": "bullish",
+            "conviction": 69,
+            "rationale": "Increased market uncertainty and tech selloff drive higher trading volumes and wealth management activity.",
+            "key_themes": [
+              "market turbulence",
+              "trading revenue",
+              "wealth management"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "V",
+            "company": "Visa",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "S&P 500 up 7% YTD suggests healthy consumer spending, but tech rout may dampen discretionary purchases near-term.",
+            "key_themes": [
+              "consumer spending",
+              "payment volumes",
+              "tech sector uncertainty"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard",
+            "sentiment": "neutral",
+            "conviction": 50,
+            "rationale": "Market volatility and consumer sentiment mixed signals; luxury goods resilience (Ferrari) may support high-end transactions.",
+            "key_themes": [
+              "consumer spending",
+              "luxury market",
+              "market uncertainty"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": [
+              2,
+              3
+            ]
+          }
+        ],
+        "prices_snapshot": {
+          "JPM": 306.6000061035156,
+          "BAC": 46.5,
+          "GS": 800.6900024414062,
+          "MS": 164.24000549316406,
+          "V": 440.19000244140625,
+          "MA": 672.14501953125
+        },
+        "sector_sentiment": "bullish",
         "reliability": "high"
       }
     }
