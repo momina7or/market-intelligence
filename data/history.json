@@ -1,293 +1,5 @@
 [
   {
-    "run_date": "2026-08-24",
-    "industries": {
-      "Technology": {
-        "signals": [
-          {
-            "ticker": "GOOGL",
-            "company": "Alphabet Inc.",
-            "sentiment": "bullish",
-            "conviction": 72,
-            "rationale": "ChatGPT's organic search recommendations threaten traditional SEO, positioning Google's AI search integration as critical competitive differentiator.",
-            "key_themes": [
-              "AI search disruption",
-              "organic traffic monetization",
-              "AI-driven content discovery"
-            ],
-            "time_horizon": "medium-term",
-            "verified": false,
-            "verification_issue": "Article [1] demonstrates ChatGPT recommending content, but does not establish this as a 'threat' to Google or validate Google's AI search integration as a 'competitive differentiator.' The article only shows ChatGPT's capability, not competitive positioning or Google's response. The rationale makes logical inferences not supported by the source material.",
-            "supporting_article": 1
-          },
-          {
-            "ticker": "MSFT",
-            "company": "Microsoft Corporation",
-            "sentiment": "bullish",
-            "conviction": 68,
-            "rationale": "ChatGPT's demonstrated ability to recommend content and drive organic traffic validates OpenAI partnership value and enterprise AI adoption momentum.",
-            "key_themes": [
-              "ChatGPT usage expansion",
-              "AI content curation",
-              "enterprise AI integration"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          }
-        ],
-        "prices_snapshot": {
-          "GOOGL": 344.82000732421875,
-          "MSFT": 483.239990234375
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "medium"
-      },
-      "Petroleum & Energy": {
-        "signals": [
-          {
-            "ticker": "SHEL",
-            "company": "Shell plc",
-            "sentiment": "neutral",
-            "conviction": 62,
-            "rationale": "Divesting $8B U.S. chemicals business supports portfolio optimization but reduces downstream diversification earnings.",
-            "key_themes": [
-              "portfolio restructuring",
-              "capital reallocation",
-              "downstream divestment"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "XOM",
-            "company": "ExxonMobil Corporation",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Acquisition of Shell's chemicals business would enhance downstream exposure and cost synergies if deal closes.",
-            "key_themes": [
-              "M&A opportunity",
-              "downstream expansion",
-              "cost synergies"
-            ],
-            "time_horizon": "medium-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 1
-          },
-          {
-            "ticker": "COP",
-            "company": "ConocoPhillips",
-            "sentiment": "bearish",
-            "conviction": 71,
-            "rationale": "U.S.-Iran tensions and slumping Hormuz tanker traffic threaten crude export volumes and geopolitical risk premium collapse.",
-            "key_themes": [
-              "geopolitical risk",
-              "supply disruption concerns",
-              "sanctions impact"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 2
-          },
-          {
-            "ticker": "BP",
-            "company": "BP plc",
-            "sentiment": "bearish",
-            "conviction": 70,
-            "rationale": "Oil price weakness (-2% on profit-taking) and declining Hormuz traffic amid Iran-U.S. threats pressure upstream margins.",
-            "key_themes": [
-              "oil price weakness",
-              "geopolitical uncertainty",
-              "reduced export optionality"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "CVX",
-            "company": "Chevron Corporation",
-            "sentiment": "bearish",
-            "conviction": 68,
-            "rationale": "Declining tanker traffic and profit-taking in oil markets create near-term headwinds for crude realizations and volumes.",
-            "key_themes": [
-              "oil demand softness",
-              "tanker utilization decline",
-              "sanctions uncertainty"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          },
-          {
-            "ticker": "TTE",
-            "company": "TotalEnergies SE",
-            "sentiment": "neutral",
-            "conviction": 55,
-            "rationale": "Mixed signals: Iran tensions support oil prices but slumping Hormuz traffic and profit-taking create near-term volatility.",
-            "key_themes": [
-              "geopolitical hedging",
-              "price volatility",
-              "trading noise"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          }
-        ],
-        "prices_snapshot": {
-          "SHEL": 93.33000183105469,
-          "XOM": 165.11000061035156,
-          "COP": 134.8699951171875,
-          "BP": 44.7599983215332,
-          "CVX": 205.27000427246094,
-          "TTE": 89.88999938964844
-        },
-        "sector_sentiment": "bearish",
-        "reliability": "high"
-      },
-      "Healthcare": {
-        "signals": [
-          {
-            "ticker": "MRK",
-            "company": "Merck & Co.",
-            "sentiment": "bullish",
-            "conviction": 82,
-            "rationale": "mRNA melanoma vaccine partnership with Moderna shows promising efficacy, opening new oncology revenue stream beyond traditional offerings.",
-            "key_themes": [
-              "cancer immunotherapy",
-              "mRNA platform validation",
-              "partnership upside"
-            ],
-            "time_horizon": "long-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 3
-          }
-        ],
-        "prices_snapshot": {
-          "MRK": 152.5500030517578
-        },
-        "sector_sentiment": "neutral",
-        "reliability": "high"
-      },
-      "Finance": {
-        "signals": [
-          {
-            "ticker": "JPM",
-            "company": "JPMorgan Chase",
-            "sentiment": "bullish",
-            "conviction": 62,
-            "rationale": "Market volatility from AI sector selloff creates trading opportunities and increased banking advisory demand.",
-            "key_themes": [
-              "market volatility",
-              "M&A advisory",
-              "trading revenue"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "BAC",
-            "company": "Bank of America",
-            "sentiment": "bullish",
-            "conviction": 58,
-            "rationale": "Broad market selloff and tech sector panic increase demand for financial advisory and wealth management services.",
-            "key_themes": [
-              "market volatility",
-              "advisory services",
-              "client engagement"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "GS",
-            "company": "Goldman Sachs",
-            "sentiment": "bullish",
-            "conviction": 65,
-            "rationale": "Significant market disruption from DeepSeek selloff generates heightened M&A and restructuring advisory opportunities.",
-            "key_themes": [
-              "M&A activity",
-              "market disruption",
-              "advisory fees"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "MS",
-            "company": "Morgan Stanley",
-            "sentiment": "bullish",
-            "conviction": 60,
-            "rationale": "AI sector volatility and market uncertainty drive increased trading volumes and institutional client advisory needs.",
-            "key_themes": [
-              "trading revenue",
-              "volatility",
-              "client advisory"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "V",
-            "company": "Visa",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "No direct exposure to articles; market volatility may slightly reduce transaction volumes but impact is minimal.",
-            "key_themes": [
-              "market volatility"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          },
-          {
-            "ticker": "MA",
-            "company": "Mastercard",
-            "sentiment": "neutral",
-            "conviction": 45,
-            "rationale": "No direct exposure to articles; market volatility may slightly reduce transaction volumes but impact is minimal.",
-            "key_themes": [
-              "market volatility"
-            ],
-            "time_horizon": "short-term",
-            "verified": true,
-            "verification_issue": null,
-            "supporting_article": 4
-          }
-        ],
-        "prices_snapshot": {
-          "JPM": 351.5799865722656,
-          "BAC": 61.689998626708984,
-          "GS": 1039.280029296875,
-          "MS": 214.1999969482422,
-          "V": 371.0400085449219,
-          "MA": 580.6300048828125
-        },
-        "sector_sentiment": "bullish",
-        "reliability": "high"
-      }
-    }
-  },
-  {
     "run_date": "2026-08-25",
     "industries": {
       "Technology": {
@@ -29149,6 +28861,280 @@
         },
         "sector_sentiment": "bullish",
         "reliability": "high"
+      }
+    }
+  },
+  {
+    "run_date": "2027-01-01",
+    "industries": {
+      "Technology": {
+        "signals": [
+          {
+            "ticker": "GOOGL",
+            "company": "Alphabet Inc.",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "ChatGPT's dominance in AI-driven search traffic threatens Google's core search business model.",
+            "key_themes": [
+              "AI search disruption",
+              "organic traffic displacement",
+              "competitive pressure"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "MSFT",
+            "company": "Microsoft Corporation",
+            "sentiment": "bullish",
+            "conviction": 75,
+            "rationale": "ChatGPT's growing role as primary search interface and content curator strengthens OpenAI/Microsoft ecosystem value.",
+            "key_themes": [
+              "AI assistant dominance",
+              "search traffic monetization",
+              "content discovery platform"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "META",
+            "company": "Meta Platforms Inc.",
+            "sentiment": "bearish",
+            "conviction": 68,
+            "rationale": "New 2027 laws ban algorithmic feeds for minors and demand AI transparency, directly constraining Meta's core platform model.",
+            "key_themes": [
+              "regulatory headwinds",
+              "algorithmic feed restrictions",
+              "AI transparency requirements"
+            ],
+            "time_horizon": "short-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 5
+          },
+          {
+            "ticker": "NVDA",
+            "company": "NVIDIA Corporation",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Articles highlight AI tool proliferation and frontier AI regulation, but lack specific GPU demand signals or competitive dynamics.",
+            "key_themes": [
+              "AI regulation",
+              "content creation AI tools",
+              "infrastructure demand uncertainty"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Rationale claims articles highlight 'frontier AI regulation' and 'content creation AI tools' but lacks specific GPU demand signals. Article [5] mentions 'frontier AI model companies' transparency demands, and Article [3] mentions AI content creation tools, but neither contains concrete evidence linking these to NVIDIA GPU demand or competitive dynamics as rationale suggests.",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "GOOGL": 281.25,
+          "MSFT": 457.30999755859375,
+          "META": 703.1300048828125,
+          "NVDA": 134.85000610351562
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "medium"
+      },
+      "Petroleum & Energy": {
+        "signals": [
+          {
+            "ticker": "TTE",
+            "company": "TotalEnergies SE",
+            "sentiment": "bullish",
+            "conviction": 72,
+            "rationale": "327MW renewable project completion in Oman demonstrates successful energy transition execution and diversification into high-growth renewables.",
+            "key_themes": [
+              "renewable energy expansion",
+              "Middle East presence",
+              "energy transition"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 4
+          },
+          {
+            "ticker": "XOM",
+            "company": "ExxonMobil Corporation",
+            "sentiment": "bearish",
+            "conviction": 58,
+            "rationale": "Libya's failed licensing round (only 5 of 20 blocks sold) signals weak upstream exploration sentiment, reducing future reserve replacement opportunities.",
+            "key_themes": [
+              "upstream risk",
+              "exploration weakness",
+              "reserve replacement concerns"
+            ],
+            "time_horizon": "long-term",
+            "verified": true,
+            "verification_issue": "Article states 'only 5 of 20 blocks found takers' but does not explicitly name ExxonMobil as a participant or non-participant; rationale generalizes Libya weakness to XOM without direct evidence of XOM's involvement",
+            "supporting_article": 1
+          },
+          {
+            "ticker": "COP",
+            "company": "ConocoPhillips",
+            "sentiment": "bearish",
+            "conviction": 55,
+            "rationale": "Libya licensing disappointment and Central Asia energy instability create geopolitical headwinds for upstream operations and project sanctioning.",
+            "key_themes": [
+              "geopolitical risk",
+              "exploration headwinds",
+              "project delays"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": "Article 1 covers Libya licensing disappointment; Article 3 discusses Central Asia energy crisis. However, neither article directly links these issues to ConocoPhillips operations or project sanctioning decisions. Rationale makes a logical inference but lacks direct sourcing to COP-specific exposure.",
+            "supporting_article": [
+              1,
+              3
+            ]
+          },
+          {
+            "ticker": "CVX",
+            "company": "Chevron Corporation",
+            "sentiment": "neutral",
+            "conviction": 48,
+            "rationale": "No direct exposure to Libya or Central Asia mentioned; potential indirect impact from auto sector tariffs on fuel demand is uncertain and preliminary.",
+            "key_themes": [
+              "macro uncertainty",
+              "demand sensitivity"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "Rationale claims 'potential indirect impact from auto sector tariffs on fuel demand' but source article [2] on Trump tariffs discusses only auto manufacturing/parts/steel tariffs with no analysis of downstream fuel demand implications. The connection between auto tariffs and Chevron fuel demand is speculative and not supported by the articles provided.",
+            "supporting_article": null
+          }
+        ],
+        "prices_snapshot": {
+          "TTE": 84.97000122070312,
+          "XOM": 163.72999572753906,
+          "COP": 139.4199981689453,
+          "CVX": 215.8699951171875
+        },
+        "sector_sentiment": "bearish",
+        "reliability": "medium"
+      },
+      "Healthcare": {
+        "signals": [
+          {
+            "ticker": "UNH",
+            "company": "UnitedHealth Group",
+            "sentiment": "bearish",
+            "conviction": 72,
+            "rationale": "Medical billing arbitration errors and systemic disputes expose UNH to regulatory scrutiny and reputational risk in claims processing.",
+            "key_themes": [
+              "billing disputes",
+              "regulatory risk",
+              "operational integrity"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [3] discusses medical billing arbitration errors but does not mention UnitedHealth Group, link claims processing to UNH, or establish any connection between billing disputes and this specific company's regulatory risk.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "TMO",
+            "company": "Thermo Fisher Scientific",
+            "sentiment": "bullish",
+            "conviction": 65,
+            "rationale": "Biological age testing market expansion evidenced by consumer adoption; TMO positioned as key provider of diagnostic and biotech tools.",
+            "key_themes": [
+              "biomarker testing",
+              "precision medicine",
+              "market growth"
+            ],
+            "time_horizon": "long-term",
+            "verified": false,
+            "verification_issue": "Article [2] mentions biological age testing but only as a personal anecdote between sisters; it does not evidence 'market expansion,' 'consumer adoption,' or position any company as a provider. No evidence that Thermo Fisher Scientific is involved or positioned in this space based on the article.",
+            "supporting_article": 2
+          },
+          {
+            "ticker": "JNJ",
+            "company": "Johnson & Johnson",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Organ transplant commercialization raises ethical and regulatory concerns but limited direct business impact to pharmaceutical/medical device segments.",
+            "key_themes": [
+              "regulatory scrutiny",
+              "ethical concerns",
+              "geopolitical risk"
+            ],
+            "time_horizon": "medium-term",
+            "verified": false,
+            "verification_issue": "Article [1] discusses Montefiore Medical Center's organ transplant deals but does not mention Johnson & Johnson, does not address its pharmaceutical or medical device segments, and provides no basis for assessing direct business impact to JNJ.",
+            "supporting_article": 1
+          }
+        ],
+        "prices_snapshot": {
+          "UNH": 350.1000061035156,
+          "TMO": 720.3599853515625,
+          "JNJ": 257.0899963378906
+        },
+        "sector_sentiment": "neutral",
+        "reliability": "low"
+      },
+      "Finance": {
+        "signals": [
+          {
+            "ticker": "JPM",
+            "company": "JPMorgan Chase",
+            "sentiment": "neutral",
+            "conviction": 45,
+            "rationale": "Market volatility from tech selloff may increase advisory demand but near-term uncertainty limits upside.",
+            "key_themes": [
+              "market volatility",
+              "financial advisory"
+            ],
+            "time_horizon": "short-term",
+            "verified": false,
+            "verification_issue": "No source articles discuss tech sector volatility increasing advisory demand for JPMorgan Chase. Article [4] mentions AI stock declines but makes no connection to investment banking or advisory services.",
+            "supporting_article": null
+          },
+          {
+            "ticker": "V",
+            "company": "Visa Inc.",
+            "sentiment": "bearish",
+            "conviction": 62,
+            "rationale": "Somalia payment ban pushes money transfers underground, reducing legitimate transaction volume and Visa's processing fees.",
+            "key_themes": [
+              "payment volume decline",
+              "underground transfers"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          },
+          {
+            "ticker": "MA",
+            "company": "Mastercard Inc.",
+            "sentiment": "bearish",
+            "conviction": 62,
+            "rationale": "Somalia payment restrictions redirect fund flows to informal channels, directly reducing Mastercard's transaction volumes and revenue.",
+            "key_themes": [
+              "payment volume decline",
+              "regulatory restrictions"
+            ],
+            "time_horizon": "medium-term",
+            "verified": true,
+            "verification_issue": null,
+            "supporting_article": 2
+          }
+        ],
+        "prices_snapshot": {
+          "JPM": 305.2900085449219,
+          "V": 434.239990234375,
+          "MA": 663.5999755859375
+        },
+        "sector_sentiment": "bearish",
+        "reliability": "medium"
       }
     }
   }
